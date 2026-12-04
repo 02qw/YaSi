@@ -1,0 +1,381 @@
+{
+ "sId": "3295",
+ "code": "机经11T4P3",
+ "name": "毛利雕刻Maori Carving",
+ "scene": "文化与历史交流",
+ "part": "3",
+ "answers": [
+  {
+   "num": 26,
+   "answer": "scored",
+   "mc": false
+  },
+  {
+   "num": 27,
+   "answer": "sandstone",
+   "mc": false
+  },
+  {
+   "num": 28,
+   "answer": "bone",
+   "mc": false
+  },
+  {
+   "num": 29,
+   "answer": "stick",
+   "mc": false
+  },
+  {
+   "num": 30,
+   "answer": "gum",
+   "mc": false
+  }
+ ],
+ "transcript": [
+  {
+   "en": "Hi, Mike. Aren't these New Zealand carvings we've been studying in class fascinating?",
+   "zh": "嗨，迈克。我们在课堂上研究的新西兰雕刻品是不是很迷人？",
+   "q": ""
+  },
+  {
+   "en": "Oh, hi, Amy. Oh, the Maori greenstone tikis.",
+   "zh": "哦，嗨，艾米。哦，毛利人的绿玉提基雕像。",
+   "q": ""
+  },
+  {
+   "en": "They're all a bit organic for my taste.",
+   "zh": "对我来说，它们都有点太有机形态了。",
+   "q": "21"
+  },
+  {
+   "en": "You know, all curves and twisting shapes.",
+   "zh": "你知道，全是曲线和扭曲的形状。",
+   "q": "21"
+  },
+  {
+   "en": "I like modern stuff, geometric shapes, but I can see the skill involved(Q21) in making them.",
+   "zh": "我喜欢现代的东西，几何形状，但我能看出制作它们所需的技艺。",
+   "q": "21"
+  },
+  {
+   "en": "But the stories behind the tikis are what make them interesting.",
+   "zh": "但提基背后的故事才是让它们有趣的地方。",
+   "q": "21"
+  },
+  {
+   "en": "Besides, I imagine it would be difficult to create geometric patterns.",
+   "zh": "此外，我想制作几何图案会很困难。",
+   "q": ""
+  },
+  {
+   "en": "The shape of each tiki seems to follow the natural contours of the stone.",
+   "zh": "每个提基的形状似乎都顺应了石材的自然轮廓。",
+   "q": ""
+  },
+  {
+   "en": "It's extremely hard, and it requires expertise and time(Q21) to shape.",
+   "zh": "这极其困难，而且需要专业技术和时间才能成型。",
+   "q": "21"
+  },
+  {
+   "en": "That's true. I suppose that's why modern greenstone carvings are so expensive.",
+   "zh": "这倒是。我想这就是为什么现代绿玉雕刻品这么贵的原因。",
+   "q": "21"
+  },
+  {
+   "en": "But there aren't that many genuine old ones around.",
+   "zh": "但真正古老的物件留存下来的并不多。",
+   "q": ""
+  },
+  {
+   "en": "Archaeologists rarely discover such treasures, which is odd, given they are such a huge part of Maori culture.",
+   "zh": "考古学家很少发现这样的珍宝，考虑到它们在毛利文化中占据如此重要的地位，这很奇怪。",
+   "q": "22"
+  },
+  {
+   "en": "I wonder if archaeological dig sites were raided, and the tikis were taken to sell?",
+   "zh": "我想知道考古发掘现场是否曾被洗劫，提基被拿走卖掉了？",
+   "q": "22"
+  },
+  {
+   "en": "I believe it's because the owners valued them, and so preserved(Q22) them.",
+   "zh": "我认为是因为物主珍视它们，所以把它们保存了下来。",
+   "q": "22"
+  },
+  {
+   "en": "Many of them would have been passed down through the generations(Q22) and remain in the possession of the families today, like heirlooms.",
+   "zh": "它们中的许多会代代相传，至今仍由家族保管，就像传家宝一样。",
+   "q": "22"
+  },
+  {
+   "en": "Do you know what they were used for?",
+   "zh": "你知道它们有什么用途吗？",
+   "q": ""
+  },
+  {
+   "en": "I thought they were just an art form, or a means of decoration.",
+   "zh": "我以为它们只是一种艺术形式，或者是一种装饰手段。",
+   "q": "23"
+  },
+  {
+   "en": "But Professor Matiu says that the Maori believed tikis were sacred(Q23), and could be used as a pathway to their ancestors.",
+   "zh": "但马蒂乌教授说，毛利人相信提基是神圣的，可以用作通往祖先的通道。",
+   "q": "23"
+  },
+  {
+   "en": "They believed the dead could speak to them through these talismans.",
+   "zh": "他们相信死者可以通过这些护身符与他们交谈。",
+   "q": ""
+  },
+  {
+   "en": "So they don't represent tribes or anything?",
+   "zh": "所以它们不代表部落什么的？",
+   "q": "23"
+  },
+  {
+   "en": "Interesting. How many different kinds are there?",
+   "zh": "有意思。有多少种不同的种类？",
+   "q": ""
+  },
+  {
+   "en": "There must be hundreds of variations.",
+   "zh": "肯定有几百种变体。",
+   "q": ""
+  },
+  {
+   "en": "There are other greenstone carvings beside tikis, although I can't remember all their names.",
+   "zh": "除了提基，还有其他的绿玉雕刻品，不过我记不住它们所有的名字。",
+   "q": ""
+  },
+  {
+   "en": "Traditional tikis themselves can be divided into two distinct groups though.",
+   "zh": "传统的提基本身可以分成两个不同的类别。",
+   "q": "24"
+  },
+  {
+   "en": "Can they be divided by the materials?",
+   "zh": "可以按材质来分吗？",
+   "q": "24"
+  },
+  {
+   "en": "I've seen some with metal features, or is it to do with size, or where they were made?",
+   "zh": "我见过一些带有金属特征的，还是说跟大小或制作地点有关？",
+   "q": "24"
+  },
+  {
+   "en": "Actually, it is the ways that their feet, heads and hands are placed(Q24) that make the major difference.",
+   "zh": "实际上，主要的区别在于它们的脚、头和手摆放的方式。",
+   "q": "24"
+  },
+  {
+   "en": "Is it easy to discern the difference between the ancient stones and more modern reproductions?",
+   "zh": "容易分辨古石和现代复制品之间的差异吗？",
+   "q": ""
+  },
+  {
+   "en": "Are the styles very different?",
+   "zh": "风格差别很大吗？",
+   "q": ""
+  },
+  {
+   "en": "Modern reproductions usually use a different type of stone, although they may be of the same design.",
+   "zh": "现代复制品通常使用不同种类的石材，尽管设计可能相同。",
+   "q": "25"
+  },
+  {
+   "en": "They may also be of a smaller size.",
+   "zh": "它们也可能尺寸更小。",
+   "q": "25"
+  },
+  {
+   "en": "But it's actually quite easy to tell if you are buying a genuine carving or a mass-produced souvenir.",
+   "zh": "但如果你要买的是真正的雕刻品还是批量生产的纪念品，其实很容易辨别。",
+   "q": "25"
+  },
+  {
+   "en": "How?",
+   "zh": "怎么辨别？",
+   "q": ""
+  },
+  {
+   "en": "Nowadays, they are produced by machine, using lasers even, so they have no blemishes(Q25).",
+   "zh": "如今，它们是用机器生产的，甚至用激光，所以没有瑕疵。",
+   "q": "25"
+  },
+  {
+   "en": "In genuine carvings, they aren't always perfect, because the Maori used simple hand tools.",
+   "zh": "在真正的雕刻品中，它们并不总是完美的，因为毛利人使用简单的手工工具。",
+   "q": ""
+  },
+  {
+   "en": "For example, the hole that the cord is fed through isn't perfectly round(Q25).",
+   "zh": "例如，穿绳子的孔不是完全圆的。",
+   "q": "25"
+  },
+  {
+   "en": "That makes sense.",
+   "zh": "有道理。",
+   "q": ""
+  },
+  {
+   "en": "Actually, it's amazing that they produce such detailed tikis with such simple tools and materials.",
+   "zh": "实际上，他们能用这么简单的工具和材料制作出如此精细的提基，真是令人惊叹。",
+   "q": ""
+  },
+  {
+   "en": "Talk me through the process.",
+   "zh": "给我讲讲制作过程吧。",
+   "q": ""
+  },
+  {
+   "en": "I know the basic shape is carved from New Zealand greenstone.",
+   "zh": "我知道基本形状是从新西兰绿玉上雕刻出来的。",
+   "q": ""
+  },
+  {
+   "en": "Yes, but first they had to get a blank of the right size.",
+   "zh": "是的，但首先他们得拿到一块尺寸合适的毛坯。",
+   "q": "26"
+  },
+  {
+   "en": "You mean a piece of stone of the right size and basic shape?",
+   "zh": "你是说一块尺寸合适、基本形状也合适的石材？",
+   "q": ""
+  },
+  {
+   "en": "That's right.",
+   "zh": "没错。",
+   "q": ""
+  },
+  {
+   "en": "They used a hard stone tool(Q26), something rough, to wear a groove into a piece of greenstone.",
+   "zh": "他们用一种坚硬的石制工具，比较粗糙的那种，在绿玉上磨出一道沟槽。",
+   "q": "26"
+  },
+  {
+   "en": "After they'd scored(Q26) it with that, they could just snap it in two.",
+   "zh": "在那样划出痕迹之后，他们就能把它掰成两半。",
+   "q": "26"
+  },
+  {
+   "en": "I guess they could have used some kind of hammer though.",
+   "zh": "我猜他们可能也用了某种锤子。",
+   "q": ""
+  },
+  {
+   "en": "They repeated the process until they had a piece of stone suitable for what they wanted to carve.",
+   "zh": "他们重复这个过程，直到得到一块适合他们想雕刻的东西的石料。",
+   "q": ""
+  },
+  {
+   "en": "Usually flat pieces for tikis.",
+   "zh": "通常是扁平的片材用来做提基。",
+   "q": ""
+  },
+  {
+   "en": "Right, because they're fairly small and quite thin, then they started carving.",
+   "zh": "对，因为它们相当小而且很薄，然后他们就开始雕刻了。",
+   "q": ""
+  },
+  {
+   "en": "Not right away.",
+   "zh": "不是马上开始。",
+   "q": ""
+  },
+  {
+   "en": "Before they could start carving, they needed an absolutely smooth flat surface.",
+   "zh": "在他们开始雕刻之前，他们需要一个绝对光滑的平面。",
+   "q": "27"
+  },
+  {
+   "en": "Nowadays, when we want to do something like that, we'd clamp the stone in a vise and use a sander.",
+   "zh": "如今，当我们想做类似的事情时，我们会把石材夹在台钳上，用砂光机。",
+   "q": ""
+  },
+  {
+   "en": "But they used a heavy block of sandstone(Q27) and rubbed the piece of greenstone on it over and over to prepare it for carving.",
+   "zh": "但他们用一块厚重的砂岩，把绿玉片放在上面反复摩擦，来为雕刻做准备。",
+   "q": "27"
+  },
+  {
+   "en": "It must have been very time consuming.",
+   "zh": "那一定非常耗时。",
+   "q": ""
+  },
+  {
+   "en": "So how did they cut out the little details like hands and feet?",
+   "zh": "那么他们是怎么刻出手和脚这样的小细节的呢？",
+   "q": ""
+  },
+  {
+   "en": "They had carving tools.",
+   "zh": "他们有雕刻工具。",
+   "q": "28"
+  },
+  {
+   "en": "They used small chips of stone glued and tied onto a wooden handle.",
+   "zh": "他们用粘在木柄上并用绳子绑紧的小石片。",
+   "q": ""
+  },
+  {
+   "en": "Then they also used a piece of sharpened bone(Q28) made into a point.",
+   "zh": "他们还用一块磨尖的骨头做成尖头工具。",
+   "q": "28"
+  },
+  {
+   "en": "Is that what they used to make the holes?",
+   "zh": "那就是用来打孔的工具吗？",
+   "q": "29"
+  },
+  {
+   "en": "Actually, they had a special tool to make holes.",
+   "zh": "实际上，他们有专门打孔的工具。",
+   "q": "29"
+  },
+  {
+   "en": "It was a stick(Q29) tied between two heavy pebbles with a point at the end.",
+   "zh": "那是一根绑在两块重卵石之间的棍子，末端有尖头。",
+   "q": "29"
+  },
+  {
+   "en": "They would wrap string around it, pull it back and forth to wear a hole into the tiki.",
+   "zh": "他们会把绳子绕在上面，来回拉动，在提基上磨出一个孔。",
+   "q": "29"
+  },
+  {
+   "en": "They used the same technique to make round shapes too, but didn't make the hole go all the way through.",
+   "zh": "他们也用同样的技术来制作圆形，但不会把孔完全打穿。",
+   "q": ""
+  },
+  {
+   "en": "And I've seen some tikis with coloured eyes or decorations. Are they painted?",
+   "zh": "我见过一些提基有彩色的眼睛或装饰。它们是上漆的吗？",
+   "q": "30"
+  },
+  {
+   "en": "Mostly they are inlaid with different coloured stone or mother of pearl from shells or sometimes dyed pieces of bone.",
+   "zh": "大多数是镶嵌不同颜色的石头或贝壳的珍珠母，有时是染色的骨片。",
+   "q": "30"
+  },
+  {
+   "en": "They were fixed in place using tarata gum(Q30), a sticky plant resin.",
+   "zh": "它们用塔拉塔胶固定，那是一种粘性的植物树脂。",
+   "q": "30"
+  },
+  {
+   "en": "They used plants to make the natural strings too.",
+   "zh": "他们也用植物来制作天然的绳子。",
+   "q": ""
+  },
+  {
+   "en": "That's right, the Maori were very resourceful weren't they?",
+   "zh": "没错，毛利人非常善于利用资源，不是吗？",
+   "q": ""
+  },
+  {
+   "en": "They certainly were.",
+   "zh": "他们确实是。",
+   "q": ""
+  }
+ ]
+}

@@ -1,0 +1,982 @@
+/* ========== 地区群活动：三入口 + 海报弹窗（全部 rga- 前缀，互不污染） ========== */
+
+/* ---------- 入口通用 ---------- */
+.rga-entry {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    cursor: pointer;
+    font-family: inherit;
+    white-space: nowrap;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.rga-entry .rga-ic,
+.rga-entry .rga-arw {
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+}
+
+.rga-entry svg {
+    display: block;
+}
+
+.rga-entry .rga-ic svg {
+    width: 1.12em;
+    height: 1.12em;
+}
+
+.rga-entry .rga-arw svg {
+    width: 0.9em;
+    height: 0.9em;
+}
+
+/* ① 右上角常驻：幽灵态（205×34） */
+.rga-top-entry {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    display: none;
+    align-items: center;
+    height: 34px;
+    padding: 0 12px 0 13px;
+    gap: 7px;
+    font-size: 13.5px;
+    font-weight: 600;
+    background: #FEF8F8;
+    border: 1px solid #F0CACD;
+    color: #C4463C;
+    line-height: 1;
+    z-index: 20;
+}
+
+.rga-top-entry:hover {
+    background: #FFF1F2;
+    border-color: #F2B7BC;
+}
+
+/* 阅读页有「切换新版/旧版」时，入口改挂到面包屑下方单独一行 */
+.rga-top-row {
+    display: none;
+    justify-content: flex-end;
+    margin-top: -10px;
+    padding: 4px 0 12px 0;
+}
+
+.rga-top-row .rga-top-entry {
+    position: static;
+    transform: none;
+}
+
+/* ② 墙内按钮：实心态（247×44） */
+.rga-wall-entry {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 44px;
+    padding: 0 24px 0 21px;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #fff;
+    background: linear-gradient(90deg, #F5544A 0%, #E8342A 100%);
+    border-radius: 999px;
+    box-shadow: 0 6px 16px rgba(232, 52, 42, 0.22);
+    cursor: pointer;
+    white-space: nowrap;
+    margin: 14px auto 6px auto;
+}
+
+.rga-wall-entry:hover {
+    background: linear-gradient(90deg, #F2665C 0%, #EC4238 100%);
+}
+
+/* 墙容器里有站点自己的 .ps_lock_overlay span { color: ... } 之类的规则，
+   它作用在按钮内部的 span 上、优先级高于父级继承，会把文字/图标/箭头一起染色。
+   这里显式压回白色，并让字号听话（容器已定 15px，别被站点的 14px 改掉） */
+.rga-wall-entry span {
+    color: #FFF !important;
+    font-size: inherit;
+}
+
+/* ---------- 弹窗容器 ---------- */
+.rga-overlay {
+    position: fixed;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(20, 16, 14, 0.62);
+    z-index: 2500;
+    overflow: auto;
+    padding: 14px;
+    box-sizing: border-box;
+}
+
+/* 只做尺寸与定位；圆角、米色外框都由底图自带，这里再裁一刀会把框裁细 */
+.rga-stage {
+    position: relative;
+    flex: 0 0 auto;
+    width: 892.45px;
+    height: 744.25px;
+    background: transparent;
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    color: #202022;
+}
+
+/* 海报画布按原型 1373×1145 绝对定位，整体缩放 */
+.rga-poster {
+    position: relative;
+    width: 1373px;
+    height: 1145px;
+    transform: scale(0.65);
+    transform-origin: 0 0;
+    /* 用 drop-shadow 而不是 box-shadow：底图是带透明圆角的 PNG，
+       box-shadow 会按矩形画，四个角会露出直角影子 */
+    filter: drop-shadow(0 10px 30px rgba(37, 35, 46, 0.28));
+}
+
+.rga-poster-bg {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('assets/25171515_ov9j6wsc.png');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* 站点全局样式会给 button/img 设 display，hidden 必须再压一次 */
+.rga-poster [hidden] {
+    display: none !important;
+}
+
+.rga-pos {
+    position: absolute;
+    z-index: 2;
+    box-sizing: border-box;
+}
+
+/* ---------- 顶部 ---------- */
+.rga-product-title {
+    left: 70px;
+    top: 40px;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 65px;
+    color: #111;
+}
+
+.rga-badge {
+    left: 485px;
+    top: 48px;
+    background: #ED231E;
+    border-radius: 40px;
+    color: #fff;
+    font-size: 34px;
+    font-weight: 600;
+    padding: 2px 23px;
+    line-height: 48px;
+}
+
+.rga-subtitle {
+    left: 70px;
+    top: 109px;
+    font-size: 25px;
+    color: #4a453f;
+}
+
+.rga-bridge {
+    left: 69px;
+    top: 170px;
+    font-size: 26px;
+    font-weight: 700;
+    color: #2a2622;
+}
+
+.rga-close {
+    right: 48px;
+    top: 44px;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    cursor: pointer;
+    color: #777;
+    font-size: 40px;
+    line-height: 44px;
+    text-align: center;
+    /* 点完关闭按钮会留下焦点框，弹窗里不需要（键盘可达性不受影响，仍可 Tab 到并回车） */
+    outline: none;
+}
+
+.rga-close:focus,
+.rga-close:focus-visible,
+.rga-close:active {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* 弹窗 / 级联浮层 / 常驻入口里所有可点元素都不显示焦点框：
+   站点与 UA 会给 button / a 套一层 auto 黑环，点完留在画面上很脏 */
+#rgaTopEntry:focus,
+#rgaTopEntry:focus-visible,
+.rga-poster button:focus,
+.rga-poster button:focus-visible,
+.rga-poster a:focus,
+.rga-poster a:focus-visible,
+.rga-poster input:focus,
+.rga-poster input:focus-visible,
+.rga-cascader button:focus,
+.rga-cascader button:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.rga-close::before {
+    content: "\00D7";
+}
+
+/* ---------- 左列 ---------- */
+.rga-price {
+    top: 329px;
+    height: 92px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    white-space: nowrap;
+}
+
+.rga-price-left {
+    left: 84px;
+}
+
+.rga-price-right {
+    left: 559px;
+}
+
+.rga-money {
+    color: #EE241E;
+    font-size: 72px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.rga-currency {
+    font-size: 40px;
+}
+
+.rga-term {
+    font-size: 30px;
+    font-weight: 400;
+    color: #333;
+}
+
+.rga-benefits {
+    left: 79px;
+    top: 464px;
+    width: 386px;
+    font-size: 21px;
+    color: #888;
+}
+
+.rga-benefits a {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 53px;
+    border-bottom: 1px solid #e7e1da;
+    color: inherit;
+    text-decoration: none;
+}
+
+.rga-benefits .rga-bi {
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+}
+
+.rga-benefits .rga-bi svg {
+    width: 27px;
+    height: 27px;
+    display: block;
+}
+
+.rga-benefits .rga-days {
+    margin-left: auto;
+}
+
+/* 语料库：原型里权益行更矮、字号更小（六项要塞进同一块区域） */
+.rga-poster[data-product="corpus"] .rga-benefits a {
+    height: 44px;
+    font-size: 20px;
+}
+
+.rga-purchase {
+    left: 68px;
+    top: 1023px;
+    width: 408px;
+    height: 63px;
+    color: #fff;
+    font-size: 25px;
+    font-weight: 600;
+    background: transparent;
+    border: 0;
+    border-radius: 40px;
+    cursor: pointer;
+}
+
+/* ---------- 右列：加群两步 ---------- */
+/* 这块铺满整张画布，z-index 必须低于 .rga-pos（2）：
+   否则它会盖住排在它前面的右上角关闭按钮和左列付费按钮，点不到（2026-11-18 实测） */
+#rgaGroupFlow {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1373px;
+    height: 1145px;
+    z-index: 1;
+}
+
+.rga-step-title {
+    left: 541px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+    font-weight: 500;
+    height: 37px;
+    margin: 0;
+    line-height: 37px;
+}
+
+.rga-step-one {
+    top: 480px;
+}
+
+.rga-step-two {
+    top: 694px;
+}
+
+.rga-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #EE281E;
+    border-radius: 50%;
+    color: #fff;
+    width: 34px;
+    height: 34px;
+    font-size: 24px;
+    font-weight: 600;
+    flex: none;
+}
+
+.rga-geo {
+    margin-left: 12px;
+    border: 1px solid #EE9A88;
+    background: #FFF8EE;
+    color: #E93226;
+    border-radius: 30px;
+    padding: 5px 13px;
+    font-size: 18px;
+    line-height: 1.3;
+    cursor: pointer;
+}
+
+.rga-geo:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+.rga-fields {
+    left: 545px;
+    top: 543px;
+    width: 767px;
+    display: grid;
+    grid-template-columns: 193px 183px 184px 155px;
+    gap: 17px;
+}
+
+.rga-choice {
+    width: 100%;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 0 12px;
+    border-radius: 13px;
+    border: 1px solid #d6d6d6;
+    background: #fff;
+    color: #222;
+    font-size: 20px;
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.rga-choice span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* 下拉箭头：原型用内联 SVG，这里用两条边线拼，免一个图标依赖 */
+.rga-choice::after {
+    content: "";
+    width: 9px;
+    height: 9px;
+    margin-top: -5px;
+    border-right: 2px solid #8d8d8d;
+    border-bottom: 2px solid #8d8d8d;
+    transform: rotate(45deg);
+    flex: none;
+}
+
+.rga-choice.is-empty {
+    color: #A19483;
+}
+
+.rga-choice:disabled {
+    background: #f5f3ee;
+    color: #777;
+    cursor: default;
+}
+
+.rga-choice.is-invalid {
+    border: 2px solid #E53528;
+    background: #FFF1ED;
+}
+
+.rga-submit {
+    height: 48px;
+    border: 0;
+    border-radius: 30px;
+    background: #EF201A;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.rga-submit:disabled {
+    opacity: 0.48;
+    cursor: default;
+}
+
+.rga-check {
+    left: 545px;
+    top: 614px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 18px;
+    color: #777;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.rga-check input {
+    /* 原型是自绘勾选框（不是原生控件）：19×19、米色描边、白底，选中红底白勾。
+       站点全局样式会重置原生控件外观，这里关掉 appearance 自己画 */
+    /* 原型整条都带 !important，是因为站点全局样式会强改 input 的边框和背景 */
+    -webkit-appearance: none !important;
+    appearance: none !important;
+    position: relative;
+    display: block;
+    width: 19px !important;
+    height: 19px !important;
+    min-width: 19px;
+    min-height: 19px;
+    margin: 0;
+    flex: none;
+    border: 1.5px solid #CBBBA6 !important;
+    border-radius: 5px !important;
+    background: #FFF !important;
+    box-shadow: none !important;
+    outline: none;
+    cursor: pointer;
+    vertical-align: middle;
+    box-sizing: border-box !important;
+    opacity: 1;
+}
+
+.rga-check input:checked {
+    background: #ED5545 !important;
+    border-color: #ED5545 !important;
+}
+
+.rga-check input:checked::after {
+    content: "";
+    display: block;
+    position: absolute;
+    /* 原值照抄原型：勾是 5×10 直角框旋转 45° 画出来的。
+       （实测原型自己也把 1.5px 边框渲染成 1px，所以这组 5/2 就是它的真实几何，不要自行换算） */
+    left: 5px;
+    top: 2px;
+    width: 5px;
+    height: 10px;
+    border: solid #FFF;
+    border-width: 0 2px 2px 0;
+    /* 站点有 *::after{box-sizing:border-box}，会把勾的外框从 7×12 压成 5×10（小一号）；
+       原型那边伪元素是 content-box，这里必须显式改回来 */
+    box-sizing: content-box !important;
+    transform: rotate(45deg);
+}
+
+.rga-check input:focus,
+.rga-check input:focus-visible {
+    /* 表单控件在任何状态下都不要焦点框（站点/UA 的 auto 黑环一并压掉） */
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.rga-check.rga-invalid {
+    color: #D52E22;
+    background: #FFF1ED;
+    box-shadow: 0 0 0 7px #FFF1ED;
+    border-radius: 5px;
+}
+
+/* 校验没过时把勾选框本身也描红，让人一眼看到要勾的是哪一个 */
+.rga-check.rga-invalid input {
+    border-color: #E53528 !important;
+}
+
+.rga-locked-note {
+    left: 546px;
+    top: 616px;
+    font-size: 19px;
+    color: #887d71;
+}
+
+.rga-reward-note {
+    left: 550px;
+    top: 745px;
+    font-size: 21px;
+    color: #777;
+}
+
+.rga-reward-note strong {
+    font-weight: 500;
+    color: #E73525;
+}
+
+.rga-qr-slot {
+    left: 587px;
+    top: 810px;
+    width: 234px;
+    height: 234px;
+    border: 1px solid #d7d7d7;
+    border-radius: 18px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.rga-qr-slot > img {
+    width: 210px;
+    height: 210px;
+    object-fit: contain;
+}
+
+.rga-qr-mask {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+}
+
+.rga-qr-mask > span {
+    background: #fff;
+    border-radius: 10px;
+    padding: 8px 10px;
+    font-size: 19px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.13);
+    white-space: nowrap;
+    max-width: 220px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.rga-qr-slot[data-status="ready"] .rga-qr-mask {
+    display: none;
+}
+
+.rga-qr-slot[data-status="loading"] .rga-qr-mask > span,
+.rga-qr-slot[data-status="error"] .rga-qr-mask > span {
+    white-space: normal;
+}
+
+.rga-inline-retry {
+    display: inline;
+    font: inherit;
+    color: #D83224;
+    border: 0;
+    background: transparent;
+    padding: 0;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+}
+
+.rga-group-name {
+    left: 1000px;
+    top: 830px;
+    width: 220px;
+    height: 26px;
+    line-height: 24px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #3a332c;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* ---------- 右列：城市社群负责人（顾问版） ---------- */
+/* 顾问版整张底图换成专用设计图：标题 / 会话 / 口令胶囊 / 免责说明都烘焙在图里 */
+#rgaPoster.rga-advisor-mode .rga-poster-bg {
+    background-image: url('assets/25171522_c9za5y3g.png');
+}
+
+/* 只留三处动态内容；容器不吃点击，否则会挡住关闭按钮和左列购买按钮 */
+#rgaAdvisor {
+    left: 0;
+    top: 0;
+    width: 1373px;
+    height: 1145px;
+    pointer-events: none;
+}
+
+/* 二维码位：底图里是一块浅灰占位，垫白底再把码放进去 */
+.rga-advisor-qrbox {
+    position: absolute;
+    left: 513px;
+    top: 493px;
+    width: 279px;
+    height: 294px;
+    border-radius: 17px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rga-advisor-qr {
+    display: block;
+    width: 258px;
+    height: 258px;
+    object-fit: contain;
+}
+
+.rga-advisor-tip {
+    position: absolute;
+    left: 513px;
+    top: 493px;
+    width: 279px;
+    height: 294px;
+    padding: 0 24px;
+    border: 1px dashed #E4C895;
+    border-radius: 17px;
+    background: #fff;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    line-height: 1.6;
+    color: #9c8d7d;
+    text-align: center;
+}
+
+/* 绿气泡文案：与底图气泡同框居中 */
+.rga-advisor-command {
+    position: absolute;
+    left: 951px;
+    top: 569px;
+    width: 286px;
+    height: 61px;
+    line-height: 61px;
+    text-align: center;
+    font-size: 20px;
+    color: #222;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* 红胶囊文案：透明按钮盖在烘焙胶囊上，只负责复制 */
+.rga-advisor-copybtn {
+    position: absolute;
+    left: 507px;
+    top: 905px;
+    width: 297px;
+    height: 56px;
+    padding: 0 16px;
+    border: 0;
+    border-radius: 31px;
+    background: transparent;
+    color: #fff;
+    font-family: inherit;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 56px;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+/* ---------- 顾问模式：DOM 叠层按专用底图对位（价格/权益沿用原设计稿映射，按钮与气泡按新版底图实测） ---------- */
+/* 设计稿：paid-price/free-price top 302、行高 91；画布映射后带中心≈367 */
+#rgaPoster.rga-advisor-mode .rga-price {
+    top: 321px;
+}
+
+#rgaPoster.rga-advisor-mode .rga-price-left {
+    left: 83px;
+}
+
+#rgaPoster.rga-advisor-mode .rga-price-right {
+    left: 548px;
+}
+
+/* 设计稿：benefits top 417 → 画布 440 */
+#rgaPoster.rga-advisor-mode .rga-benefits {
+    top: 440px;
+}
+
+/* 底图红胶囊：55/975/404×73，字号 30 */
+#rgaPoster.rga-advisor-mode .rga-purchase {
+    left: 55px;
+    top: 975px;
+    width: 404px;
+    height: 73px;
+    line-height: 73px;
+    font-size: 30px;
+}
+
+/* 底图绿气泡：951/569/286×61，字号 23 */
+#rgaPoster.rga-advisor-mode .rga-advisor-command {
+    left: 951px;
+    top: 569px;
+    width: 286px;
+    height: 61px;
+    line-height: 61px;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+/* 底图 copy 胶囊字号 25；几何值在 .rga-advisor-copybtn 上按新版底图实测 */
+#rgaPoster.rga-advisor-mode .rga-advisor-copybtn {
+    font-size: 25px;
+}
+
+/* ---------- toast（原型：! + 文案的胶囊） ---------- */
+.rga-toast {
+    position: fixed;
+    left: 50%;
+    bottom: 18%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #3C3F43;
+    color: #FFF;
+    padding: 11px 19px;
+    border-radius: 999px;
+    font-size: 14px;
+    line-height: 1.5;
+    z-index: 2600;
+    max-width: calc(100vw - 48px);
+    text-align: center;
+}
+
+/* display:flex 会盖掉 hidden 属性的默认样式，必须显式兜一层 */
+.rga-toast[hidden] {
+    display: none !important;
+}
+
+.rga-toast-mark {
+    color: #F3B4A7;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1;
+    flex: none;
+}
+
+/* ---------- 省市区级联浮层（原型 .rg-cascader） ---------- */
+/* 尺寸 = 原型 poster 档（620px / 22px）按海报缩放 0.65 折算。
+   挂 body 上、position:fixed，所以不能用 1:1 的 620px，否则在缩放后的海报旁会显著偏大 */
+.rga-cascader {
+    position: fixed;
+    z-index: 2147483625;
+    width: 403px;
+    max-width: calc(100vw - 32px);
+    padding: 11px;
+    background: #FFFDF9;
+    border: 1px solid #E6C48B;
+    border-radius: 10px;
+    box-shadow: 0 10px 32px rgba(104, 78, 48, 0.16);
+    color: #34302B;
+    font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+.rga-cascader [hidden] {
+    display: none !important;
+}
+
+.rga-cascader button,
+.rga-cascader input {
+    font: inherit;
+}
+
+.rga-cascade-search {
+    display: block;
+    width: 100%;
+    height: 31px;
+    padding: 0 9px;
+    border: 1px solid #E0D4C1;
+    border-radius: 6px;
+    background: #fff;
+    color: #303033;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.rga-cascade-search:focus {
+    border-color: #EE6251;
+    box-shadow: 0 0 0 2px rgba(237, 98, 81, 0.11);
+}
+
+.rga-cascade-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 6px;
+    border-top: 1px solid #F0E5D4;
+}
+
+.rga-cascade-col {
+    min-width: 0;
+    height: 280px;
+    overflow-y: auto;
+    border-right: 1px solid #F0E5D4;
+    padding: 4px 3px;
+}
+
+.rga-cascade-col:last-child {
+    border-right: 0;
+}
+
+.rga-cascade-col small {
+    display: block;
+    padding: 2px 5px;
+    color: #968778;
+    font-size: 0.85em;
+}
+
+.rga-cascader button {
+    display: block;
+    width: 100%;
+    border: 0;
+    background: transparent;
+    text-align: left;
+    padding: 5px;
+    color: #3F3B36;
+    border-radius: 4px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.rga-cascader button:hover,
+.rga-cascader button:focus-visible {
+    background: #FFF0DD;
+    outline: 2px solid #EE8063;
+    outline-offset: -2px;
+}
+
+.rga-cascader button[aria-selected="true"] {
+    background: #FFF0E5;
+    color: #DC4334;
+    font-weight: 600;
+}
+
+.rga-cascade-placeholder {
+    color: #A19483;
+    padding: 7px 5px;
+    font-size: 0.9em;
+}
+
+.rga-cascade-results {
+    max-height: 280px;
+    overflow: auto;
+    margin-top: 6px;
+}
+
+.rga-cascade-results button {
+    white-space: normal;
+    line-height: 1.7;
+}
+
+.rga-cascade-results em {
+    color: #DD4837;
+    font-style: normal;
+    font-weight: 600;
+}
+
+.rga-cascade-foot {
+    margin-top: 5px;
+    padding: 4px 4px 0;
+    border-top: 1px solid #F0E5D4;
+    color: #9A8B78;
+    font-size: 0.85em;
+}
+
+@media (max-width: 620px) {
+    .rga-cascade-cols {
+        grid-template-columns: 1fr;
+    }
+
+    .rga-cascade-col {
+        height: auto;
+        max-height: 110px;
+        border-right: 0;
+        border-bottom: 1px solid #F0E5D4;
+    }
+
+    .rga-cascade-col:last-child {
+        border-bottom: 0;
+    }
+}

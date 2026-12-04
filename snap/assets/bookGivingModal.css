@@ -1,0 +1,757 @@
+/* 会员送书 · 支付成功领取弹窗
+ * @author Sheena
+ * @date 2026-11-23
+ * 作用域 .bg-，不复用也不影响 .modal / .member-* 既有样式
+ * 结构与比例对齐产品原型《会员送书_交互原型_V0.2》，整体按 900/1200 等比缩小
+ */
+
+/* 只作用于本弹窗根节点，避免影响同页 #center_vue 等既有 v-cloak 元素 */
+#bookGivingModal[v-cloak] {
+	display: none;
+}
+
+.bg-overlay {
+	position: fixed;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	z-index: 2147483000;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: rgba(0, 0, 0, 0.5);
+}
+
+.bg-card {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	width: 900px;
+	max-width: calc(100vw - 32px);
+	max-height: calc(100vh - 40px);
+	overflow: auto;
+	font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+	color: #111111;
+	background-color: #FFFFFF;
+	border: 1px solid #D7DCE5;
+	border-radius: 16px;
+	box-shadow: 0 5px 24px rgba(0, 0, 0, 0.07);
+	box-sizing: border-box;
+}
+
+/* ==================== 头部 ==================== */
+
+.bg-header {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	height: 58px;
+	padding: 0 28px;
+	border-bottom: 1px solid #E7E8EC;
+}
+
+.bg-header-title {
+	font-size: 22px;
+	font-weight: 700;
+	line-height: 1.3;
+	color: #111111;
+}
+
+/* 红条压在分隔线上，左边与标题左边缘对齐 */
+.bg-header-bar {
+	position: absolute;
+	left: 28px;
+	bottom: -2px;
+	width: 33px;
+	height: 3px;
+	background-color: #FF3136;
+	border-radius: 2px;
+}
+
+.bg-close {
+	padding: 0;
+	font-size: 24px;
+	font-weight: 400;
+	line-height: 1;
+	color: #999999;
+	cursor: pointer;
+	background: none;
+	border: none;
+}
+
+.bg-close:hover {
+	color: #333333;
+}
+
+/* ==================== 主体两栏 4:6 ==================== */
+
+.bg-body {
+	display: grid;
+	grid-template-columns: 40% 60%;
+	min-height: 510px;
+	padding: 16px 0 24px 0;
+}
+
+.bg-left {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	min-width: 0;
+	padding: 0 12px 0 28px;
+	border-right: 1px solid #CBD0DA;
+}
+
+.bg-left-main {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	padding-bottom: 68px;
+	text-align: center;
+}
+
+.bg-success-icon {
+	width: 64px;
+	height: 64px;
+	margin-bottom: 22px;
+}
+
+.bg-left-title {
+	margin: 0 0 22px 0;
+	font-size: 28px;
+	font-weight: 700;
+	line-height: 1.4;
+	color: #111111;
+}
+
+.bg-left-text {
+	margin: 0;
+	font-size: 17px;
+	line-height: 1.8;
+	color: #555555;
+}
+
+.bg-unclaimed {
+	margin: 10px 0 0 0;
+	font-size: 12px;
+	line-height: 1.8;
+	color: #9A7B56;
+}
+
+.bg-actions {
+	width: 100%;
+}
+
+/* ==================== 右栏 ==================== */
+
+.bg-right {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	padding: 0 27px 0 21px;
+}
+
+.bg-right-title {
+	margin: 0 0 16px 0;
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 1.45;
+	color: #111111;
+	white-space: nowrap;
+}
+
+.bg-right-title em {
+	font-style: normal;
+	color: #FF3038;
+}
+
+/* 书籍横条 */
+.bg-book {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	min-height: 110px;
+	padding: 5px 18px;
+	background-color: #FFF2F6;
+	border-radius: 10px;
+	box-sizing: border-box;
+}
+
+.bg-book-cover {
+	flex-shrink: 0;
+	width: 81px;
+	height: 100px;
+	object-fit: contain;
+	border-radius: 4px;
+}
+
+/* 仅在封面未配置时给占位底色，真实图片必须透明 */
+.bg-book-cover-empty {
+	background-color: #E4E4E7;
+}
+
+.bg-book-info {
+	min-width: 0;
+}
+
+.bg-book-name {
+	margin: 0 0 5px 0;
+	font-size: 17px;
+	font-weight: 600;
+	line-height: 1.45;
+	color: #333333;
+	white-space: nowrap;
+}
+
+.bg-book-meta {
+	margin: 0 0 5px 0;
+	font-size: 14px;
+	line-height: 1.5;
+	color: #666666;
+}
+
+.bg-guide {
+	margin: 0;
+	font-size: 16px;
+	font-weight: 500;
+	line-height: 1.5;
+	color: #FF393E;
+	white-space: nowrap;
+}
+
+/* ==================== 表单 ==================== */
+
+.bg-form {
+	padding-top: 9px;
+}
+
+.bg-form label {
+	display: block;
+	margin-bottom: 5px;
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1.5;
+	color: #111111;
+}
+
+.bg-form label em {
+	font-style: normal;
+	color: #EF5555;
+}
+
+.bg-paste-box {
+	position: relative;
+}
+
+.bg-textarea {
+	display: block;
+	width: 100%;
+	height: 72px;
+	min-height: 72px;
+	padding: 8px 100px 8px 10px;
+	font-family: inherit;
+	font-size: 13px;
+	line-height: 1.45;
+	color: #333333;
+	resize: vertical;
+	background-color: #FFFFFF;
+	border: 1px solid #C3C9D4;
+	border-radius: 6px;
+	outline: none;
+	box-sizing: border-box;
+}
+
+.bg-paste-btn {
+	position: absolute;
+	top: 41px;
+	right: 10px;
+	padding: 5px 10px;
+	font-family: inherit;
+	font-size: 12px;
+	color: #222222;
+	cursor: pointer;
+	background-color: #F8F9FA;
+	border: 1px solid #C3C9D4;
+	border-radius: 5px;
+}
+
+.bg-paste-btn:hover {
+	border-color: #FF7875;
+	color: #FF4D4F;
+}
+
+.bg-repaste-link {
+	padding: 4px 0;
+	font-size: 12px;
+	color: #E35C50;
+	cursor: pointer;
+	background: none;
+	border: 0;
+}
+
+.bg-inline-tip {
+	margin-top: 8px;
+	padding: 8px 10px;
+	font-size: 12px;
+	line-height: 18px;
+	color: #8C4530;
+	background-color: #FFF0EE;
+	border: 1px solid #F1C2AE;
+	border-radius: 5px;
+}
+
+.bg-field {
+	position: relative;
+	margin-top: 8px;
+}
+
+.bg-input {
+	width: 100%;
+	height: 35px;
+	padding: 8px 10px;
+	font-family: inherit;
+	font-size: 13px;
+	line-height: 1.45;
+	color: #333333;
+	background-color: #FFFFFF;
+	border: 1px solid #C3C9D4;
+	border-radius: 6px;
+	outline: none;
+	box-sizing: border-box;
+}
+
+.bg-input:focus,
+.bg-textarea:focus {
+	border-color: #FF7875;
+	outline: 2px solid rgba(255, 77, 79, 0.2);
+}
+
+.bg-input-error {
+	border-color: #E65A5A;
+}
+
+.bg-region-button {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+	height: 35px;
+	padding: 8px 10px;
+	font-family: inherit;
+	font-size: 13px;
+	line-height: 1.45;
+	color: #999999;
+	text-align: left;
+	cursor: pointer;
+	background-color: #FFFFFF;
+	border: 1px solid #C3C9D4;
+	border-radius: 6px;
+	box-sizing: border-box;
+}
+
+.bg-region-button-filled {
+	color: #333333;
+}
+
+.bg-arrow-down {
+	font-size: 12px;
+	color: #BBBBD0;
+}
+
+.bg-error-text {
+	margin-top: 4px;
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 18px;
+	color: #DC4343;
+}
+
+.bg-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 18px;
+}
+
+.bg-privacy {
+	margin: 14px 0 10px 0;
+	font-size: 12px;
+	line-height: 1.6;
+	color: #777777;
+}
+
+.bg-right-actions {
+	margin-top: auto;
+	padding-top: 8px;
+}
+
+/* ==================== 按钮 ==================== */
+
+.bg-btn {
+	height: 41px;
+	padding: 0 12px;
+	font-family: inherit;
+	font-size: 17px;
+	font-weight: 600;
+	line-height: 1.3;
+	color: #FFFFFF;
+	cursor: pointer;
+	background-color: #FF3439;
+	border: 1px solid #FF3439;
+	border-radius: 8px;
+}
+
+.bg-btn:hover {
+	background-color: #F02A30;
+	border-color: #F02A30;
+}
+
+.bg-btn:disabled {
+	opacity: 0.5;
+	cursor: wait;
+}
+
+.bg-experience-btn {
+	width: 100%;
+	color: #111111;
+	background-color: #FFFFFF;
+	border-color: #AEB5C1;
+}
+
+.bg-experience-btn:hover {
+	color: #111111;
+	background-color: #F7F8FA;
+	border-color: #AEB5C1;
+}
+
+.bg-submit-btn {
+	width: 100%;
+}
+
+/* ==================== 二维码 ==================== */
+
+.bg-qr {
+	display: grid;
+	place-items: center;
+	width: 162px;
+	height: 159px;
+	margin: 0 auto;
+	font-size: 18px;
+	color: #555555;
+	background-color: #E4E4E7;
+	border: 0;
+}
+
+.bg-qr-img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+
+.bg-qr-area {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 20px;
+	padding: 0;
+	text-align: center;
+}
+
+.bg-qr-area-note {
+	margin: 0;
+	font-size: 17px;
+	line-height: 1.7;
+	color: #555555;
+}
+
+.bg-qr-area-note strong {
+	font-weight: 600;
+	color: #FF3038;
+}
+
+/* ==================== 已提交态 ==================== */
+
+.bg-submitted {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding: 0;
+	text-align: center;
+	color: #555555;
+}
+
+.bg-submitted-title {
+	margin: 0 0 12px 0;
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 1.5;
+	color: #111111;
+}
+
+.bg-submitted-desc {
+	margin: 0;
+	font-size: 17px;
+	line-height: 1.7;
+	color: #555555;
+}
+
+.bg-submitted .bg-qr {
+	margin: 27px 0 18px 0;
+}
+
+.bg-contact {
+	margin: 0;
+	font-size: 16px;
+	line-height: 1.7;
+	color: #555555;
+}
+
+/* ==================== 地区面板 ==================== */
+
+.bg-region-panel {
+	position: absolute;
+	top: 60px;
+	left: 0;
+	z-index: 3;
+	width: 100%;
+	background-color: #FFFFFF;
+	border: 1px solid #EEEEEE;
+	border-radius: 6px;
+	box-shadow: 0 5px 18px rgba(0, 0, 0, 0.13);
+	box-sizing: border-box;
+}
+
+.bg-region-tabs {
+	display: flex;
+	flex-wrap: wrap;
+	padding: 8px 10px;
+	border-bottom: 1px solid #F0F0F0;
+}
+
+.bg-region-tab {
+	margin-right: 12px;
+	padding: 2px 3px;
+	font-size: 13px;
+	color: #999999;
+	cursor: pointer;
+	border-bottom: 2px solid transparent;
+}
+
+.bg-region-tab-active {
+	color: #FF4D4F;
+	border-bottom-color: #FF4D4F;
+}
+
+.bg-region-tab-done {
+	color: #333333;
+}
+
+.bg-region-options {
+	max-height: 180px;
+	overflow-y: auto;
+	padding: 6px 10px 10px 10px;
+}
+
+.bg-region-option {
+	padding: 6px 5px;
+	font-size: 13px;
+	color: #333333;
+	cursor: pointer;
+	border-radius: 4px;
+}
+
+.bg-region-option:hover {
+	background-color: #FFF5F4;
+}
+
+.bg-region-option-active {
+	color: #FF4D4F;
+	background-color: #FFF1F0;
+}
+
+.bg-region-empty {
+	padding: 8px 5px;
+	font-size: 13px;
+	color: #999999;
+}
+
+.bg-region-retry {
+	color: #2A99FE;
+	cursor: pointer;
+}
+
+.bg-loading {
+	display: flex;
+	flex: 1;
+	align-items: center;
+	justify-content: center;
+	min-height: 180px;
+	font-size: 15px;
+	color: #999999;
+}
+
+/* ==================== Toast ==================== */
+
+.bg-toast {
+	position: fixed;
+	top: 18%;
+	left: 50%;
+	z-index: 2147483001;
+	display: flex;
+	align-items: center;
+	padding: 12px 18px;
+	font-size: 14px;
+	line-height: 1.5;
+	color: #8C4530;
+	background-color: #FFF4ED;
+	border: 1px solid #F1C2AE;
+	border-radius: 6px;
+	box-shadow: 0 8px 35px rgba(0, 0, 0, 0.13);
+	transform: translateX(-50%);
+}
+
+.bg-toast-close {
+	margin-left: 10px;
+	font-size: 18px;
+	line-height: 1;
+	color: #B5796A;
+	cursor: pointer;
+}
+
+/* ==================== 窄屏 ==================== */
+
+@media screen and (max-width: 800px) {
+	.bg-card {
+		max-width: calc(100vw - 24px);
+	}
+
+	.bg-header {
+		height: 50px;
+		padding: 0 18px;
+	}
+
+	.bg-header-title {
+		font-size: 18px;
+	}
+
+	.bg-header-bar {
+		left: 18px;
+	}
+
+	.bg-body {
+		grid-template-columns: 1fr;
+		min-height: 0;
+		padding: 0;
+	}
+
+	.bg-left {
+		padding: 20px;
+		border-right: 0;
+		border-bottom: 1px solid #DDDDDD;
+	}
+
+	.bg-left-main {
+		padding-bottom: 18px;
+	}
+
+	.bg-success-icon {
+		margin-bottom: 14px;
+	}
+
+	.bg-left-title {
+		margin-bottom: 10px;
+		font-size: 24px;
+	}
+
+	.bg-left-text {
+		font-size: 15px;
+	}
+
+	.bg-experience-btn {
+		height: 40px;
+		font-size: 16px;
+	}
+
+	.bg-right {
+		padding: 20px;
+	}
+
+	.bg-right-title {
+		font-size: 18px;
+		white-space: normal;
+	}
+
+	.bg-book {
+		gap: 12px;
+		min-height: 96px;
+	}
+
+	.bg-book-cover {
+		width: 64px;
+		height: 84px;
+	}
+
+	.bg-book-name {
+		font-size: 15px;
+		white-space: normal;
+	}
+
+	.bg-book-meta {
+		font-size: 12px;
+	}
+
+	.bg-guide {
+		font-size: 14px;
+		white-space: normal;
+	}
+
+	.bg-textarea {
+		height: 84px;
+		min-height: 84px;
+		padding-right: 10px;
+		padding-bottom: 34px;
+	}
+
+	.bg-paste-btn {
+		top: 66px;
+	}
+
+	.bg-grid {
+		gap: 10px;
+	}
+
+	.bg-right-actions {
+		padding-top: 10px;
+	}
+
+	.bg-btn {
+		height: 40px;
+		font-size: 16px;
+	}
+
+	.bg-qr-area-note {
+		font-size: 15px;
+	}
+
+	.bg-submitted-title {
+		font-size: 20px;
+	}
+
+	.bg-submitted-desc,
+	.bg-contact {
+		font-size: 15px;
+	}
+
+	.bg-region-panel {
+		top: 56px;
+	}
+}
+

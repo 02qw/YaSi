@@ -1,0 +1,1146 @@
+/* ========== 两个入口（幽灵态 / 实心态）：只改样式，显示条件仍由服务端下发 ========== */
+    .ca-entry {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        border-radius: 999px;
+        cursor: pointer;
+        font-family: inherit;
+        white-space: nowrap;
+        -webkit-tap-highlight-color: transparent;
+    }
+    .ca-entry .ca-ic,
+    .ca-entry .ca-arw {
+        display: inline-flex;
+        align-items: center;
+        flex: none;
+    }
+    .ca-entry svg {
+        display: block;
+    }
+    .ca-entry .ca-ic svg {
+        width: 1.12em;
+        height: 1.12em;
+    }
+    .ca-entry .ca-arw svg {
+        width: 0.9em;
+        height: 0.9em;
+    }
+
+    /* ① 右上角常驻：幽灵态 */
+    .ca-top-entry {
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        display: none;
+        align-items: center;
+        height: 34px;
+        padding: 0 12px 0 13px;
+        gap: 7px;
+        font-size: 13.5px;
+        font-weight: 600;
+        background: #FEF8F8;
+        border: 1px solid #F0CACD;
+        color: #C4463C;
+        line-height: 1;
+        z-index: 20;
+    }
+    .ca-top-entry:hover {
+        background: #FFF1F2;
+        border-color: #F2B7BC;
+    }
+    .ca-top-entry:active {
+        background: #FFE9EB;
+        transform: translateY(-50%) scale(0.985);
+    }
+
+    /* 阅读页有「切换新版/旧版」时，入口改挂到面包屑下方单独一行 */
+    .ca-top-row {
+        display: none;
+        justify-content: flex-end;
+        margin-top: -10px;
+        padding: 4px 0 12px 0;
+    }
+    .ca-top-row .ca-top-entry {
+        position: static;
+        transform: none;
+    }
+    .ca-top-row .ca-top-entry:active {
+        transform: scale(0.985);
+    }
+
+    /* ② 解析墙：实心态 */
+    .ca-wall-entry {
+        height: 44px;
+        padding: 0 24px 0 21px;
+        gap: 10px;
+        margin: 14px auto 0;
+        font-size: 15px;
+        font-weight: 700;
+        background: linear-gradient(180deg, #EE6E61 0%, #EA5344 100%);
+        color: #fff;
+        box-shadow: 0 10px 22px -8px rgba(233, 80, 66, 0.55), 0 2px 6px rgba(233, 80, 66, 0.14);
+    }
+    .ca-wall-entry:hover {
+        transform: translateY(-1px);
+        background: linear-gradient(180deg, #F07366 0%, #EC5748 100%);
+        box-shadow: 0 14px 26px -8px rgba(233, 80, 66, 0.62), 0 3px 8px rgba(233, 80, 66, 0.18);
+    }
+    .ca-wall-entry:active {
+        transform: translateY(0);
+        box-shadow: 0 6px 14px -6px rgba(233, 80, 66, 0.5);
+    }
+
+    /* ========== 弹窗基座 ========== */
+    .ca-overlay {
+        position: fixed;
+        left: 0;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        background: rgba(38, 39, 48, 0.44);
+        padding: 24px;
+        box-sizing: border-box;
+        overflow: auto;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+        color: #383838;
+        font-size: 13px;
+        line-height: 1.5;
+        text-align: left;
+    }
+    #caModalOverlay {
+        z-index: 2147483000;
+    }
+    #caCloseConfirm {
+        z-index: 2147483050;
+        background: rgba(38, 39, 48, 0.34);
+    }
+    #caInfoOverlay {
+        z-index: 2147483100;
+        background: rgba(48, 40, 50, 0.5);
+    }
+    #caViewerOverlay {
+        z-index: 2147483200;
+        background: rgba(38, 39, 48, 0.44);
+    }
+    /* 矮视口（笔记本外接小屏/缩放后）：收窄内边距，保证 896×564 的舞台不产生滚动 */
+    @media (max-height: 640px) and (min-width: 901px) {
+        .ca-overlay {
+            padding: 10px;
+        }
+    }
+
+    /* 弹窗内按钮：鼠标点击后不要 Bootstrap 的黑色 focus 框；键盘 Tab 仍保留焦点环 */
+    .ca-overlay button:focus {
+        outline: none;
+    }
+    .ca-overlay button:focus-visible {
+        outline: 3px solid #446fd7;
+        outline-offset: 2px;
+    }
+
+    /* ========== 两列弹窗（896×564 = 原型 1454×916 × 0.616） ========== */
+    .ca-stage {
+        position: relative;
+        flex: 0 0 auto;
+        width: 896px;
+        height: 564px;
+        border-radius: 17px;
+        background: #fffafb;
+        box-shadow: 0 24px 70px rgba(37, 35, 46, 0.19);
+        overflow: hidden;
+        box-sizing: border-box;
+        color: #202022;
+        font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    }
+    /* 底图：设计导出的 1586×992（OSS）。注意它与原型内嵌的 1585×992 不是同一套画布——
+       卡片主体在两张图里的位置差约 3px、整体大 0.57%，直接照搬原型 viewBox 会把顶部白边裁掉。
+       下面这组值是按「内容比例」重算的等效裁切窗口（实现在 1440×900 下与原型逐行比对，
+       顶部白边与卡片分栏都能对上；与原型截图的整幅均差 mean≈8.7） */
+    .ca-poster-bg {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+        z-index: 0;
+        pointer-events: none;
+        background-image: url('assets/12151249_wqttnnmz.png');
+        background-repeat: no-repeat;
+        background-size: 109.011% 107.69%;
+        background-position: 50.373% 46.2%;
+    }
+    /* 站点全局样式会给 button/img 设 display，hidden 属性必须再压一次 */
+    .ca-stage [hidden] {
+        display: none !important;
+    }
+
+    /* 顶部：到期状态 */
+    .ca-head {
+        position: absolute;
+        left: 4.4%;
+        top: 3.3%;
+        right: 3%;
+        height: 17%;
+        z-index: 2;
+    }
+    .ca-title {
+        margin: 0;
+        font-size: 35.4px;
+        line-height: 1.28;
+        font-weight: 750;
+        letter-spacing: -0.49px;
+        white-space: nowrap;
+        color: #202022;
+    }
+    .ca-title em {
+        font-style: normal;
+        color: #ff302a;
+        font-size: 37.6px;
+        margin: 0 3px;
+    }
+    .ca-subtitle {
+        margin: 4.5px 0 0;
+        font-size: 17.3px;
+        line-height: 1.5;
+        color: #202022;
+    }
+    .ca-close {
+        position: absolute;
+        top: 2.4%;
+        right: 1.9%;
+        width: 30.5px;
+        height: 30.5px;
+        padding: 0;
+        display: grid;
+        place-items: center;
+        border: 0;
+        border-radius: 50%;
+        background: transparent;
+        color: #8b93a1;
+        font-size: 20.6px;
+        line-height: 1;
+        font-weight: 400;
+        font-family: inherit;
+        cursor: pointer;
+        z-index: 3;
+        transition: background 0.16s ease, color 0.16s ease;
+    }
+    .ca-close:hover {
+        background: rgba(255, 255, 255, 0.55);
+        color: #4d5563;
+    }
+    .ca-close:active {
+        background: rgba(255, 255, 255, 0.7);
+    }
+
+    /* 过渡句 */
+    .ca-bridge {
+        position: absolute;
+        top: 24.1%;
+        left: 4.8%;
+        margin: 0;
+        font-size: 17.7px;
+        font-weight: 700;
+        line-height: 1.5;
+        z-index: 2;
+    }
+
+    /* 两张卡：左 35% / 右 65% */
+    .ca-card {
+        position: absolute;
+        top: 30.35%;
+        height: 65.7%;
+        z-index: 2;
+        box-sizing: border-box;
+    }
+    .ca-card-buy {
+        left: 2.6%;
+        width: 32%;
+    }
+    .ca-card-act {
+        left: 36.3%;
+        width: 61.1%;
+    }
+    .ca-intro {
+        position: absolute;
+        top: 3.4%;
+        left: 6%;
+        right: 4%;
+    }
+    .ca-card-act .ca-intro {
+        left: 3.8%;
+    }
+    .ca-intro h3 {
+        margin: 0;
+        font-size: 20.2px;
+        line-height: 1.4;
+        font-weight: 750;
+        letter-spacing: -0.22px;
+        white-space: nowrap;
+        color: #202022;
+    }
+
+    /* 2026-11-28 1116周需求：右列标题后追加「* 到期可再次参与」。
+       参考图为深灰常规字重（实测文字核心色 #464444、笔画细），不是红色强调。 */
+    .ca-act-note {
+        margin-left: 6px;
+        font-size: 12.8px;
+        font-weight: 400;
+        letter-spacing: 0;
+        color: #464444;
+    }
+
+    /* 价格 / 奖励行 */
+    .ca-value-line {
+        position: absolute;
+        top: 14.2%;
+        left: 7%;
+        right: 4%;
+        height: 10.6%;
+        margin: 0;
+        display: flex;
+        align-items: center;
+        gap: 5.4px;
+        font-size: 17.7px;
+        white-space: nowrap;
+        color: #202022;
+    }
+    .ca-value-line strong {
+        font-size: 23.7px;
+        color: #ff4b40;
+        font-weight: 700;
+        line-height: 1;
+    }
+    .ca-card-act .ca-value-line {
+        left: 6.5%;
+    }
+
+    /* 左列：权益说明链 */
+    .ca-benefit-link {
+        position: absolute;
+        top: 29%;
+        left: 6%;
+        right: 4%;
+        padding: 0;
+        border: 0;
+        background: none;
+        text-align: left;
+        color: #657083;
+        font-size: 12.9px;
+        white-space: nowrap;
+        line-height: 1.6;
+        font-family: inherit;
+        cursor: pointer;
+    }
+    .ca-benefit-link:hover {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+
+    /* 按钮区 */
+    .ca-footer {
+        position: absolute;
+        left: 6%;
+        right: 5%;
+        bottom: 5.4%;
+    }
+    .ca-card-act .ca-footer {
+        left: 3%;
+        right: 3%;
+    }
+    .ca-btn-primary {
+        display: block;
+        width: 100%;
+        height: 43px;
+        min-height: 0;
+        padding: 5.4px 9px;
+        box-sizing: border-box;
+        border: 1px solid #ff453c;
+        border-radius: 13px;
+        background: linear-gradient(180deg, #ff796b 0%, #ff4b40 48%, #ff1d12 100%);
+        box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.61), 0 5px 12px rgba(241, 75, 64, 0.125);
+        color: #fff;
+        font-size: 20.4px;
+        line-height: 1.2;
+        font-weight: 700;
+        font-family: inherit;
+        text-align: center;
+        white-space: nowrap;
+        cursor: pointer;
+    }
+    .ca-btn-primary:hover:not(:disabled) {
+        background: linear-gradient(180deg, #ff6f61 0%, #fb4136 48%, #f3180c 100%);
+        box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.55), 0 7px 16px rgba(241, 75, 64, 0.2);
+    }
+    .ca-btn-primary:active:not(:disabled) {
+        box-shadow: inset 0 1px 2px rgba(160, 34, 26, 0.16), 0 3px 8px rgba(241, 75, 64, 0.16);
+    }
+    .ca-btn-primary:disabled {
+        cursor: default;
+        opacity: 0.65;
+    }
+    /* 提交中：保持主色，只加转圈（PRD 3.3.1 不置灰） */
+    .ca-btn-primary.is-busy:disabled {
+        opacity: 1;
+        background: linear-gradient(180deg, #ff796b 0%, #ff4b40 48%, #ff1d12 100%);
+        color: #fff;
+        cursor: progress;
+    }
+    .ca-btn-primary.is-busy:disabled::after {
+        content: "";
+        display: inline-block;
+        width: 0.9em;
+        height: 0.9em;
+        margin-left: 0.5em;
+        vertical-align: -0.12em;
+        border: 2px solid rgba(255, 255, 255, 0.55);
+        border-top-color: #fff;
+        border-radius: 50%;
+        animation: ca-spin 0.7s linear infinite;
+    }
+    @keyframes ca-spin {
+        to { transform: rotate(360deg); }
+    }
+
+    /* 右列：上传区 */
+    .ca-upload-details {
+        position: absolute;
+        top: 28.8%;
+        left: 3%;
+        right: 3%;
+        bottom: 19%;
+    }
+    .ca-section-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+    .ca-section-head h4 {
+        margin: 0;
+        font-size: 14.9px;
+        line-height: 1.5;
+        font-weight: 700;
+        white-space: nowrap;
+        color: #202022;
+    }
+    .ca-text-btn {
+        padding: 0;
+        border: 0;
+        background: none;
+        color: #0066e9;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+        font-size: 14.3px;
+        line-height: 1.5;
+        white-space: nowrap;
+        font-family: inherit;
+        cursor: pointer;
+    }
+    .ca-text-btn:hover {
+        color: #0052bb;
+    }
+
+    /* 驳回提示：正常态是浮在上传位上的浮层；驳回态落回文档流、压矮上传位 */
+    .ca-review {
+        position: absolute;
+        top: 35.8px;
+        left: 0;
+        right: 0;
+        z-index: 4;
+        padding: 17.9px;
+        box-sizing: border-box;
+        border: 1px solid #efc5cc;
+        border-radius: 8.6px;
+        background: #fffafa;
+        color: #8f3b22;
+        font-size: 14.8px;
+        line-height: 1.6;
+    }
+    .ca-review strong {
+        display: block;
+        font-weight: 700;
+    }
+    .ca-review p {
+        margin: 4.5px 0 0;
+        font-size: 12.5px;
+    }
+    .ca-last-shots-row {
+        position: absolute;
+        top: 4.5px;
+        right: 9px;
+    }
+    .ca-last-shots {
+        border: 0;
+        background: none;
+        padding: 0;
+        color: #a33b36;
+        font-size: 11.8px;
+        line-height: 1.4;
+        white-space: nowrap;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        font-family: inherit;
+        cursor: pointer;
+    }
+    .ca-last-shots:hover {
+        color: #8f2a25;
+    }
+    .ca-card-act.is-rejected .ca-review {
+        position: relative;
+        top: auto;
+        margin-top: 6.3px;
+        padding: 5.4px 77px 5.4px 9px;
+        max-height: 62.7px;
+        overflow: auto;
+        font-size: 12.7px;
+        line-height: 1.5;
+    }
+    .ca-card-act.is-rejected .ca-review p {
+        margin-top: 2.7px;
+        font-size: 12.1px;
+        overflow-wrap: anywhere;
+    }
+    .ca-card-act.is-rejected .ca-uploads {
+        margin-top: 9px;
+    }
+    .ca-card-act.is-rejected .ca-upload-tile {
+        height: 96.8px;
+    }
+    .ca-card-act.is-rejected .ca-upload-trigger {
+        gap: 2px;
+    }
+
+    .ca-uploads {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 11.6px;
+        margin-top: 14.3px;
+    }
+    .ca-upload {
+        position: relative;
+        min-width: 0;
+    }
+    .ca-upload-tile {
+        position: relative;
+        height: 117.4px;
+        border: 1.5px solid #ff4b40;
+        border-radius: 13.9px;
+        background: #fff;
+        overflow: hidden;
+        box-sizing: border-box;
+        transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+    }
+    /* 只在上传位可用时给反馈；审核中/已提交是只读，不做抬起 */
+    .ca-card-act:not(.is-locked) .ca-upload:hover .ca-upload-tile {
+        transform: translateY(-2px);
+        border-color: #ff3a2e;
+        background: #fff8f7;
+        box-shadow: 0 10px 22px -10px rgba(255, 75, 64, 0.55), 0 0 0 3px rgba(255, 75, 64, 0.1);
+    }
+    .ca-card-act:not(.is-locked) .ca-upload:hover .ca-upload-icon {
+        transform: translateY(-1px) scale(1.06);
+        background: linear-gradient(#ffd9e0, #ffc8d0);
+    }
+    .ca-card-act:not(.is-locked) .ca-upload:hover .ca-upload-trigger strong {
+        color: #ff4b40;
+    }
+    .ca-card-act:not(.is-locked) .ca-upload:active .ca-upload-tile,
+    .ca-upload.is-dragging .ca-upload-tile {
+        transform: translateY(0);
+        box-shadow: 0 4px 10px -6px rgba(255, 75, 64, 0.45);
+    }
+    .ca-upload.has-error .ca-upload-tile {
+        border-color: #b3261e;
+        box-shadow: 0 0 0 2px rgba(179, 38, 30, 0.09);
+    }
+    .ca-upload-trigger {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 4.9px;
+        width: 100%;
+        height: 100%;
+        padding: 9px;
+        border: 0;
+        background: transparent;
+        color: #222;
+        font-family: inherit;
+        cursor: pointer;
+        box-sizing: border-box;
+    }
+    .ca-upload-icon {
+        display: grid;
+        place-items: center;
+        width: 35.8px;
+        height: 35.8px;
+        margin-bottom: 2.2px;
+        border-radius: 50%;
+        background: linear-gradient(#ffe3e8, #ffd5db);
+        color: #ff4b40;
+        transition: transform 0.18s ease, background 0.18s ease;
+    }
+    .ca-upload-icon svg {
+        width: 24.6px;
+        height: 24.6px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2.7;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+    }
+    .ca-upload-trigger strong {
+        font-size: 16.5px;
+        line-height: 1.5;
+        font-weight: 700;
+        color: #222;
+        transition: color 0.18s ease;
+    }
+    .ca-upload-img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        background: #fff;
+        cursor: zoom-in;
+    }
+    .ca-upload-img:hover {
+        filter: brightness(0.97);
+    }
+    .ca-upload-name {
+        position: absolute;
+        left: 5px;
+        right: 5px;
+        top: 5px;
+        padding: 2px 4px;
+        border-radius: 3px;
+        background: rgba(255, 255, 255, 0.94);
+        color: #202022;
+        font-size: 11px;
+        line-height: 1.5;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    .ca-upload-actions {
+        position: absolute;
+        right: 5px;
+        bottom: 5px;
+        display: flex;
+        gap: 5px;
+    }
+    .ca-upload-actions button {
+        padding: 3px 7px;
+        border: 1px solid #e2c6cb;
+        border-radius: 4px;
+        background: #fffdfd;
+        color: #a33b36;
+        font-size: 11px;
+        line-height: 1.4;
+        font-family: inherit;
+        cursor: pointer;
+    }
+    .ca-card-act.is-locked .ca-upload-actions {
+        display: none;
+    }
+    .ca-repeat {
+        margin: 11.6px 0 0;
+        font-size: 12.8px;
+        line-height: 1.6;
+        text-align: center;
+        white-space: nowrap;
+        color: #202022;
+    }
+    .ca-card-act.has-review .ca-repeat {
+        display: none;
+    }
+    /* 栏内只保留红框，文案走 toast（PRD 3.2.5） */
+    .ca-field-error {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: -1px;
+        padding: 0;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+        border: 0;
+    }
+
+    /* 审核中 / 已通过：按钮位置换成状态通知 */
+    .ca-submit-note {
+        padding: 9px 12.5px;
+        box-sizing: border-box;
+        border: 1px solid #f6ced9;
+        border-radius: 12.5px;
+        background: linear-gradient(#fff7f9, #fff0f4);
+        text-align: center;
+    }
+    .ca-submit-note strong {
+        display: block;
+        color: #a02840;
+        font-size: 15.7px;
+        font-weight: 700;
+        line-height: 1.5;
+    }
+    .ca-submit-note p {
+        margin: 3.6px 0 0;
+        color: #6d7280;
+        font-size: 12.7px;
+        line-height: 1.6;
+    }
+
+    /* toast：上传失败类提示不占版面；bottom 由 JS 贴着底部动作区算 */
+    .ca-toast {
+        position: absolute;
+        left: 50%;
+        bottom: 14.2%;
+        z-index: 30;
+        max-width: 80%;
+        padding: 6.7px 13.4px;
+        border-radius: 30px;
+        background: rgba(43, 47, 54, 0.95);
+        color: #fff;
+        font-size: 12.7px;
+        line-height: 1.6;
+        text-align: center;
+        box-shadow: 0 8px 26px rgba(28, 32, 38, 0.15);
+        opacity: 0;
+        transform: translate(-50%, 10px);
+        pointer-events: none;
+        transition: opacity 0.18s ease, transform 0.18s ease;
+    }
+    .ca-toast.is-in {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+    .ca-toast::before {
+        content: "！";
+        display: inline-block;
+        margin-right: 4px;
+        font-weight: 800;
+        color: #FFB4A8;
+    }
+    .ca-toast[hidden] {
+        display: none;
+    }
+
+    /* ========== 关闭二次确认 ========== */
+    .ca-confirm {
+        width: 430px;
+        max-width: calc(100vw - 32px);
+        padding: 26px;
+        box-sizing: border-box;
+        border-radius: 20px;
+        background: #fff;
+        box-shadow: 0 18px 90px rgba(40, 32, 42, 0.2);
+        color: #202022;
+    }
+    .ca-confirm h3 {
+        margin: 0;
+        font-size: 17px;
+        line-height: 1.5;
+        font-weight: 600;
+    }
+    .ca-confirm p {
+        margin: 10px 0 0;
+        font-size: 13px;
+        line-height: 1.7;
+        color: #6d7280;
+    }
+    .ca-confirm-actions {
+        display: flex;
+        gap: 10px;
+        margin-top: 20px;
+    }
+    .ca-confirm-actions .ca-btn-primary,
+    .ca-confirm-actions .ca-btn-ghost {
+        flex: 1;
+        width: auto;
+        height: 44px;
+        min-height: 44px;
+        padding: 0 10px;
+        border-radius: 10px;
+        font-size: 16px;
+        font-weight: 700;
+        box-sizing: border-box;
+    }
+    .ca-btn-ghost {
+        display: block;
+        border: 1px solid #e2e5ea;
+        background: #f4f5f7;
+        box-shadow: none;
+        color: #3f4652;
+        font-family: inherit;
+        text-align: center;
+        cursor: pointer;
+    }
+    .ca-btn-ghost:hover {
+        background: #eceef1;
+    }
+
+    /* ========== 小浮层：截图示例 / 上一次提交的截图 ========== */
+    .ca-info {
+        position: relative;
+        width: 540px;
+        max-width: calc(100vw - 40px);
+        max-height: calc(100vh - 80px);
+        overflow: auto;
+        box-sizing: border-box;
+        padding: 26px;
+        border-radius: 20px;
+        background: #fff;
+        box-shadow: 0 18px 90px rgba(40, 32, 42, 0.2);
+        line-height: 1.7;
+    }
+    .ca-info h3 {
+        margin: 0 0 20px;
+        font-size: 22px;
+        font-weight: 700;
+        color: #252525;
+    }
+    .ca-info p,
+    .ca-info li {
+        font-size: 13.5px;
+        line-height: 1.8;
+        color: #697184;
+    }
+    .ca-info p {
+        margin: 8px 0;
+    }
+    .ca-info-close {
+        margin-top: 20px;
+        width: 100%;
+        height: 44px;
+        border: 1px solid #ebe4e6;
+        border-radius: 10px;
+        background: #f6f3f4;
+        color: #383838;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+        font-family: inherit;
+    }
+    .ca-info-close:hover {
+        background: #eee8ea;
+    }
+    .ca-shot-pair {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+    }
+    .ca-example-img {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-height: 62vh;
+        object-fit: contain;
+        border-radius: 6px;
+        background: #f6e9ed;
+        cursor: zoom-in;
+    }
+    .ca-example-caption {
+        margin: 8px 0 0;
+        font-size: 12px;
+        line-height: 1.5;
+        color: #8b8b8b;
+    }
+
+    /* ========== 看大图（滚轮缩放，右上角关闭） ========== */
+    .ca-viewer-stage {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: min(92vw, 1000px);
+        height: 82vh;
+        padding: 8px;
+        overflow: auto;
+        box-sizing: border-box;
+    }
+    .ca-viewer-img {
+        display: block;
+        max-width: 100%;
+        max-height: 100%;
+        border-radius: 12px;
+        background: #fff;
+        box-shadow: 0 26px 80px rgba(0, 0, 0, 0.4);
+    }
+    .ca-viewer-close {
+        position: fixed;
+        top: 16px;
+        right: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        border: 0;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.15);
+        color: #fff;
+        font-size: 30px;
+        line-height: 1;
+        font-family: inherit;
+        cursor: pointer;
+    }
+    .ca-viewer-close:hover {
+        background: rgba(255, 255, 255, 0.24);
+    }
+    .ca-viewer-close svg {
+        display: block;
+        width: 20px;
+        height: 20px;
+    }
+
+    /* ========== 窄屏兜底（站内报告页 min-width 1100，正常用不到；答卷完成页可能在手机上打开） ========== */
+    @media (max-width: 900px) {
+        .ca-overlay {
+            padding: 12px;
+        }
+        .ca-stage {
+            width: 100%;
+            height: auto;
+            border-radius: 20px;
+            background: #fffcfd;
+            box-shadow: 0 18px 60px rgba(37, 35, 46, 0.18);
+        }
+        .ca-poster-bg {
+            width: 0;
+            height: 0;
+            overflow: hidden;
+        }
+        .ca-head {
+            position: relative;
+            left: auto;
+            right: auto;
+            top: auto;
+            height: auto;
+            padding: 28px 22px 24px;
+            background: linear-gradient(125deg, #fff5f7, #ffe9ee);
+            border-bottom: 1px solid #f6e0e6;
+        }
+        .ca-title {
+            font-size: 24px;
+            white-space: normal;
+            line-height: 1.5;
+            letter-spacing: -0.4px;
+            padding-right: 12px;
+        }
+        .ca-title em {
+            font-size: 29px;
+            margin: 0 3px;
+        }
+        .ca-subtitle {
+            margin-top: 13px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .ca-close {
+            top: 5px;
+            right: 7px;
+            width: 32px;
+            height: 32px;
+            font-size: 29px;
+        }
+        .ca-bridge {
+            position: static;
+            margin: 23px 20px;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+        .ca-choices {
+            display: grid;
+            gap: 20px;
+            padding: 0 14px 22px;
+        }
+        .ca-card,
+        .ca-card-buy,
+        .ca-card-act {
+            position: relative;
+            left: auto;
+            top: auto;
+            width: auto;
+            height: auto;
+            padding: 24px 20px;
+            border: 1px solid #f2c8d2;
+            border-radius: 18px;
+            background: linear-gradient(140deg, #fff, #fff1f5);
+        }
+        .ca-intro,
+        .ca-card-act .ca-intro {
+            position: static;
+            left: auto;
+            right: auto;
+            top: auto;
+        }
+        .ca-intro h3 {
+            font-size: 22px;
+            white-space: normal;
+            letter-spacing: -0.3px;
+        }
+        .ca-value-line,
+        .ca-card-act .ca-value-line {
+            position: static;
+            height: auto;
+            margin: 20px 0 0;
+            padding: 15px 12px;
+            border: 1px solid #f5dce3;
+            border-radius: 12px;
+            background: #fff5f7;
+            gap: 6px;
+            font-size: 17px;
+            line-height: 1.6;
+            flex-wrap: wrap;
+            white-space: normal;
+        }
+        .ca-value-line strong {
+            font-size: 27px;
+        }
+        .ca-benefit-link {
+            position: static;
+            display: block;
+            margin-top: 20px;
+            font-size: 13px;
+            line-height: 1.8;
+            white-space: normal;
+        }
+        .ca-upload-details {
+            position: relative;
+            left: auto;
+            right: auto;
+            top: auto;
+            bottom: auto;
+            margin-top: 25px;
+        }
+        .ca-section-head {
+            gap: 10px;
+            align-items: flex-start;
+        }
+        .ca-section-head h4 {
+            font-size: 16px;
+            white-space: normal;
+        }
+        .ca-text-btn {
+            font-size: 14px;
+            line-height: 1.7;
+        }
+        .ca-uploads {
+            gap: 12px;
+            margin-top: 17px;
+        }
+        .ca-upload-tile,
+        .ca-card-act.is-rejected .ca-upload-tile {
+            height: 165px;
+            border-radius: 14px;
+        }
+        .ca-upload-trigger {
+            padding: 10px 6px;
+            gap: 6px;
+        }
+        .ca-upload-icon {
+            width: 43px;
+            height: 43px;
+            margin-bottom: 4px;
+        }
+        .ca-upload-icon svg {
+            width: 30px;
+            height: 30px;
+        }
+        .ca-upload-trigger strong {
+            font-size: 16px;
+        }
+        .ca-repeat {
+            margin-top: 20px;
+            font-size: 13px;
+            line-height: 1.8;
+            text-align: left;
+            white-space: normal;
+        }
+        .ca-review {
+            top: 40px;
+            padding: 20px;
+            font-size: 17px;
+        }
+        .ca-review p {
+            margin-top: 8px;
+            font-size: 14px;
+        }
+        .ca-card-act.is-rejected .ca-review {
+            margin-top: 12px;
+            padding: 12px 78px 12px 12px;
+            max-height: none;
+            overflow: visible;
+            font-size: 14px;
+        }
+        .ca-card-act.is-rejected .ca-review p {
+            margin-top: 5px;
+            font-size: 13px;
+        }
+        .ca-card-act.is-rejected .ca-uploads {
+            margin-top: 15px;
+        }
+        .ca-card-act.is-rejected .ca-upload-trigger {
+            gap: 6px;
+        }
+        .ca-field-error {
+            font-size: 12px;
+        }
+        .ca-footer,
+        .ca-card-act .ca-footer {
+            position: static;
+            left: auto;
+            right: auto;
+            margin-top: 22px;
+        }
+        .ca-btn-primary {
+            height: 52px;
+            min-height: 52px;
+            border-radius: 12px;
+            font-size: 20px;
+            padding: 12px;
+        }
+        .ca-submit-note {
+            padding: 16px 14px;
+            border-radius: 12px;
+        }
+        .ca-submit-note strong {
+            font-size: 17px;
+        }
+        .ca-submit-note p {
+            margin-top: 6px;
+            font-size: 13px;
+        }
+        .ca-toast {
+            position: fixed;
+            bottom: 25px;
+            width: max-content;
+            max-width: calc(100vw - 50px);
+            padding: 10px 18px;
+            font-size: 14px;
+            white-space: normal;
+        }
+        .ca-confirm {
+            padding: 20px;
+        }
+        .ca-shot-pair {
+            grid-template-columns: 1fr;
+        }
+        .ca-info {
+            padding: 20px;
+        }
+        .ca-viewer-stage {
+            width: 100vw;
+            height: 82vh;
+        }
+    }

@@ -1,0 +1,163 @@
+:root {
+  --bg: #f6f7f9;
+  --panel: #ffffff;
+  --line: #e5e7eb;
+  --text: #1f2328;
+  --muted: #6b7280;
+  --accent: #2563eb;
+  --accent-soft: #eff6ff;
+  --warn: #b45309;
+  --warn-soft: #fffbeb;
+  --ok: #047857;
+  --ok-soft: #ecfdf5;
+  --radius: 10px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei",
+    "PingFang SC", "Hiragino Sans GB", sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ---------- 顶栏 ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 12px 22px;
+  background: rgba(255, 255, 255, .92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+.brand { display: flex; align-items: center; gap: 12px; }
+.logo {
+  width: 38px; height: 38px; border-radius: 10px;
+  display: grid; place-items: center;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: #fff; font-weight: 700; font-size: 15px; letter-spacing: .5px;
+}
+.topbar h1 { margin: 0; font-size: 16px; font-weight: 650; }
+.sub { margin: 0; font-size: 12px; color: var(--muted); }
+.search-wrap { margin-left: auto; width: min(420px, 42vw); }
+#search {
+  width: 100%; padding: 9px 13px; border: 1px solid var(--line);
+  border-radius: 999px; font-size: 14px; outline: none; background: #fff;
+}
+#search:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+
+/* ---------- 布局 ---------- */
+.layout {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  height: calc(100vh - 63px);
+}
+.sidebar {
+  border-right: 1px solid var(--line);
+  background: var(--panel);
+  display: flex; flex-direction: column; min-height: 0;
+}
+.filters { display: flex; flex-wrap: wrap; gap: 6px; padding: 12px 12px 8px; }
+.chip {
+  padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px;
+  background: #fff; font-size: 12px; color: var(--muted); cursor: pointer;
+}
+.chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+.list { list-style: none; margin: 0; padding: 0 8px 16px; overflow-y: auto; }
+.list li {
+  padding: 9px 10px; border-radius: 8px; cursor: pointer; margin-bottom: 2px;
+  border: 1px solid transparent;
+}
+.list li:hover { background: #f3f4f6; }
+.list li.active { background: var(--accent-soft); border-color: #bfdbfe; }
+.list .row1 { display: flex; align-items: baseline; gap: 6px; }
+.list .code { font-size: 11px; color: var(--accent); font-weight: 600; }
+.list .name { font-size: 14px; font-weight: 550; }
+.list .row2 { font-size: 11.5px; color: var(--muted); display: flex; gap: 8px; }
+
+/* ---------- 主区 ---------- */
+.main { overflow-y: auto; padding: 22px 28px 90px; }
+.empty { color: var(--muted); padding: 60px 0; text-align: center; }
+
+.doc-head { margin-bottom: 14px; }
+.doc-head h2 { margin: 0 0 6px; font-size: 22px; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; font-size: 12.5px; color: var(--muted); }
+.meta span { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; }
+.meta .part { color: var(--accent); border-color: #bfdbfe; background: var(--accent-soft); }
+
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin: 18px 0 16px; }
+.tab {
+  padding: 8px 16px; border: none; background: none; cursor: pointer;
+  font-size: 14px; color: var(--muted); border-bottom: 2px solid transparent; margin-bottom: -1px;
+}
+.tab.active { color: var(--accent); border-bottom-color: var(--accent); font-weight: 600; }
+
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 24px; }
+
+/* 题目 */
+.questions { font-size: 15px; }
+.questions p { margin: .5em 0; }
+.questions strong { font-weight: 650; }
+.blank {
+  display: inline-block; min-width: 92px; border-bottom: 1.5px solid var(--accent);
+  margin: 0 3px; color: var(--accent); text-align: center; letter-spacing: 1px;
+}
+.questions table { border-collapse: collapse; margin: 8px 0; }
+.questions td, .questions th { border: 1px solid var(--line); padding: 4px 8px; }
+
+/* 原文 */
+.transcript { font-size: 14.5px; }
+.tline { display: grid; grid-template-columns: 46px 1fr; gap: 10px; padding: 7px 0; border-bottom: 1px dashed #eef0f3; }
+.tline:last-child { border-bottom: none; }
+.tnum { color: #c3c7ce; font-size: 12px; text-align: right; padding-top: 3px; }
+.en { color: #111827; }
+.zh { color: #6b7280; font-size: 13.5px; margin-top: 2px; }
+.qmark {
+  display: inline-block; background: var(--ok-soft); color: var(--ok);
+  border: 1px solid #a7f3d0; border-radius: 5px; padding: 0 5px;
+  font-size: 11.5px; font-weight: 600; margin-left: 2px;
+}
+.tline.hit { background: #fffbeb; border-radius: 6px; }
+.tline.hit .en { font-weight: 550; }
+
+/* 答案 */
+.answer-note {
+  background: var(--warn-soft); border: 1px solid #fde68a; color: var(--warn);
+  border-radius: 8px; padding: 10px 14px; font-size: 13px; margin-bottom: 14px;
+}
+table.answers { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.answers th, table.answers td { border-bottom: 1px solid var(--line); padding: 9px 8px; vertical-align: top; text-align: left; }
+table.answers th { color: var(--muted); font-weight: 600; font-size: 12.5px; }
+table.answers td.num { width: 46px; color: var(--muted); }
+table.answers td.ans { width: 150px; font-weight: 650; color: var(--ok); }
+table.answers td.ans.missing { color: #9ca3af; font-weight: 400; }
+table.answers td.src { color: #4b5563; font-size: 13px; }
+table.answers tr:hover { background: #fafafa; cursor: pointer; }
+
+/* 播放器 */
+.player {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+  display: flex; align-items: center; gap: 14px;
+  padding: 10px 22px; background: rgba(255,255,255,.96);
+  border-top: 1px solid var(--line); backdrop-filter: blur(8px);
+}
+.player span { font-size: 13px; color: var(--muted); min-width: 200px; }
+.player audio { flex: 1; height: 36px; }
+
+@media (max-width: 860px) {
+  .layout { grid-template-columns: 1fr; height: auto; }
+  .sidebar { border-right: none; border-bottom: 1px solid var(--line); max-height: 42vh; }
+  .main { padding: 16px 14px 90px; }
+  .search-wrap { width: 100%; }
+  .topbar { flex-wrap: wrap; }
+}

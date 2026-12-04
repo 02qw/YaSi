@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>雅思听力机经 · 本地题库</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Ctext x='16' y='22' font-size='15' text-anchor='middle' fill='white'%3EJJ%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">机经</span>
+    <div>
+      <h1>雅思听力机经 · 本地题库</h1>
+      <p class="sub" id="stats">加载中…</p>
+    </div>
+  </div>
+  <div class="search-wrap">
+    <input id="search" type="search" placeholder="搜索编号 / 名称 / 场景 （按 / 聚焦）" autocomplete="off" />
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="filters" id="filters"></div>
+    <ul class="list" id="list"></ul>
+  </aside>
+
+  <main class="main" id="main">
+    <div class="empty">选择左侧任意一篇机经</div>
+  </main>
+</div>
+
+<footer class="player" id="player" hidden>
+  <span id="nowPlaying">—</span>
+  <audio id="audio" controls preload="metadata"></audio>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

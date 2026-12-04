@@ -1,0 +1,698 @@
+.lt-a {
+    /*padding: 0.4rem 1rem;*/
+    padding: 0.25rem !important;
+}
+
+.qt-c {
+    cursor: pointer;
+}
+.el-tooltip__popper {
+    border: white !important;
+    box-shadow: 0px 0px 4px rgba(0,0,0,.3) !important;
+    margin-left: -12px !important;
+    margin-bottom: 8px !important;
+    border-radius: 4px !important;
+}
+.el-switch__core {
+    height: 16px !important;
+    width: 30px !important;
+}
+.el-switch__core:after {
+    width: 10px !important;
+    height: 12px !important;
+}
+.el-switch__input {
+    display: none;
+}
+.el-switch.is-checked .el-switch__core::after {
+    margin-left: -11px !important;
+}
+
+
+.qp-wrap { position: relative; display:inline-block; font-family: "PingFang SC","Microsoft Yahei",Arial,sans-serif; }
+
+/* 按钮样式 */
+/* 上一题 / 下一题（图标与阅读解析页同款 pic9/pic10）
+   宽度约束：外层行容器是 flex-wrap:wrap + gap:8px，整组宽度必须与原胶囊持平才不换行，
+   故箭头用负外边距贴住胶囊、组内胶囊同步收窄（min-width/padding）——整组宽度≈原 100px。 */
+.qp-nav {
+    display:inline-flex;
+    align-items:center;
+    flex:0 0 auto;
+}
+
+.qp-nav-btn {
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:18px;
+    height:25px;
+    border-radius:6px;
+    cursor:pointer;
+    flex:0 0 auto;
+    user-select:none;
+}
+
+.qp-nav-btn:hover { background:#eef3f7; }
+
+/* 首题/末题：箭头置灰 + 鼠标不可点（class 由 singleHighlight.js 的 refreshAnswerNeighborDisabled 挂） */
+.qp-nav-btn.is-disabled { cursor:not-allowed; }
+.qp-nav-btn.is-disabled:hover { background:transparent; }
+.qp-nav-btn.is-disabled img { opacity:.3; filter:grayscale(1); }
+.qp-nav-btn img { display:block; width:18px; }
+
+.qp-nav .qp-btn {
+    min-width:76px;
+    padding:0 5px;
+}
+
+.qp-btn {
+    display:inline-flex;
+    align-items:center;
+    justify-content:space-between;
+    min-width:100px;
+    height:25px;
+    padding:0 10px;
+    border-radius:10px;
+    background:#f5f7fa;
+    border:1px solid #e6edf0;
+    color:#3b4a55;
+    cursor:pointer;
+    box-sizing:border-box;
+    font-size:14px;
+    user-select:none;
+}
+
+.qp-btn:focus,
+.qp-btn:active,
+.qp-btn:focus-visible {
+    outline: none;
+    box-shadow: none;
+}
+
+.qp-btn .label { padding: 2px 0px 0px 0px;color: #666666;font-size: 13px; }
+
+/* caret（小箭头）：使用 border 三角形，尺寸与按钮高度匹配 */
+.qp-btn .caret {
+    display:inline-block;
+    width:0;
+    height:0;
+    border-left:5px solid transparent;   /* 箭头宽度 */
+    border-right:5px solid transparent;
+    border-top:5px solid #9fb0bd;        /* 箭头高度 */
+    margin-left:4px;
+    box-sizing:content-box;
+    /* 垂直居中：由于按钮是 flex 对齐，caret 会自动在中线对齐 */
+}
+
+/* 打开状态：箭头朝上 */
+.qp-btn.open .caret {
+    border-top-color: transparent;
+    border-bottom:5px solid #9fb0bd;
+}
+
+/* 下拉面板 */
+.qp-panel {
+    position:absolute;
+    top:44px; /* btn height + gap */
+    right: 10px;
+    width:100px; /* 整体宽度，含两列 */
+    background:#fff;
+    border-radius:10px;
+    box-shadow:0 8px 24px rgba(16,38,70,0.12);
+    border: 1px solid rgba(0,0,0,0.04);
+    padding: 5px;
+    z-index: 1000;
+    box-sizing:border-box;
+}
+
+
+/* 网格：两列 */
+.qp-grid {
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 5px;
+}
+
+/* 单个项目样式 */
+.qp-item {
+    line-height:23px;
+    width: 43px;
+    height: 23px;
+    border-radius: 4px;
+    text-align:center;
+    font-size:14px;
+    cursor:pointer;
+    user-select:none;
+    border: 1px solid transparent;
+}
+
+/* 状态色 */
+.qp-item.done  { background:#e4f6dc; color:#54AA2A; }         /* 浅绿 - 做对/已完成 */
+.qp-item.wrong { background:#ffefee; color:#FF4B40; }         /* 浅红 - 做错 */
+.qp-item.active{ background:#67c23b; color:#fff;} /* 深绿 - 当前选中 */
+.qp-item.active1{ background:#FF4B40; color:#fff;} /* 深红 - 当前选中 */
+
+/* hover 效果（不覆盖 active） */
+.qp-item:not(.wrong):hover {
+    background:#67c23b; color:#fff;
+}
+
+/* hover 效果（不覆盖 active） */
+.qp-item:not(.done):hover {
+    background:#FF4B40; color:#fff;
+}
+
+.analysis-errors-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+.analysis-errors-head{
+    display: flex;
+    margin-top: 25px;
+}
+.analysis-errors-head-img{
+    margin-right: 7px;
+}
+.analysis-errors-head-name{
+    font-size: 13px;
+    font-family: "Microsoft YaHei","PingFang SC", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 500;
+    color: #333333;
+    text-align: left;
+}
+.analysis-errors-head-message{
+    width: 380px;
+    height: 92px;
+    padding: 10px;
+    background: #f6f7fa;
+    border-radius: 8px;
+    font-size: 13px;
+    font-family: "Microsoft YaHei","PingFang SC", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 700;
+    text-align: left;
+    color: #383838;
+    margin-top: 10px;
+    margin-right: 20px;
+}
+.analysis-errors-reply-btn{
+    width: 164px;
+    height: 34px;
+    background: #e5f3ff;
+    border: 1px solid #e0e9f7;
+    border-radius: 8px;
+    line-height: 34px;
+    text-align: center;
+    font-size: 13px;
+    font-family: "Microsoft YaHei","PingFang SC", "Helvetica Neue", Arial, sans-serif;
+    color: #383838;
+    cursor: pointer;
+}
+.analysis-errors-chat-bar{
+    width: calc(100% - 16px);
+    margin-top: 45px;
+    display: flex;
+    position: absolute;
+    top: -100px;
+    left: 6px;
+}
+.analysis-errors-chat-bar-input{
+    max-width: 450px;
+    width: calc(100% - 40px);
+    height: 40px;
+    background: #ffffff;
+    border: 1px solid #eef1f5;
+    border-radius: 21px;
+    position: relative;
+}
+.analysis-errors-chat-bar-input input{
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 21px;
+}
+.analysis-errors-chat-bar-input input .label{
+    padding: 2px 0px 0px 0px;
+}
+
+.analysis-errors-chat-bar-input input:focus,
+.analysis-errors-chat-bar-input input:active,
+.analysis-errors-chat-bar-input input:focus-visible {
+    outline: none;
+    box-shadow: none;
+}
+.analysis-errors-chat-bar-stop{
+    width: 40px;
+    height: 40px;
+    background: #eef1f5;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.analysis-errors-chat-bar-stop div{
+    width: 14px;
+    height: 14px;
+    background: #1890ff;
+    border-radius: 2px;
+}
+
+.chat-messages {
+    display: flex;
+    align-items: flex-start;
+    padding: 10px;
+    margin-bottom: 16px;
+    position: relative;
+
+}
+
+.chat-message-container {
+    width: 100%;
+    list-style: none;
+    padding: 0;
+}
+
+.chat-message {
+    margin-bottom: 15px;
+    border-radius: 5px;
+    padding: 8px 0px;
+
+}
+
+.chat-message-container > li.chat-reply:last-of-type {
+    margin-bottom: 80px;
+}
+.chat-message-container > li.chat-system:last-of-type {
+    margin-bottom: 60px;
+}
+.chat-message p{
+    white-space: pre-line
+}
+
+.chat-reply {
+    max-width: 470px;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 8px;
+    position: relative;
+    display: flex
+}
+
+.chat-question {
+    max-width: 470px;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 8px;
+    display: flex;
+    justify-content: flex-end;
+}
+.chat-system{
+    justify-content: center;
+}
+
+.chat-avatar {
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    overflow:hidden;
+    flex: 0 0 40px;
+    margin-right: 12px;
+}
+
+.chat-reply .chat-avatar { order: 0; margin-left: 0; margin-right: 12px; }
+.chat-question .chat-avatar { order: 2; margin-left: 12px; margin-right: 0; }
+/* 头像 img */
+.chat-avatar img { width:100%; height:100%; object-fit:cover; display:block; }
+
+/* 左侧 meta（姓名 + tag）和消息列 */
+.meta-wrap { display:flex; flex-direction:column; align-items:flex-start; }
+/* bot 的 meta 在头像右侧，上方显示名字 */
+.chat-reply .meta-wrap { margin-right: 8px; }
+
+/* 用户侧需要将 meta 放在右侧上方（如果需要显示姓名） */
+.chat-question .meta-wrap { margin-left: 8px; text-align:right; align-items:flex-end; }
+
+
+/* 姓名和 tag */
+.name-row {
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-bottom:6px;
+}
+.name-row .name {
+    font-weight:600;
+    color:#172a3a;
+    font-size:14px;
+}
+.name-row .tag {
+    background:#fff6f6;
+    color:#e24b4b;
+    font-size:12px;
+    padding:2px 6px;
+    border-radius:10px;
+    border:1px solid rgba(226,75,75,0.08);
+}
+
+/* 消息气泡 */
+.bubble {
+    max-width: calc(100% - 60px);
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size:14px;
+    line-height:1.5;
+    word-break: break-word;
+}
+
+/* bot：浅灰背景，左侧圆角更圆 */
+.chat-reply .bubble {
+    background:#f5f7f8;
+    color:#24343d;
+    border-radius: 8px;
+}
+
+/* user：浅蓝背景，右侧圆角更圆 */
+.chat-question .bubble {
+    background:#e8f5ff;
+    color:#0d3a66;
+    border-radius: 8px;
+    width: auto;
+}
+
+/* 小头像与用户名在 user 右侧时，气泡在左 */
+.chat-question .bubble { order: 1; }
+
+/* 操作按钮区域（复制图标） */
+.msg-actions {
+    margin-top: 6px;
+    display:flex;
+    justify-content:flex-end;
+    gap:8px;
+}
+
+/* 复制按钮图标 */
+.copy-icon { width:16px; height:16px; cursor:pointer; opacity:0.85 }
+.copy-icon:hover { opacity:1; transform:translateY(-1px); }
+
+/* 系统分割（上下文已清除） */
+.chat-system .ctx-clear {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:#9aa6ad;
+    font-size:12px;
+    padding: 8px 0;
+}
+.chat-system .ctx-clear .line {
+    height:1px; background:#e9eef0; flex:1 1 80px; border-radius:2px;
+}
+
+.chat-question div {
+    color: #383838;
+    text-align: left;
+}
+
+
+.chat-reply h1, .chat-reply h2, .chat-reply h3, .chat-reply h4, .chat-reply h5, .chat-reply h6, .chat-reply form, .chat-reply p, .chat-reply table, .chat-reply tr, .chat-reply td {
+    font-size: 13px !important;
+    line-height: 20px !important;
+}
+
+.chat-reply h1,.chat-reply h2, .chat-reply h3, .chat-reply h4, .chat-reply h5, .chat-reply h6,.chat-reply p ,.chat-reply li{
+    margin: 10px 0px !important;
+}
+.chat-reply ol li{
+     list-style: decimal;
+}
+.chat-reply ul li{
+    list-style: disc;
+}
+.chat-reply ul {
+    margin-left: 18px;
+}
+
+/* system 分割条样式（上下文已清除）*/
+.chat-system {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px 0;
+    pointer-events: none;
+}
+.chat-system div{
+    width: 100%;
+}
+
+
+
+/* 内部容器：左右线 + 居中文字 */
+.chat-system .ctx-clear {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+    font-size: 12px;
+    gap: 12px;
+    white-space: nowrap;
+    width: 100%;
+}
+
+/* 线条 */
+.chat-system .ctx-clear .line {
+    border: 1px solid #d6d6d6;
+    width: 164px;
+}
+
+/* 文字容器，背景色与页面背景相同以制造断开效果（如需圆角、内边距可调整） */
+.chat-system .ctx-clear .text {
+    padding: 0 10px;
+    color: #666;
+    font-size: 12px;
+    position: relative;
+}
+
+.msg-actions{
+    margin-top: 6px;
+    cursor: pointer;
+    display: flex;
+    justify-content: flex-start;
+    position: absolute;
+    bottom: -12px;
+}
+
+/* ========== 机经交流群组件核心样式 ========== */
+.group-card {
+    position: absolute;
+    /* 改为贴右侧，向左展开 */
+    top: -2px;
+    right: 1px;
+    width: 140px;
+    max-height: 32px;
+    overflow: hidden;
+    background: #FFEFEE;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    z-index: 10;
+}
+
+.group-card:hover {
+    width: 235px;
+    max-height: 320px;
+    border-radius: 12px;
+    box-shadow: 0 12px 32px rgba(0,0,0,0.12);
+}
+
+/* 默认展示区域 - 高度32px */
+.group-header {
+    height: 32px;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+    color: #222;
+    position: relative;
+    z-index: 2;
+}
+
+.group-title {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    flex-shrink: 1;
+}
+
+.group-arrow {
+    width: 14px;
+    height: 14px;
+    background: rgba(0,0,0,0.08);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+    flex-shrink: 0;
+}
+
+.group-card:hover .group-arrow {
+    transform: rotate(180deg);
+    background: rgba(0,0,0,0.12);
+}
+
+.group-arrow svg {
+    width: 10px;
+    height: 10px;
+    fill: #222;
+}
+
+/* 展开内容区域 */
+.group-body {
+    padding: 0 16px 16px;
+    color: #444;
+    opacity: 0;
+    transition: opacity 0.25s ease 0.1s;
+}
+
+.group-card:hover .group-body {
+    opacity: 1;
+}
+
+.group-subtitle {
+    font-size: 11px;
+    opacity: 0.9;
+    margin-bottom: 10px;
+    padding-top: 4px;
+}
+
+.group-desc {
+    font-size: 11px;
+    line-height: 1.7;
+    opacity: 0.95;
+    margin-bottom: 12px;
+}
+
+/* 二维码区域 */
+.qrcode-section {
+    background: rgba(0,0,0,0.04);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid rgba(0,0,0,0.08);
+}
+
+.qrcode-box {
+    width: 100px;
+    height: 100px;
+    background: #fff;
+    border-radius: 6px;
+    margin: 0 auto 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* 模拟二维码图案 */
+.qrcode-pattern {
+    width: 100px;
+    height: 100px;
+}
+
+
+
+.qrcode-box::before {
+    top: 7px;
+    left: 7px;
+}
+
+.qrcode-box::after {
+    bottom: 7px;
+    right: 7px;
+}
+
+.qrcode-label {
+    font-size: 10px;
+    opacity: 0.9;
+    font-weight: 500;
+    color: #444;
+}
+
+.qrcode-hint {
+    font-size: 9px;
+    opacity: 0.7;
+    margin-top: 2px;
+    color: #666;
+}
+
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+
+/* 2026-11-28 1116周需求：答案解析面板改成「答案行占多少、下面剩多少」的弹性分配。
+   原来下方原文区写死 height:calc(100% - 46px)，46px 是按答案行只有一行算的；
+   答案行一旦折行变高（平板折行 / 长答案换行），原文区和音频条就被顶出面板
+   （实测突出 20px），拖动分隔条按 #stDiv1.clientHeight 算的百分比也跟着偏。
+   答案行一行时剩余高度仍是 100%-46px，桌面端外观不变。 */
+#stDiv1 {
+    display: flex;
+    flex-direction: column;
+}
+#stDiv1 > .flex_item {
+    flex: 0 0 auto;
+}
+#stDiv1 > .sl-pager2 {
+    flex: 1 1 auto;
+    min-height: 0;
+    height: auto !important;
+    /* 原来的 calc(100% - 46px) 没把这块的 margin-bottom 算进去，弹性布局会把 15px 也算成占位，
+       导致整体上移 15px；这里抵消掉，桌面端高度与改前逐像素一致。 */
+    margin-bottom: 0;
+}
+
+/* 2026-11-28 1116周需求：平板答案解析行适配
+   右栏变窄时「答案区(固定 269px) + 加入错题本 + 题号胶囊」放不下（合计约 476px，
+   1120 视口下右栏仅剩约 400px），答案文字向右溢出、被按钮不透明底色盖住。
+   窄屏下让答案区吃掉按钮组之外的剩余宽度并可折行；极窄时整行换行。
+   2026-11-30：断点 1280 → 1400，覆盖 iPad 横屏（12.9/Air 13 为 1366px，13 吋 M4 为 1376px）；桌面端（>1400px）不受影响。 */
+@media (max-width: 1400px) {
+    #stDiv1 .question-index {
+        flex-wrap: wrap;
+        row-gap: 6px;
+    }
+    #stDiv1 .question-index > .sr-d {
+        flex: 1 1 0%;
+        width: auto !important;
+        min-width: 0;
+        /* 只在空格处换行（答案里的空格在 JSP 里已写成 &nbsp;<wbr>，视觉仍是不间断空格，
+           但给了浏览器断行机会）；只有单个词本身就超过整行时才在词内硬切。 */
+        overflow-wrap: break-word;
+        word-break: normal;
+    }
+    /* 放不下时先断在「用户答案 / 系统答案」之间：系统答案做成原子块，整段放不下就整体落到下一行，
+       不会把括号里的正确答案拆开，也不会把用户答案从中间切掉。 */
+    #stDiv1 .question-index > .sr-d .sys-answer {
+        display: inline-block;
+        max-width: 100%;
+    }
+    /* 窄屏脚本 getScreen() 给按钮写的是 margin-left:-110px，而 ieltsTest.js 全局把
+       .test-button 设成 position:absolute + width:97px，靠 margin-left 定位。
+       负值会让按钮直接压在答案文字上（需求反馈的现象）。窄屏下改回文档流，
+       由上面的可折行答案区腾空间，按钮与题号胶囊各占其位、互不覆盖。 */
+    #stDiv1 .question-index .listen-test-button {
+        position: static !important;
+        margin-left: 0 !important;
+    }
+}

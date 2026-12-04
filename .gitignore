@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+
+# 会话凭据（含登录 Cookie，不进版本库）
+out/auth_state.json
+
+# 下载临时文件
+*.part

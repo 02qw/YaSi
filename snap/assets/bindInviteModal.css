@@ -1,0 +1,206 @@
+/* =====================================================================
+ * 匹配邀约（绑定送会员）顶栏入口 + 绑定邀请弹窗
+ * UI 权威源：D:\file\学生端-机构绑定-原型-v-3.3.html（bp-* class 1:1 移植，
+ * 按铁律统一加 match-invite- 前缀防污染；CSS 变量收拢到容器作用域非 ：root）
+ * 2026-10-21 平台匹配二期 B 批
+ * ===================================================================== */
+
+/* ===== 顶栏入口（原型 .bind-notice-btn 系列，v-3.3 含 line-height:1 修复）===== */
+.match-invite-entry-btn{position:relative;float:none;margin:0 0 0 12px;display:inline-flex;align-items:center;justify-content:center;gap:7px;height:38px;padding:0 18px;background:#FFF3F0;border:1px solid #F3B6AA;border-radius:8px;font-size:14px;line-height:1;font-weight:600;color:#C0392B;cursor:pointer;transition:background .2s,border-color .2s,box-shadow .2s,color .2s,transform .2s;box-shadow:0 3px 10px rgba(192,57,43,.12);z-index:100}
+.match-invite-entry-btn.match-invite-entry-idle{background:#FFFFFF;border-color:#D6DDE7;color:#5B6B8A;box-shadow:0 1px 2px rgba(26,29,41,.04)}
+/* 原生 .top_dv span（23px/加粗字体族/vertical-align）对入口 span 的中和（对齐原型 .top_dv .bind-notice-btn 覆盖组） */
+.top_dv .match-invite-entry-btn span{padding-left:0;color:inherit;font-size:14px;font-family:inherit;vertical-align:middle}
+/* badge 在 .top_dv 下的专用覆盖组（.top_dv span 特异性高于基础 badge 规则，需同款抬升） */
+.top_dv .match-invite-entry-btn .match-invite-entry-badge{position:absolute;top:-7px;right:-7px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:#D9534F;color:#fff;font-size:11px;font-weight:600;line-height:20px;text-align:center}
+.match-invite-entry-btn:hover{background:#FFE7E0;border-color:#FFA593;color:#C4231A;box-shadow:0 4px 12px rgba(255,75,64,.18);transform:translateY(-1px)}
+.match-invite-entry-btn.match-invite-entry-idle:hover{background:#F7F9FC;border-color:#C2CCDA;color:#3E4C63;box-shadow:0 2px 8px rgba(26,29,41,.07)}
+.match-invite-entry-btn:active{transform:translateY(0);box-shadow:0 1px 3px rgba(217,45,32,.12)}
+.match-invite-entry-btn:focus{outline:none!important}
+.match-invite-entry-btn:focus-visible{outline:none!important;box-shadow:0 0 0 3px rgba(217,45,32,.18)}
+.match-invite-entry-btn .match-invite-entry-icon{display:inline-flex;width:18px;height:18px;flex:0 0 auto;font-size:0;margin-right:0}
+.match-invite-entry-btn .match-invite-entry-icon svg{display:block;width:18px;height:18px}
+.match-invite-entry-btn .match-invite-entry-badge{position:absolute;top:-7px;right:-7px;display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:#D9534F;color:#fff;font-size:11px;font-weight:600;line-height:1;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.match-invite-entry-btn.match-invite-entry-idle .match-invite-entry-badge{background:#C8CEDB;color:#fff}
+.match-invite-entry-btn .match-invite-entry-badge[hidden]{display:none}
+
+/* ===== 右下角悬浮入口（需求 3.1.2；原型 #bind-entry-float）===== */
+.match-invite-entry-float{position:fixed;right:24px;bottom:160px;z-index:9999;display:inline-flex}
+.match-invite-entry-float[hidden]{display:none!important}
+.match-invite-float-open{margin:0!important;box-shadow:0 10px 24px rgba(192,57,43,.22)}
+.match-invite-float-open span{font-size:14px;font-family:inherit;color:inherit}
+/* 右上角关闭按钮：不再显示数字，关掉后该位置不再出现 */
+.match-invite-float-close{position:absolute;top:-8px;right:-8px;z-index:101;width:20px;height:20px;padding:0;border:1px solid #E8C8C2;border-radius:50%;background:#fff;color:#C0392B;font-size:12px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,.14)}
+.match-invite-float-close:hover{background:#FFF3F0;border-color:#E0A99F}
+@media (max-width:768px){.match-invite-entry-float{right:16px;bottom:140px}}
+
+/* ===== 作用域 CSS 变量（原型 ：root 块收拢到容器，防全局污染）===== */
+.match-invite-overlay,.match-invite-toast-box{--mi-primary:#FF4B40;--mi-primary-hover:#FF6A5C;--mi-primary-active:#E0352F;--mi-primary-bg:#FFF3F2;--mi-success:#1A9D6D;--mi-success-bg:#EDF9F3;--mi-warning:#D4940A;--mi-warning-bg:#FFF8E6;--mi-danger:#D94040;--mi-danger-bg:#FFF0F0;--mi-info:#5B6B8A;--mi-info-bg:#F0F2F5;--mi-text-1:#1A1D29;--mi-text-2:#5B6B8A;--mi-text-3:#6E7A90;--mi-text-4:#C8CEDB;--mi-border:#D8DEE8;--mi-border-light:#E8EDF4;--mi-border-lighter:#F0F3F8;--mi-bg-layout:#F5F7FA;--mi-bg:#FFFFFF;--mi-bg-hover:#F8F9FC;--mi-radius-sm:6px;--mi-radius-md:8px;--mi-radius-lg:12px;--mi-shadow-lg:0 12px 28px rgba(26,29,41,0.10),0 4px 8px rgba(26,29,41,0.06);--mi-shadow-xl:0 24px 48px rgba(26,29,41,0.12),0 8px 16px rgba(26,29,41,0.06);--mi-space-xs:4px;--mi-space-sm:8px;--mi-space-md:12px;--mi-space-lg:16px;--mi-space-xl:20px;--mi-space-2xl:24px;--mi-space-3xl:32px}
+
+/* ===== 遮罩 + 弹窗骨架 ===== */
+.match-invite-overlay{position:fixed;top:0;right:0;bottom:0;left:0;background:rgba(26,29,41,0.45);z-index:2147483647;display:flex;align-items:center;justify-content:center;padding:24px;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.match-invite-overlay[hidden]{display:none}
+.match-invite-modal{position:relative;width:720px;max-width:100%;max-height:86vh;background:var(--mi-bg);border-radius:var(--mi-radius-lg);box-shadow:var(--mi-shadow-xl);display:flex;flex-direction:column;overflow:hidden;box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','Helvetica Neue',Arial,sans-serif;font-size:14px;line-height:1.6;color:var(--mi-text-1)}
+.match-invite-modal *,.match-invite-modal *::before,.match-invite-modal *::after{box-sizing:border-box}
+.match-invite-modal button{font-family:inherit}
+.match-invite-modal-head{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 var(--mi-space-2xl);border-bottom:1px solid var(--mi-border-lighter);flex:0 0 auto}
+.match-invite-modal-title{margin:0;font-size:16px;font-weight:600;color:var(--mi-text-1);display:flex;align-items:center;gap:8px}
+.match-invite-close{border:0;background:none;font-size:18px;color:var(--mi-text-3);cursor:pointer;width:32px;height:32px;border-radius:var(--mi-radius-sm);line-height:1}
+.match-invite-close:hover{background:var(--mi-bg-hover);color:var(--mi-text-1)}
+
+/* ===== 顶部说明区（2026-11-06 需求 3.1.3：左右结构 + 权益卡；原型 v1.33 .bp-hero 系列 1:1）===== */
+.match-invite-hero{position:relative;display:flex;align-items:center;gap:22px;padding:19px var(--mi-space-2xl) 17px;background:radial-gradient(circle at 92% 16%,rgba(255,145,115,.18),transparent 32%),linear-gradient(135deg,#FFF1EC 0%,#FFF8F5 52%,#FFFCFA 100%);border-bottom:1px solid #FFEAE3;flex:0 0 auto}
+.match-invite-hero[hidden]{display:none!important}
+.match-invite-hero-body{flex:1;min-width:0}
+.match-invite-hero-title{margin-top:0;font-size:23px;font-weight:700;color:#252832;line-height:1.4}
+.match-invite-hero-title em{font-style:normal;color:#E8402F}
+.match-invite-hero-claim{color:#D9362A;font-weight:800;background-image:linear-gradient(180deg,transparent 58%,rgba(255,92,78,.24) 58%,rgba(255,92,78,.24) 94%,transparent 94%);padding:0 2px}
+.match-invite-hero-sub{margin-top:6px;display:flex;align-items:flex-start;gap:6px;font-size:12.5px;color:#69758B;line-height:1.6}
+.match-invite-hero-sub.is-eyebrow{margin-top:12px;font-size:13px;line-height:20px;letter-spacing:.02em;color:#8D7C78}
+.match-invite-hero-sub strong{color:inherit;font-weight:700}
+.match-invite-hero-expiry{display:inline-flex;align-items:flex-start;gap:6px;margin-top:16px;padding:4px 10px;border-radius:6px;background:#FFF5E8;font-size:12px;line-height:19px;color:#91541C}
+.match-invite-hero-expiry i{flex:none;font-style:normal;line-height:18px}
+.match-invite-hero-expiry strong{font-weight:600;color:#884416}
+.match-invite-hero-agreed{display:flex;align-items:center;gap:8px;margin-top:15px;font-size:14px;line-height:22px;color:#6F625E}
+.match-invite-hero-agreed i{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:rgba(255,255,255,.72);font-style:normal;font-size:12px;color:#D55A47}
+.match-invite-hero-ticket{position:relative;z-index:1;width:168px;height:108px;flex:0 0 168px;display:flex;flex-direction:column;justify-content:center;padding:12px 15px;border:1px solid rgba(255,255,255,.38);border-radius:13px;background:radial-gradient(circle at 84% 13%,rgba(255,255,255,.24),transparent 29%),linear-gradient(145deg,#E63E2D 0%,#FF765B 100%);color:#fff;box-shadow:0 15px 28px rgba(184,54,37,.26),0 4px 10px rgba(184,54,37,.14);transform:rotate(1.5deg);overflow:hidden}
+.match-invite-ticket-eyebrow{font-size:12px;line-height:17px;font-weight:700;letter-spacing:.05em;color:rgba(255,255,255,.9)}
+.match-invite-ticket-price{display:flex;align-items:flex-start;gap:2px;margin-top:3px;line-height:1;color:#fff}
+.match-invite-ticket-price small{padding-top:4px;font-size:15px;font-weight:600;color:rgba(255,255,255,.92)}
+.match-invite-ticket-price strong{font-size:42px;font-weight:800;letter-spacing:-1.7px;text-shadow:0 2px 8px rgba(132,40,26,.14)}
+.match-invite-ticket-name{margin-top:4px;font-size:11.5px;line-height:16px;font-weight:600;color:rgba(255,255,255,.96);white-space:nowrap}
+
+/* ===== 状态 Tab ===== */
+.match-invite-tabs{display:flex;gap:28px;padding:0 var(--mi-space-2xl);border-bottom:1px solid var(--mi-border-lighter);flex:0 0 auto}
+.match-invite-tab{position:relative;padding:12px 0 11px;border:0;background:none;font-size:14px;color:var(--mi-text-2);cursor:pointer;font-family:inherit;white-space:nowrap;line-height:1.4}
+.match-invite-tab:hover{color:var(--mi-text-1)}
+.match-invite-tab.is-active{color:var(--mi-text-1);font-weight:600}
+.match-invite-tab.is-active::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--mi-primary);border-radius:2px}
+.match-invite-tab-n{display:inline-flex;align-items:center;justify-content:center;min-width:18px;height:18px;padding:0 5px;margin-left:6px;border-radius:9px;background:var(--mi-info-bg);color:var(--mi-text-2);font-size:11px;font-weight:400;vertical-align:1px}
+.match-invite-tab.is-active .match-invite-tab-n{background:var(--mi-primary-bg);color:var(--mi-primary)}
+
+/* ===== 列表区 ===== */
+.match-invite-list{flex:1 1 auto;min-height:0;overflow-y:auto;max-height:none;padding:var(--mi-space-md) var(--mi-space-2xl) var(--mi-space-sm)}
+.match-invite-group{margin-bottom:var(--mi-space-sm)}
+.match-invite-group-body{padding:0}
+.match-invite-row{border:1px solid var(--mi-border-light);border-radius:var(--mi-radius-md);padding:var(--mi-space-md) var(--mi-space-lg);margin-bottom:var(--mi-space-sm);background:var(--mi-bg)}
+.match-invite-row:hover{border-color:var(--mi-border)}
+.match-invite-card{padding:16px!important;border:1px solid #E5E9EE!important;border-radius:8px!important;background:#FFFFFF;box-shadow:0 2px 8px rgba(25,31,40,.03);cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease,background-color .16s ease}
+/* 卡片悬停上浮（原型 v1.33 .bp-card:hover 1:1） */
+.match-invite-card:hover{transform:translateY(-2px);border-color:#F1C9C1!important;box-shadow:0 10px 24px rgba(68,43,40,.09)}
+@media (prefers-reduced-motion:reduce){.match-invite-card{transition:none!important}.match-invite-card:hover{transform:none}}
+.match-invite-card-head{display:flex;align-items:flex-start;gap:12px;min-width:0}
+/* 头像：统一默认头像图（OSS），容器 40×40/8px 圆角裁切；终态卡灰度弱化 */
+.match-invite-avatar{width:40px;height:40px;flex:none;overflow:hidden;border-radius:8px}
+.match-invite-avatar .match-invite-avatar-img{display:block;width:100%;height:100%;object-fit:cover}
+.match-invite-avatar.is-muted .match-invite-avatar-img{filter:grayscale(1);opacity:.75}
+.match-invite-ident{flex:1;min-width:0}
+.match-invite-title-row{display:flex;align-items:center;gap:10px;min-width:0}
+.match-invite-org{font-size:14px;font-weight:600;color:#1D2129;line-height:21px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.match-invite-status{display:inline-flex;height:22px;flex:none;align-items:center;padding:0 8px;border-radius:4px;font-size:11px;font-weight:500;line-height:22px;white-space:nowrap}
+.match-invite-status.is-pending{background:#FFF3E0;color:#A15C00}
+.match-invite-status.is-success{background:#E9F8F0;color:#0B7A44}
+.match-invite-status.is-muted{background:#F0F2F5;color:#717A85}
+.match-invite-status.is-danger{background:#FFF0F0;color:#D94040}
+/* 福利 chip（需求 3.7，原型 .bp-welfare 1:1）：仅已绑定卡，黄=待发放 绿=已发放 */
+.match-invite-welfare{display:inline-flex;height:22px;flex:none;align-items:center;gap:4px;padding:0 8px;border-radius:4px;font-size:11px;font-weight:500;line-height:22px;white-space:nowrap}
+.match-invite-welfare svg{width:13px;height:13px}
+.match-invite-welfare.is-pending{background:#FFF3E0;color:#A15C00}
+.match-invite-welfare.is-success{background:#E9F8F0;color:#0B7A44}
+.match-invite-remain{flex:none;display:inline-flex;align-items:center;gap:4px;margin-top:2px;font-size:12px;line-height:18px;color:#8A929C}
+.match-invite-remain svg{width:13px;height:13px;color:#B0B7C0}
+.match-invite-meta{display:flex;flex-wrap:wrap;align-items:center;gap:5px 10px;margin-top:4px;font-size:12px;line-height:18px;color:#8A929C}
+.match-invite-mi{display:inline-flex;align-items:center;gap:5px}
+.match-invite-mi svg{width:13px;height:13px;color:#B0B7C0}
+.match-invite-msep{width:1px;height:11px;background:#E2E6EB}
+.match-invite-card-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:38px;margin-top:13px;padding-top:12px;border-top:1px solid #EEF0F3}
+.match-invite-hint{min-width:0;font-size:12px;line-height:18px;color:#8A929C}
+.match-invite-actions{display:flex;flex:none;align-items:center;gap:8px}
+.match-invite-actions .match-invite-btn{height:32px;padding:0 15px;border-radius:5px;font-size:12px;font-weight:500}
+.match-invite-actions .match-invite-act-block{color:#8A929C;font-weight:400;padding:0 6px}
+.match-invite-actions .match-invite-act-block:hover{color:#D94040;background:none}
+.match-invite-card .match-invite-confirm{margin-top:13px}
+
+/* ===== 四节点流程条（2026-11-06 需求 3.1.4/3.1.5；原型 v1.33 .bp-flow 系列 1:1）===== */
+.match-invite-flow{margin-top:11px;padding-top:10px;border-top:1px solid #F0F2F5}
+.match-invite-flow.is-pending{margin-top:12px;padding-top:0;border-top:0}
+.match-invite-flow-track{--mi-flow-progress:25%;position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:flex-start}
+.match-invite-flow-track::before,.match-invite-flow-track::after{content:"";position:absolute;top:9px;left:12.5%;height:2px;border-radius:2px}
+.match-invite-flow-track::before{right:12.5%;background:#E9EDF3}
+.match-invite-flow-track::after{width:var(--mi-flow-progress);max-width:75%;background:#FFC9BE}
+.match-invite-flow-node{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0;text-align:center}
+.match-invite-flow-dot{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:#fff;border:2px solid #DDE3EB;font-size:11px;line-height:1;color:#fff;box-sizing:border-box;transition:background .2s,border-color .2s}
+.match-invite-flow-node.is-done .match-invite-flow-dot{background:var(--mi-primary);border-color:var(--mi-primary)}
+.match-invite-flow-node.is-current .match-invite-flow-dot{border-color:var(--mi-primary);box-shadow:0 0 0 3px rgba(255,75,64,.13)}
+.match-invite-flow-node.is-current .match-invite-flow-dot::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--mi-primary)}
+.match-invite-flow-label{display:block;width:100%;font-size:11px;line-height:15px;color:#9AA1AD;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.match-invite-flow-node.is-done .match-invite-flow-label{color:#6F7888}
+.match-invite-flow-node.is-current .match-invite-flow-label{color:#1D2129;font-weight:600}
+.match-invite-flow-qr{padding:0;border:0;background:none;color:#1677FF;font-family:inherit;font-size:inherit;font-weight:400;line-height:inherit;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+.match-invite-flow-qr:hover{color:#0B5FCC}
+
+/* ===== 扫码添加老师微信层（2026-11-06 需求 3.1.6；原型 v1.33 .bp-qr 系列 1:1）===== */
+.match-invite-qr-overlay{position:absolute;top:0;right:0;bottom:0;left:0;z-index:5;display:flex;align-items:flex-start;justify-content:center;padding:24px;overflow-y:auto;background:rgba(26,29,41,.42);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+.match-invite-qr-overlay[hidden]{display:none}
+.match-invite-qr-card{width:360px;max-width:100%;margin:auto;padding:20px;border-radius:12px;background:#fff;box-shadow:var(--mi-shadow-xl);text-align:center;animation:match-invite-qr-in .18s ease-out}
+.match-invite-qr-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;text-align:left}
+.match-invite-qr-title{font-size:18px;line-height:26px;font-weight:700;color:var(--mi-text-1)}
+.match-invite-qr-teacher{margin-top:3px;font-size:12px;line-height:18px;color:var(--mi-text-3)}
+.match-invite-qr-benefit{margin-top:14px;padding:9px 12px;border-radius:7px;background:var(--mi-primary-bg);color:#C9362B;font-size:12.5px;font-weight:600;line-height:19px}
+.match-invite-qr-frame{width:196px;height:196px;margin:16px auto 0;padding:10px;border:1px solid #E4E8EE;border-radius:10px;background:#fff;box-shadow:0 3px 12px rgba(26,29,41,.06)}
+.match-invite-qr-img{display:block;width:100%;height:100%;object-fit:contain}
+.match-invite-qr-scan-hint{margin-top:11px;font-size:12px;line-height:18px;color:var(--mi-text-2)}
+.match-invite-qr-actions{display:flex;justify-content:center;margin-top:16px}
+@keyframes match-invite-qr-in{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+
+/* ===== 按钮 ===== */
+/* 聚焦框：去掉浏览器默认黑色 outline，键盘聚焦改用主题色细环（不影响鼠标点击） */
+.match-invite-modal button:focus{outline:none}
+.match-invite-modal button:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(255,75,64,.16)}
+.match-invite-btn{height:32px;padding:0 16px;border-radius:var(--mi-radius-md);font-size:13px;cursor:pointer;border:1px solid transparent;-webkit-transition:all .15s;transition:all .15s;display:inline-flex;align-items:center}
+.match-invite-btn:active{-webkit-transform:scale(.97);transform:scale(.97)}
+.match-invite-btn:disabled{opacity:.5;cursor:not-allowed}
+.match-invite-btn-primary{background:var(--mi-primary);color:#fff}
+.match-invite-btn-primary:hover{background:var(--mi-primary-hover)}
+.match-invite-btn-default{background:var(--mi-bg);color:var(--mi-text-1);border-color:var(--mi-border)}
+.match-invite-btn-default:hover{border-color:var(--mi-primary);color:var(--mi-primary)}
+.match-invite-btn-danger-text{background:none;color:var(--mi-danger);padding:0 8px}
+.match-invite-btn-danger-text:hover{color:#f55}
+.match-invite-btn-danger-solid{background:var(--mi-danger);color:#fff}
+.match-invite-btn-danger-solid:hover{background:#e03535}
+.match-invite-btn-link{background:none;color:var(--mi-primary);padding:0}
+
+/* ===== 行内二次确认 ===== */
+.match-invite-confirm{margin-top:var(--mi-space-md);background:var(--mi-danger-bg);border-radius:var(--mi-radius-md);padding:var(--mi-space-md) var(--mi-space-lg)}
+.match-invite-confirm-msg{font-size:13px;color:var(--mi-text-1);line-height:1.6}
+.match-invite-confirm-actions{display:flex;justify-content:flex-end;gap:var(--mi-space-sm);margin-top:var(--mi-space-sm)}
+
+/* ===== 空态 ===== */
+.match-invite-empty{text-align:center;padding:48px 0;font-size:14px;color:var(--mi-text-3)}
+/* 加载中态（需求：空态区分 加载中/无数据/加载失败） */
+.match-invite-loading{text-align:center;padding:48px 0;font-size:14px;color:#8A929C}
+.match-invite-empty .match-invite-btn-link{margin-left:8px}
+
+/* ===== 底部开关区 ===== */
+.match-invite-toggle-row{display:flex;align-items:center;justify-content:flex-end;height:52px;padding:0 var(--mi-space-2xl);border-top:1px solid var(--mi-border-lighter);flex:0 0 auto}
+.match-invite-toggle-group{display:inline-flex;align-items:center;gap:10px;cursor:pointer;-webkit-user-select:none;user-select:none}
+.match-invite-toggle-group:hover .match-invite-toggle-label{color:var(--mi-text-1)}
+.match-invite-toggle-group:hover .match-invite-switch{box-shadow:0 0 0 3px rgba(255,75,64,.10)}
+.match-invite-toggle-label{font-size:13px;color:var(--mi-text-2)}
+.match-invite-switch{width:44px;height:24px;border-radius:999px;background:var(--mi-border);border:0;position:relative;cursor:pointer;-webkit-transition:background .2s;transition:background .2s;flex:0 0 auto}
+.match-invite-switch-knob{position:absolute;top:2px;left:2px;width:20px;height:20px;border-radius:50%;background:#fff;-webkit-transition:-webkit-transform .2s;transition:transform .2s}
+.match-invite-switch.is-on{background:var(--mi-success)}
+.match-invite-switch.is-on .match-invite-switch-knob{-webkit-transform:translateX(20px);transform:translateX(20px)}
+
+/* ===== Toast ===== */
+.match-invite-toast-box{position:fixed;top:20px;left:50%;-webkit-transform:translateX(-50%);transform:translateX(-50%);z-index:2147483647;display:flex;flex-direction:column;align-items:center;gap:8px;pointer-events:none}
+.match-invite-toast{background:var(--mi-bg);border-radius:var(--mi-radius-md);padding:11px 18px;font-size:13px;color:var(--mi-text-1);box-shadow:var(--mi-shadow-lg);border-left:4px solid var(--mi-primary);-webkit-animation:match-invite-toast-in .25s ease;animation:match-invite-toast-in .25s ease}
+.match-invite-toast-success{border-left-color:var(--mi-success)}
+.match-invite-toast-warning{border-left-color:var(--mi-warning)}
+.match-invite-toast-info{border-left-color:var(--mi-info)}
+.match-invite-toast-out{opacity:0;-webkit-transform:translateY(-12px);transform:translateY(-12px);-webkit-transition:all .2s;transition:all .2s}
+@-webkit-keyframes match-invite-toast-in{from{opacity:0;-webkit-transform:translateY(-16px);transform:translateY(-16px)}to{opacity:1;-webkit-transform:translateY(0);transform:translateY(0)}}
+@keyframes match-invite-toast-in{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
+
+/* ===== 响应式与弱动效（原型同款）===== */
+@media (max-width:720px){.match-invite-card-head{flex-wrap:wrap}.match-invite-remain{margin-left:52px}.match-invite-card-foot{flex-direction:column;align-items:flex-start}.match-invite-actions{width:100%}.match-invite-actions .match-invite-btn{flex:1}}
+@media (prefers-reduced-motion:reduce){.match-invite-overlay,.match-invite-modal,.match-invite-btn,.match-invite-switch,.match-invite-toast{-webkit-transition:none!important;transition:none!important;-webkit-animation:none!important;animation:none!important}}

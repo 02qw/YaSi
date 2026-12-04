@@ -1,0 +1,123 @@
+/* ========== 场景词汇展示样式 ========== */
+
+/* 开关 + 译文的纵向容器 */
+.sv-toggle-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    margin-right: 40px;
+}
+.sv-row {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* 开关容器 */
+.sv-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: #383838;
+}
+.sv-toggle-text {
+    font-size: 13px;
+}
+
+/* 帮助图标 */
+.sv-help-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #ccc;
+    color: #fff;
+    font-size: 11px;
+    cursor: pointer;
+    position: relative;
+}
+.sv-help-tip {
+    position: absolute;
+    bottom: calc(100% + 15px);
+    right: auto;
+    left: -300px;
+    background: #333;
+    color: #fff;
+    padding: 5px 11px;
+    border-radius: 6px;
+    font-size: 11px;
+    width: 300px;
+    line-height: 1.6;
+    z-index: 999;
+    pointer-events: none;
+}
+.sv-help-tip p {
+    margin: 0 0 4px 0;
+}
+
+/* 原文标题行（label + 开关同行） */
+.sv-toggle-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8px;
+}
+/* 禁用状态 */
+.sv-toggle-disabled {
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+/* 高亮词汇 */
+.sv-w {
+    color: #71BE1E;
+    cursor: pointer;
+    position: relative;
+    z-index: 10;
+    font-weight: bold;
+}
+
+/* 确保父容器不裁剪 tooltip */
+.lt-a3,
+.lt-a2 {
+    overflow: visible !important;
+}
+
+/* 悬浮气泡（原始内容隐藏，由 JS 控制定位） */
+.sv-w .sv-tip {
+    display: none;
+}
+/* JS 定位的全局 tooltip 容器 */
+#sv-tooltip {
+    display: none;
+    position: fixed;
+    background: #333;
+    color: #fff;
+    padding: 5px 11px;
+    border-radius: 6px;
+    font-size: 12px;
+    white-space: normal;
+    word-break: break-word;
+    z-index: 99999;
+    min-width: 200px;
+    max-width: 320px;
+    pointer-events: auto;
+    opacity: 0.95;
+}
+#sv-tooltip .sv-def {
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+#sv-tooltip .sv-scene {
+    color: #fff;
+}
+#sv-tooltip .sv-freq {
+    display: block;
+    margin-top: 4px;
+    color: #5DC2FF;
+    text-decoration: underline;
+}
