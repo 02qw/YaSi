@@ -1,0 +1,66 @@
+{
+ "sId": "3463",
+ "name": "骑马之旅",
+ "items": [
+  {
+   "n": 1,
+   "en": "Might see large numbers of birds",
+   "answer": "birds",
+   "ans_zh": "鸟群"
+  },
+  {
+   "n": 2,
+   "en": "Type of accommodation: a tent Day one",
+   "answer": "tent",
+   "ans_zh": "帐篷"
+  },
+  {
+   "n": 3,
+   "en": "Final destination: mountains",
+   "answer": "mountains",
+   "ans_zh": "群山"
+  },
+  {
+   "n": 4,
+   "en": "Evening activity: chance to have a swim Day two",
+   "answer": "swim",
+   "ans_zh": "游泳"
+  },
+  {
+   "n": 5,
+   "en": "Explore the valley and have lunch by a waterfall",
+   "answer": "waterfall",
+   "ans_zh": "瀑布"
+  },
+  {
+   "n": 6,
+   "en": "Afternoon trip to a cave Tips for the holiday",
+   "answer": "cave",
+   "ans_zh": "洞穴"
+  },
+  {
+   "n": 7,
+   "en": "unsuitable if you have back problems",
+   "answer": "back",
+   "ans_zh": "背部"
+  },
+  {
+   "n": 8,
+   "en": "rocky paths so take boots Booking details",
+   "answer": "boots",
+   "ans_zh": "徒步靴"
+  },
+  {
+   "n": 9,
+   "en": "Book online to get a discount",
+   "answer": "discount",
+   "ans_zh": "折扣"
+  },
+  {
+   "n": 10,
+   "en": "Inform your insurance company about the type of holiday booked",
+   "answer": "insurance",
+   "ans_zh": "保险"
+  }
+ ]
+}

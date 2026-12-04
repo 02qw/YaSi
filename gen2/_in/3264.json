@@ -1,0 +1,66 @@
+{
+ "sId": "3264",
+ "name": "塑料展览会",
+ "items": [
+  {
+   "n": 31,
+   "en": "commercial celluloid used cotton",
+   "answer": "cotton",
+   "ans_zh": "棉花"
+  },
+  {
+   "n": 32,
+   "en": "experiments making plastics from milk products were unsuccessful",
+   "answer": "milk",
+   "ans_zh": "牛奶"
+  },
+  {
+   "n": 33,
+   "en": "earliest fabric to be produced was artificial silk",
+   "answer": "silk",
+   "ans_zh": "丝绸"
+  },
+  {
+   "n": 34,
+   "en": "first plastic produced in a laboratory",
+   "answer": "laboratory",
+   "ans_zh": "实验室"
+  },
+  {
+   "n": 35,
+   "en": "invented by a chemist called Hendrik Baekeland",
+   "answer": "chemist",
+   "ans_zh": "化学家"
+  },
+  {
+   "n": 36,
+   "en": "unusual because it becomes hard when heated Exhibition Problems with display:",
+   "answer": "hard",
+   "ans_zh": "变硬"
+  },
+  {
+   "n": 37,
+   "en": "older plastic objects may release acidic gases",
+   "answer": "gases",
+   "ans_zh": "气体"
+  },
+  {
+   "n": 38,
+   "en": "plastic objects degrade in light Popular exhibits:",
+   "answer": "light",
+   "ans_zh": "光线"
+  },
+  {
+   "n": 39,
+   "en": "chandelier made using recycled pens",
+   "answer": "pens",
+   "ans_zh": "钢笔"
+  },
+  {
+   "n": 40,
+   "en": "Car made in Japan from semi-synthetic materials based on substances found in wood",
+   "answer": "wood",
+   "ans_zh": "木材"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "sId": "3330",
+ "name": "古代洞穴艺术符号",
+ "items": [
+  {
+   "n": 31,
+   "en": "dots and a triangle",
+   "answer": "triangle",
+   "ans_zh": "三角形"
+  },
+  {
+   "n": 32,
+   "en": "a wavy line to represent a horse How the hand symbol was made",
+   "answer": "horse",
+   "ans_zh": "马匹"
+  },
+  {
+   "n": 33,
+   "en": "The paint was made by mixing charcoal with fat and saliva.",
+   "answer": "fat",
+   "ans_zh": "脂肪"
+  },
+  {
+   "n": 34,
+   "en": "The paint was applied using something similar to a straw",
+   "answer": "straw",
+   "ans_zh": "吸管"
+  },
+  {
+   "n": 35,
+   "en": "Applying paint made an unusual noise and also caused lightheadedness.",
+   "answer": "noise",
+   "ans_zh": "噪音"
+  },
+  {
+   "n": 36,
+   "en": "The symbols are likely to be a code used by different groups.",
+   "answer": "code",
+   "ans_zh": "代码"
+  },
+  {
+   "n": 37,
+   "en": "A sequence of five of the symbols has been found on cave walls in Spain and on a necklace made from a deer's teeth.",
+   "answer": "necklace",
+   "ans_zh": "项链"
+  },
+  {
+   "n": 38,
+   "en": "Some researchers say the symbols were part of the 'Great Leap Forward' which also included innovations such as the first boat",
+   "answer": "boat",
+   "ans_zh": "船只"
+  },
+  {
+   "n": 39,
+   "en": "Others say the discovery in Africa of earlier artefacts such as types of arrows disperses the theory.",
+   "answer": "arrows",
+   "ans_zh": "箭矢"
+  },
+  {
+   "n": 40,
+   "en": "It is likely that some art painted on wood did not survive.",
+   "answer": "wood",
+   "ans_zh": "木头"
+  }
+ ]
+}

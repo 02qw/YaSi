@@ -1,0 +1,66 @@
+{
+ "sId": "3324",
+ "name": "早期黄金开采",
+ "items": [
+  {
+   "n": 31,
+   "en": "Late 1850s: local governments offered a reward to experienced gold prospectors.",
+   "answer": "reward",
+   "ans_zh": "奖励"
+  },
+  {
+   "n": 32,
+   "en": "May 1861: miner Gabriel Read found gold in a river.",
+   "answer": "river",
+   "ans_zh": "河流"
+  },
+  {
+   "n": 33,
+   "en": "Women opened hotels for the miners.",
+   "answer": "hotels",
+   "ans_zh": "旅馆"
+  },
+  {
+   "n": 34,
+   "en": "hardware stores and banks.",
+   "answer": "banks",
+   "ans_zh": "银行"
+  },
+  {
+   "n": 35,
+   "en": "At first, the buildings were made of canvas and timber, and later concrete.",
+   "answer": "concrete",
+   "ans_zh": "混凝土"
+  },
+  {
+   "n": 36,
+   "en": "The freezing temperatures and unexpected flooding.",
+   "answer": "flooding",
+   "ans_zh": "洪水"
+  },
+  {
+   "n": 37,
+   "en": "A poor diet of tea and flour.",
+   "answer": "flour",
+   "ans_zh": "面粉"
+  },
+  {
+   "n": 38,
+   "en": "The increasing price of land.",
+   "answer": "land",
+   "ans_zh": "土地"
+  },
+  {
+   "n": 39,
+   "en": "The first New Zealand university.",
+   "answer": "university",
+   "ans_zh": "大学"
+  },
+  {
+   "n": 40,
+   "en": "The need for experienced workers, in particular engineers.",
+   "answer": "engineers",
+   "ans_zh": "工程师"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "sId": "2662",
+ "name": "乡村市场",
+ "items": [
+  {
+   "n": 1,
+   "en": "New business name: Sunrise Farm",
+   "answer": "Farm",
+   "ans_zh": "农场"
+  },
+  {
+   "n": 2,
+   "en": "Phone number: 827",
+   "answer": "827",
+   "ans_zh": "号码"
+  },
+  {
+   "n": 3,
+   "en": "Products to be sold: fresh flowers and wooden furniture",
+   "answer": "flowers",
+   "ans_zh": "鲜花"
+  },
+  {
+   "n": 4,
+   "en": "Products to be sold: fresh flowers and wooden furniture",
+   "answer": "furniture",
+   "ans_zh": "家具"
+  },
+  {
+   "n": 5,
+   "en": "Preferred location: near the river end of the market",
+   "answer": "river",
+   "ans_zh": "河畔"
+  },
+  {
+   "n": 6,
+   "en": "Size of stall required: 3.6 metres x 7.5 metres",
+   "answer": "7.5",
+   "ans_zh": "进深"
+  },
+  {
+   "n": 7,
+   "en": "Products to be sold: organic tea and a few types of chocolate",
+   "answer": "tea",
+   "ans_zh": "茶饮"
+  },
+  {
+   "n": 8,
+   "en": "Products to be sold: organic tea and a few types of chocolate",
+   "answer": "chocolate",
+   "ans_zh": "巧克力"
+  },
+  {
+   "n": 9,
+   "en": "Preferred location: near the entrance",
+   "answer": "entrance",
+   "ans_zh": "入口"
+  },
+  {
+   "n": 10,
+   "en": "Extra requirements: a site with electricity",
+   "answer": "electricity",
+   "ans_zh": "电源"
+  }
+ ]
+}

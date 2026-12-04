@@ -1,0 +1,36 @@
+{
+ "sId": "3314",
+ "name": "Connect Club",
+ "items": [
+  {
+   "n": 16,
+   "en": "Moonlight Wildlife Walk fund 17.",
+   "answer": "fund",
+   "ans_zh": "基金"
+  },
+  {
+   "n": 17,
+   "en": "Theatre in the Park seat 18.",
+   "answer": "seat",
+   "ans_zh": "座位"
+  },
+  {
+   "n": 18,
+   "en": "Bird-watching van 19. Botanical Gardens Walk relative 20.",
+   "answer": "van",
+   "ans_zh": "面包车"
+  },
+  {
+   "n": 19,
+   "en": "Botanical Gardens Walk relative 20.",
+   "answer": "relative",
+   "ans_zh": "亲属"
+  },
+  {
+   "n": 20,
+   "en": "State Library area",
+   "answer": "area",
+   "ans_zh": "地区"
+  }
+ ]
+}

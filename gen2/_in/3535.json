@@ -1,0 +1,66 @@
+{
+ "sId": "3535",
+ "name": "智力调查",
+ "items": [
+  {
+   "n": 31,
+   "en": "IQ is passed down from parents, keeping the same through each one's life",
+   "answer": "life",
+   "ans_zh": "一生"
+  },
+  {
+   "n": 32,
+   "en": "Intelligence can't be changed since it was believed a genetic feature",
+   "answer": "feature",
+   "ans_zh": "特征"
+  },
+  {
+   "n": 33,
+   "en": "The evidence originated from the research of twins Theory from other psychologists:",
+   "answer": "twins",
+   "ans_zh": "双胞胎"
+  },
+  {
+   "n": 34,
+   "en": "Children grew up in the same family tend to go through similar experiences",
+   "answer": "experiences",
+   "ans_zh": "经历"
+  },
+  {
+   "n": 35,
+   "en": "Children moved to another culture witnessed a great improvement in the research.",
+   "answer": "improvement",
+   "ans_zh": "改善"
+  },
+  {
+   "n": 36,
+   "en": "there are at least 7 different types of intelligence, such as linguistic, logical and musical skills.",
+   "answer": "musical",
+   "ans_zh": "音乐"
+  },
+  {
+   "n": 37,
+   "en": "Various cognitive skills like speech, are regulated by various circuits in the brain",
+   "answer": "brain",
+   "ans_zh": "大脑"
+  },
+  {
+   "n": 38,
+   "en": "Some people are not good at identifying others' face Conclusion",
+   "answer": "face",
+   "ans_zh": "面孔"
+  },
+  {
+   "n": 39,
+   "en": "When a sense of rhythm is developed, you can unexpectedly improve your music, dancing and spelling",
+   "answer": "spelling",
+   "ans_zh": "拼写"
+  },
+  {
+   "n": 40,
+   "en": "To remember a chemical formulr or physical law, the best way is to make it into a song",
+   "answer": "song",
+   "ans_zh": "歌曲"
+  }
+ ]
+}

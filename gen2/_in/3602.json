@@ -1,0 +1,30 @@
+{
+ "sId": "3602",
+ "name": "水葫芦 water hyacinth",
+ "items": [
+  {
+   "n": 27,
+   "en": "dried water hyacinth fertilizer 28.",
+   "answer": "fertilizer",
+   "ans_zh": "肥料"
+  },
+  {
+   "n": 28,
+   "en": "mushroom farmers faster 29.",
+   "answer": "faster",
+   "ans_zh": "更快"
+  },
+  {
+   "n": 29,
+   "en": "oyster and straw mushrooms fitness 30.",
+   "answer": "fitness",
+   "ans_zh": "健康"
+  },
+  {
+   "n": 30,
+   "en": "cows engine",
+   "answer": "engine",
+   "ans_zh": "发动机"
+  }
+ ]
+}

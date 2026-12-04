@@ -1,0 +1,42 @@
+{
+ "sId": "3282",
+ "name": "麦克法丁徒步",
+ "items": [
+  {
+   "n": 15,
+   "en": "dormitory beds arrive 16.",
+   "answer": "arrive",
+   "ans_zh": "到达"
+  },
+  {
+   "n": 16,
+   "en": "A electric recharge point B picnic areas C maps and other information 13 On the Red Rock Walk, hikers are easily able A see many different plants B enjoy spectacular scenic views C identify a wide range of birds 14 What does the speaker say about the River Walk in wintertime?",
+   "answer": "time",
+   "ans_zh": "时间"
+  },
+  {
+   "n": 17,
+   "en": "clothes washing machines 18.",
+   "answer": "machines",
+   "ans_zh": "洗衣机"
+  },
+  {
+   "n": 18,
+   "en": "meals meals 19. hot showers charge 20.",
+   "answer": "meals",
+   "ans_zh": "餐食"
+  },
+  {
+   "n": 19,
+   "en": "A electric recharge point B picnic areas C maps and other information 13 On the Red Rock Walk, hikers are easily able A see many different plants B enjoy spectacular scenic views C identify a wide range of birds 14 What does the speaker say about the River Walk in wintertime?",
+   "answer": "charge",
+   "ans_zh": "费用"
+  },
+  {
+   "n": 20,
+   "en": "bicycles rental creating",
+   "answer": "creating",
+   "ans_zh": "创建"
+  }
+ ]
+}

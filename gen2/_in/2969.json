@@ -1,0 +1,66 @@
+{
+ "sId": "2969",
+ "name": "罂粟花",
+ "items": [
+  {
+   "n": 1,
+   "en": "The poppies will be at their best at the end of the month.",
+   "answer": "month",
+   "ans_zh": "月底"
+  },
+  {
+   "n": 2,
+   "en": "The poppies on the hills are orange in colour.",
+   "answer": "orange",
+   "ans_zh": "橙色"
+  },
+  {
+   "n": 3,
+   "en": "The reserve is located to the east of Lakeside.",
+   "answer": "east",
+   "ans_zh": "往东"
+  },
+  {
+   "n": 4,
+   "en": "Wear trousers because of rattlesnakes.",
+   "answer": "trousers",
+   "ans_zh": "长裤"
+  },
+  {
+   "n": 5,
+   "en": "The reserve is a state park.",
+   "answer": "state",
+   "ans_zh": "州立"
+  },
+  {
+   "n": 6,
+   "en": "The general tour every hour from 7:30 a.m. 30 minutes vista points, film, and the 7 museum panoramic pictures",
+   "answer": "general",
+   "ans_zh": "普通"
+  },
+  {
+   "n": 7,
+   "en": "The general tour every hour from 7:30 a.m. 30 minutes vista points, film, and the museum panoramic pictures",
+   "answer": "museum",
+   "ans_zh": "博物馆"
+  },
+  {
+   "n": 8,
+   "en": "The Wildflower tour every two hours from 8:00 a.m. hour poppy, cream cup, and sage close-up tips",
+   "answer": "hour",
+   "ans_zh": "一小时"
+  },
+  {
+   "n": 9,
+   "en": "The Wildlife tour a.m a.m. or 7:00 p.m. 1.5 hours coyote, quail, roadrunners bring tripod and a zoom lens",
+   "answer": "a.m",
+   "ans_zh": "上午"
+  },
+  {
+   "n": 10,
+   "en": "The Wildlife tour a.m a.m. or 7:00 p.m. 1.5 hours coyote, quail, roadrunners bring tripod and a zoom lens",
+   "answer": "zoom",
+   "ans_zh": "变焦"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "sId": "1783",
+ "name": "冰壶俱乐部",
+ "items": [
+  {
+   "n": 11,
+   "en": "The Development of Ice-curling Club 11 The first player of a team to throw the stone is called lead, and the skip.",
+   "answer": "lead",
+   "ans_zh": "一垒"
+  },
+  {
+   "n": 13,
+   "en": "13 The house is the name for the target area.",
+   "answer": "house",
+   "ans_zh": "营垒"
+  },
+  {
+   "n": 14,
+   "en": "horsehair is usually the material for making the curling brushes.",
+   "answer": "horsehair",
+   "ans_zh": "马鬃"
+  },
+  {
+   "n": 15,
+   "en": "15 The sole of gripper shoe is made of rubber.",
+   "answer": "rubber",
+   "ans_zh": "橡胶"
+  },
+  {
+   "n": 16,
+   "en": "16 The team members may carry a stopwatch, the along with them while playing.",
+   "answer": "stopwatch",
+   "ans_zh": "秒表"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "sId": "3464",
+ "name": "福克斯顿湾度假",
+ "items": [
+  {
+   "n": 1,
+   "en": "Near a beach, which is beautiful and safe Amenities:",
+   "answer": "safe",
+   "ans_zh": "安全"
+  },
+  {
+   "n": 2,
+   "en": "a swimming pool, which can be heated so swimmers feel comfortable",
+   "answer": "heated",
+   "ans_zh": "加热"
+  },
+  {
+   "n": 3,
+   "en": "bicycle hire services Accommodation:",
+   "answer": "bicycle",
+   "ans_zh": "自行车"
+  },
+  {
+   "n": 4,
+   "en": "a kitchen with facilities such as a microwave",
+   "answer": "microwave",
+   "ans_zh": "微波炉"
+  },
+  {
+   "n": 5,
+   "en": "a living room with TV and a collection of family games",
+   "answer": "games",
+   "ans_zh": "游戏"
+  },
+  {
+   "n": 6,
+   "en": "a welcome pack includes milk, tea, and other beverages Other Information:",
+   "answer": "milk",
+   "ans_zh": "牛奶"
+  },
+  {
+   "n": 7,
+   "en": "takes 40 minutes to drive to the nearest town",
+   "answer": "40",
+   "ans_zh": "车程"
+  },
+  {
+   "n": 8,
+   "en": "a supermarket is a five-minute drive from the holiday park",
+   "answer": "supermarket",
+   "ans_zh": "超市"
+  },
+  {
+   "n": 9,
+   "en": "the nearest town has: good restaurants by the harbour amusement parks and a cinema Cost:",
+   "answer": "cinema",
+   "ans_zh": "电影院"
+  },
+  {
+   "n": 10,
+   "en": "For the week beginning 22 August: £ 915",
+   "answer": "915",
+   "ans_zh": "价格"
+  }
+ ]
+}

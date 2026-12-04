@@ -1,0 +1,66 @@
+{
+ "sId": "3527",
+ "name": "怀旧 Nostalgia",
+ "items": [
+  {
+   "n": 31,
+   "en": "Memories from the past that can make us feel like seeing an old photograph.",
+   "answer": "photograph",
+   "ans_zh": "照片"
+  },
+  {
+   "n": 32,
+   "en": "Nostalgia is frequently brought on by smell.",
+   "answer": "smell",
+   "ans_zh": "气味"
+  },
+  {
+   "n": 33,
+   "en": "Looking at an old diary.",
+   "answer": "diary",
+   "ans_zh": "日记"
+  },
+  {
+   "n": 34,
+   "en": "Former soldiers hear marching music.",
+   "answer": "soldiers",
+   "ans_zh": "士兵"
+  },
+  {
+   "n": 35,
+   "en": "The ringing of church bells may recall weddings or other ceremonies.",
+   "answer": "bells",
+   "ans_zh": "钟声"
+  },
+  {
+   "n": 36,
+   "en": "Nostalgia can help reduce mild depression.",
+   "answer": "depression",
+   "ans_zh": "抑郁"
+  },
+  {
+   "n": 37,
+   "en": "A piece of homemade cake can revive strong memories of childhood.",
+   "answer": "cake",
+   "ans_zh": "蛋糕"
+  },
+  {
+   "n": 38,
+   "en": "Listening to an old song can bring back emotions.",
+   "answer": "song",
+   "ans_zh": "歌曲"
+  },
+  {
+   "n": 39,
+   "en": "Some charity campaigns use nostalgic themes to attract donors.",
+   "answer": "charity",
+   "ans_zh": "慈善"
+  },
+  {
+   "n": 40,
+   "en": "A hospital therapy may encourage patients to recall memories from their past.",
+   "answer": "therapy",
+   "ans_zh": "疗法"
+  }
+ ]
+}

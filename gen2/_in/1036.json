@@ -1,0 +1,54 @@
+{
+ "sId": "1036",
+ "name": "学习持久性研究",
+ "items": [
+  {
+   "n": 33,
+   "en": "First level of importance Effective support Perceived success in study Enjoyment of a challenge",
+   "answer": "challenge",
+   "ans_zh": "挑战"
+  },
+  {
+   "n": 34,
+   "en": "Second level of importance Positive experiences a t school Good health Many 36 interests in daily life",
+   "answer": "school",
+   "ans_zh": "学校"
+  },
+  {
+   "n": 35,
+   "en": "Second level of importance Positive experiences a t 34 school Good health Many 36 interests in daily life",
+   "answer": "health",
+   "ans_zh": "健康"
+  },
+  {
+   "n": 36,
+   "en": "Second level of importance Positive experiences a t 34 school Good health Many interests in daily life",
+   "answer": "interests",
+   "ans_zh": "兴趣"
+  },
+  {
+   "n": 37,
+   "en": "Third level of importance Good interaction with the tutors No family problems Capacity for multi-tasking",
+   "answer": "tutors",
+   "ans_zh": "导师"
+  },
+  {
+   "n": 38,
+   "en": "32 The study showed that when starting their course, older students were most concerned about A effects on their home life.",
+   "answer": "students",
+   "ans_zh": "学生"
+  },
+  {
+   "n": 39,
+   "en": "Recommendations · Ask new students to complete questionnaires to gauge their level of 38 students · Train selected students to act as advisors · Outside office hours, offer 40 services help.",
+   "answer": "advisors",
+   "ans_zh": "顾问"
+  },
+  {
+   "n": 40,
+   "en": "Recommendations · Ask new students to complete questionnaires to gauge their level of 38 students · Train selected students to act as 39 advisors · Outside office hours, offer services help.",
+   "answer": "services",
+   "ans_zh": "服务"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "sId": "3470",
+ "name": "公寓验收",
+ "items": [
+  {
+   "n": 1,
+   "en": "The West of the city of Toronto is a popular place to live.",
+   "answer": "West",
+   "ans_zh": "西区"
+  },
+  {
+   "n": 2,
+   "en": "The area has a well-known market.",
+   "answer": "market",
+   "ans_zh": "市场"
+  },
+  {
+   "n": 3,
+   "en": "There are several parks in the area.",
+   "answer": "parks",
+   "ans_zh": "公园"
+  },
+  {
+   "n": 4,
+   "en": "Check there is not a bad smell in the fridge.",
+   "answer": "smell",
+   "ans_zh": "气味"
+  },
+  {
+   "n": 5,
+   "en": "Make sure the lock is OK on the balcony door.",
+   "answer": "lock",
+   "ans_zh": "门锁"
+  },
+  {
+   "n": 6,
+   "en": "Look at the condition of the paint in the room.",
+   "answer": "paint",
+   "ans_zh": "油漆"
+  },
+  {
+   "n": 7,
+   "en": "Check for a leak under the sink.",
+   "answer": "leak",
+   "ans_zh": "漏水"
+  },
+  {
+   "n": 8,
+   "en": "Check for the amount of noise outside.",
+   "answer": "noise",
+   "ans_zh": "噪音"
+  },
+  {
+   "n": 9,
+   "en": "Find the location of the laundry (possibly in the basement).",
+   "answer": "laundry",
+   "ans_zh": "洗衣"
+  },
+  {
+   "n": 10,
+   "en": "Check that every floor has a place for garbage.",
+   "answer": "garbage",
+   "ans_zh": "垃圾"
+  }
+ ]
+}

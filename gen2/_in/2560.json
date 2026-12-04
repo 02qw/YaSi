@@ -1,0 +1,66 @@
+{
+ "sId": "2560",
+ "name": "乡村度假住宿",
+ "items": [
+  {
+   "n": 1,
+   "en": "Accommodation for Countryside Holiday Holiday Details · Preferred location: northeast · Try to avoid: 2 season · Length of stay: a 3 weekend Special Requirements · Must be 4 quiet · A good 5 beach for children · A 6 restaurant nearby Additional Requirements · No stairs · Prefer a 7 garden instead of a balcony Personal Details · Name: Mrs 8 Cheffins · Contact number: 9 0192477285 · Source of information: the ads from the Magazine of 10 Living",
+   "answer": "northeast",
+   "ans_zh": "东北部"
+  },
+  {
+   "n": 2,
+   "en": "Accommodation for Countryside Holiday Holiday Details · Preferred location: northeast · Try to avoid: season · Length of stay: a 3 weekend Special Requirements · Must be 4 quiet · A good 5 beach for children · A 6 restaurant nearby Additional Requirements · No stairs · Prefer a 7 garden instead of a balcony Personal Details · Name: Mrs 8 Cheffins · Contact number: 9 0192477285 · Source of information: the ads from the Magazine of 10 Living",
+   "answer": "season",
+   "ans_zh": "旺季"
+  },
+  {
+   "n": 3,
+   "en": "Accommodation for Countryside Holiday Holiday Details · Preferred location: northeast · Try to avoid: 2 season · Length of stay: a weekend Special Requirements · Must be 4 quiet · A good 5 beach for children · A 6 restaurant nearby Additional Requirements · No stairs · Prefer a 7 garden instead of a balcony Personal Details · Name: Mrs 8 Cheffins · Contact number: 9 0192477285 · Source of information: the ads from the Magazine of 10 Living",
+   "answer": "weekend",
+   "ans_zh": "周末"
+  },
+  {
+   "n": 4,
+   "en": "Accommodation for Countryside Holiday Holiday Details · Preferred location: northeast · Try to avoid: 2 season · Length of stay: a 3 weekend Special Requirements · Must be quiet · A good 5 beach for children · A 6 restaurant nearby Additional Requirements · No stairs · Prefer a 7 garden instead of a balcony Personal Details · Name: Mrs 8 Cheffins · Contact number: 9 0192477285 · Source of information: the ads from the Magazine of 10 Living",
+   "answer": "quiet",
+   "ans_zh": "安静"
+  },
+  {
+   "n": 5,
+   "en": "Accommodation for Countryside Holiday Holiday Details · Preferred location: northeast · Try to avoid: 2 season · Length of stay: a 3 weekend Special Requirements · Must be 4 quiet · A good beach for children · A 6 restaurant nearby Additional Requirements · No stairs · Prefer a 7 garden instead of a balcony Personal Details · Name: Mrs 8 Cheffins · Contact number: 9 0192477285 · Source of information: the ads from the Magazine of 10 Living",
+   "answer": "beach",
+   "ans_zh": "海滩"
+  },
+  {
+   "n": 6,
+   "en": "Accommodation for Countryside Holiday Holiday Details · Preferred location: northeast · Try to avoid: 2 season · Length of stay: a 3 weekend Special Requirements · Must be 4 quiet · A good 5 beach for children · A restaurant nearby Additional Requirements · No stairs · Prefer a 7 garden instead of a balcony Personal Details · Name: Mrs 8 Cheffins · Contact number: 9 0192477285 · Source of information: the ads from the Magazine of 10 Living",
+   "answer": "restaurant",
+   "ans_zh": "餐馆"
+  },
+  {
+   "n": 7,
+   "en": "Accommodation for Countryside Holiday Holiday Details · Preferred location: northeast · Try to avoid: 2 season · Length of stay: a 3 weekend Special Requirements · Must be 4 quiet · A good 5 beach for children · A 6 restaurant nearby Additional Requirements · No stairs · Prefer a garden instead of a balcony Personal Details · Name: Mrs 8 Cheffins · Contact number: 9 0192477285 · Source of information: the ads from the Magazine of 10 Living",
+   "answer": "garden",
+   "ans_zh": "花园"
+  },
+  {
+   "n": 8,
+   "en": "Accommodation for Countryside Holiday Holiday Details · Preferred location: northeast · Try to avoid: 2 season · Length of stay: a 3 weekend Special Requirements · Must be 4 quiet · A good 5 beach for children · A 6 restaurant nearby Additional Requirements · No stairs · Prefer a 7 garden instead of a balcony Personal Details · Name: Mrs Cheffins · Contact number: 9 0192477285 · Source of information: the ads from the Magazine of 10 Living",
+   "answer": "Cheffins",
+   "ans_zh": "姓氏"
+  },
+  {
+   "n": 9,
+   "en": "Accommodation for Countryside Holiday Holiday Details · Preferred location: northeast · Try to avoid: 2 season · Length of stay: a 3 weekend Special Requirements · Must be 4 quiet · A good 5 beach for children · A 6 restaurant nearby Additional Requirements · No stairs · Prefer a 7 garden instead of a balcony Personal Details · Name: Mrs 8 Cheffins · Contact number: 0192477285 · Source of information: the ads from the Magazine of 10 Living",
+   "answer": "0192477285",
+   "ans_zh": "电话号码"
+  },
+  {
+   "n": 10,
+   "en": "Accommodation for Countryside Holiday Holiday Details · Preferred location: northeast · Try to avoid: 2 season · Length of stay: a 3 weekend Special Requirements · Must be 4 quiet · A good 5 beach for children · A 6 restaurant nearby Additional Requirements · No stairs · Prefer a 7 garden instead of a balcony Personal Details · Name: Mrs 8 Cheffins · Contact number: 9 0192477285 · Source of information: the ads from the Magazine of Living",
+   "answer": "Living",
+   "ans_zh": "乡村生活"
+  }
+ ]
+}

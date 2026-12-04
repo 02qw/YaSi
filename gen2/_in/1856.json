@@ -1,0 +1,30 @@
+{
+ "sId": "1856",
+ "name": "新西兰恐鸟",
+ "items": [
+  {
+   "n": 27,
+   "en": "Features A the much taller female B less fossils left C the biggest eggs D feeding at night E better vocal sound F poor eyesight 27 the North Island Giant Moa height 28 the Crested Moa identified 29 the Stout-legged Moa bill 30 the Eastern Moa night",
+   "answer": "height",
+   "ans_zh": "身高"
+  },
+  {
+   "n": 28,
+   "en": "Features A the much taller female B less fossils left C the biggest eggs D feeding at night E better vocal sound F poor eyesight 27 the North Island Giant Moa height 28 the Crested Moa identified 29 the Stout-legged Moa bill 30 the Eastern Moa night",
+   "answer": "identified",
+   "ans_zh": "确认"
+  },
+  {
+   "n": 29,
+   "en": "Features A the much taller female B less fossils left C the biggest eggs D feeding at night E better vocal sound F poor eyesight 27 the North Island Giant Moa height 28 the Crested Moa identified 29 the Stout-legged Moa bill 30 the Eastern Moa night",
+   "answer": "bill",
+   "ans_zh": "喙部"
+  },
+  {
+   "n": 30,
+   "en": "Features A the much taller female B less fossils left C the biggest eggs D feeding at night E better vocal sound F poor eyesight 27 the North Island Giant Moa height 28 the Crested Moa identified 29 the Stout-legged Moa bill 30 the Eastern Moa night",
+   "answer": "night",
+   "ans_zh": "夜晚"
+  }
+ ]
+}

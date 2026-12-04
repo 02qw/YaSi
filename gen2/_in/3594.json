@@ -1,0 +1,42 @@
+{
+ "sId": "3594",
+ "name": "下午茶",
+ "items": [
+  {
+   "n": 15,
+   "en": "Playtime Tea queens 16. Bridal Tea at 17.",
+   "answer": "queens",
+   "ans_zh": "王后"
+  },
+  {
+   "n": 16,
+   "en": "Afternoon Tea 11 According the Claire, what makes the Emperor Hotel attractive to people?",
+   "answer": "at",
+   "ans_zh": "聚会"
+  },
+  {
+   "n": 17,
+   "en": "Summer Tea grounds 18. Canadian Tea backyard 19.",
+   "answer": "grounds",
+   "ans_zh": "庭院"
+  },
+  {
+   "n": 18,
+   "en": "Canadian Tea backyard 19.",
+   "answer": "backyard",
+   "ans_zh": "后院"
+  },
+  {
+   "n": 19,
+   "en": "Farmers' Tea dessert 20. Seniors' Tea hotel",
+   "answer": "dessert",
+   "ans_zh": "甜点"
+  },
+  {
+   "n": 20,
+   "en": "A the chance to see famous people B the friendliness the staﬀ C the luxury of the surroundings 12 The Emperor blend of tea is A known internationally B made for the hotel C sold in only a few places 13 Why are the tea tables special?",
+   "answer": "hotel",
+   "ans_zh": "酒店"
+  }
+ ]
+}

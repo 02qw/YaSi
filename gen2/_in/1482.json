@@ -1,0 +1,48 @@
+{
+ "sId": "1482",
+ "name": "毕业论文指导",
+ "items": [
+  {
+   "n": 24,
+   "en": "There is no need to interviews lots of people.",
+   "answer": "interviews",
+   "ans_zh": "访谈"
+  },
+  {
+   "n": 25,
+   "en": "Pay attention to the format of the final report.",
+   "answer": "format",
+   "ans_zh": "格式"
+  },
+  {
+   "n": 26,
+   "en": "Prepare copies, one for the teacher, another for the students themselves.",
+   "answer": "copies",
+   "ans_zh": "复印件"
+  },
+  {
+   "n": 27,
+   "en": "The deadline of the final paper is 11.",
+   "answer": "11",
+   "ans_zh": "十一号"
+  },
+  {
+   "n": 28,
+   "en": "The student can change their topics before the beginning of April.",
+   "answer": "change",
+   "ans_zh": "更换"
+  },
+  {
+   "n": 29,
+   "en": "Student deciding to change topics must deliver a note to the teacher in advance.",
+   "answer": "note",
+   "ans_zh": "便条"
+  },
+  {
+   "n": 30,
+   "en": "At the beginning of the report, the hypothesis and an outline of the procedure are needed.",
+   "answer": "procedure",
+   "ans_zh": "步骤"
+  }
+ ]
+}

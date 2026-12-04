@@ -1,0 +1,66 @@
+{
+ "sId": "2648",
+ "name": "热气球之旅",
+ "items": [
+  {
+   "n": 1,
+   "en": "Enquiries on Hot Air Balloon Trip The lowest price: 1 ￡ 125 per person Each participant will be given a free 2 certificate at the end of the flight The exact date can only be booked 3 online The balloon can fly a maximum height of 4 1800 metres There are no flights at 5 Night The best time of year to go is in 6 Autumn Flights may be cancelled because of bad weather, e.g., 7 thunderstorm It is advised to wear a jacket and a 8 helmet There is no 9 age restriction for adults Participants must be able to 10 stand throughout the flight",
+   "answer": "125",
+   "ans_zh": "票价"
+  },
+  {
+   "n": 2,
+   "en": "Enquiries on Hot Air Balloon Trip The lowest price: 1 ￡ 125 per person Each participant will be given a free certificate at the end of the flight The exact date can only be booked 3 online The balloon can fly a maximum height of 4 1800 metres There are no flights at 5 Night The best time of year to go is in 6 Autumn Flights may be cancelled because of bad weather, e.g., 7 thunderstorm It is advised to wear a jacket and a 8 helmet There is no 9 age restriction for adults Participants must be able to 10 stand throughout the flight",
+   "answer": "certificate",
+   "ans_zh": "证书"
+  },
+  {
+   "n": 3,
+   "en": "Enquiries on Hot Air Balloon Trip The lowest price: 1 ￡ 125 per person Each participant will be given a free 2 certificate at the end of the flight The exact date can only be booked online The balloon can fly a maximum height of 4 1800 metres There are no flights at 5 Night The best time of year to go is in 6 Autumn Flights may be cancelled because of bad weather, e.g., 7 thunderstorm It is advised to wear a jacket and a 8 helmet There is no 9 age restriction for adults Participants must be able to 10 stand throughout the flight",
+   "answer": "online",
+   "ans_zh": "网上"
+  },
+  {
+   "n": 4,
+   "en": "Enquiries on Hot Air Balloon Trip The lowest price: 1 ￡ 125 per person Each participant will be given a free 2 certificate at the end of the flight The exact date can only be booked 3 online The balloon can fly a maximum height of 1800 metres There are no flights at 5 Night The best time of year to go is in 6 Autumn Flights may be cancelled because of bad weather, e.g., 7 thunderstorm It is advised to wear a jacket and a 8 helmet There is no 9 age restriction for adults Participants must be able to 10 stand throughout the flight",
+   "answer": "1800",
+   "ans_zh": "高度"
+  },
+  {
+   "n": 5,
+   "en": "Enquiries on Hot Air Balloon Trip The lowest price: 1 ￡ 125 per person Each participant will be given a free 2 certificate at the end of the flight The exact date can only be booked 3 online The balloon can fly a maximum height of 4 1800 metres There are no flights at Night The best time of year to go is in 6 Autumn Flights may be cancelled because of bad weather, e.g., 7 thunderstorm It is advised to wear a jacket and a 8 helmet There is no 9 age restriction for adults Participants must be able to 10 stand throughout the flight",
+   "answer": "Night",
+   "ans_zh": "夜间"
+  },
+  {
+   "n": 6,
+   "en": "Enquiries on Hot Air Balloon Trip The lowest price: 1 ￡ 125 per person Each participant will be given a free 2 certificate at the end of the flight The exact date can only be booked 3 online The balloon can fly a maximum height of 4 1800 metres There are no flights at 5 Night The best time of year to go is in Autumn Flights may be cancelled because of bad weather, e.g., 7 thunderstorm It is advised to wear a jacket and a 8 helmet There is no 9 age restriction for adults Participants must be able to 10 stand throughout the flight",
+   "answer": "Autumn",
+   "ans_zh": "秋季"
+  },
+  {
+   "n": 7,
+   "en": "Enquiries on Hot Air Balloon Trip The lowest price: 1 ￡ 125 per person Each participant will be given a free 2 certificate at the end of the flight The exact date can only be booked 3 online The balloon can fly a maximum height of 4 1800 metres There are no flights at 5 Night The best time of year to go is in 6 Autumn Flights may be cancelled because of bad weather, e.g., thunderstorm It is advised to wear a jacket and a 8 helmet There is no 9 age restriction for adults Participants must be able to 10 stand throughout the flight",
+   "answer": "thunderstorm",
+   "ans_zh": "雷暴"
+  },
+  {
+   "n": 8,
+   "en": "Enquiries on Hot Air Balloon Trip The lowest price: 1 ￡ 125 per person Each participant will be given a free 2 certificate at the end of the flight The exact date can only be booked 3 online The balloon can fly a maximum height of 4 1800 metres There are no flights at 5 Night The best time of year to go is in 6 Autumn Flights may be cancelled because of bad weather, e.g., 7 thunderstorm It is advised to wear a jacket and a helmet There is no 9 age restriction for adults Participants must be able to 10 stand throughout the flight",
+   "answer": "helmet",
+   "ans_zh": "头盔"
+  },
+  {
+   "n": 9,
+   "en": "Enquiries on Hot Air Balloon Trip The lowest price: 1 ￡ 125 per person Each participant will be given a free 2 certificate at the end of the flight The exact date can only be booked 3 online The balloon can fly a maximum height of 4 1800 metres There are no flights at 5 Night The best time of year to go is in 6 Autumn Flights may be cancelled because of bad weather, e.g., 7 thunderstorm It is advised to wear a jacket and a 8 helmet There is no age restriction for adults Participants must be able to 10 stand throughout the flight",
+   "answer": "age",
+   "ans_zh": "年龄"
+  },
+  {
+   "n": 10,
+   "en": "Enquiries on Hot Air Balloon Trip The lowest price: 1 ￡ 125 per person Each participant will be given a free 2 certificate at the end of the flight The exact date can only be booked 3 online The balloon can fly a maximum height of 4 1800 metres There are no flights at 5 Night The best time of year to go is in 6 Autumn Flights may be cancelled because of bad weather, e.g., 7 thunderstorm It is advised to wear a jacket and a 8 helmet There is no 9 age restriction for adults Participants must be able to stand throughout the flight",
+   "answer": "stand",
+   "ans_zh": "站立"
+  }
+ ]
+}

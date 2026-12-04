@@ -1,0 +1,66 @@
+{
+ "sId": "3238",
+ "name": "维京人",
+ "items": [
+  {
+   "n": 31,
+   "en": "A coin was discovered, proving that there was interaction between the Vikings and Indigenous people in North America.",
+   "answer": "coin",
+   "ans_zh": "银币"
+  },
+  {
+   "n": 32,
+   "en": "They relied on a variety of weapons to defend themselves and for hunting.",
+   "answer": "weapons",
+   "ans_zh": "武器"
+  },
+  {
+   "n": 33,
+   "en": "They were exceptional shipbuilders and constructed vessels with a sail that enabled long-distance travel.",
+   "answer": "sail",
+   "ans_zh": "大帆"
+  },
+  {
+   "n": 34,
+   "en": "To ensure food lasted during voyages, they used salt for preservation.",
+   "answer": "salt",
+   "ans_zh": "食盐"
+  },
+  {
+   "n": 35,
+   "en": "For drinking, Vikings often used a horn and their common eating utensil was a 36 fork.",
+   "answer": "horn",
+   "ans_zh": "角杯"
+  },
+  {
+   "n": 36,
+   "en": "For drinking, Vikings often used a 35 horn and their common eating utensil was a fork.",
+   "answer": "fork",
+   "ans_zh": "叉子"
+  },
+  {
+   "n": 37,
+   "en": "In order to sustain their sea journeys, they had the ability to repair damaged ships.",
+   "answer": "repair",
+   "ans_zh": "修理"
+  },
+  {
+   "n": 38,
+   "en": "They crafted essential tools using metal.",
+   "answer": "metal",
+   "ans_zh": "金属"
+  },
+  {
+   "n": 39,
+   "en": "Much of their history and stories were passed down through poems.",
+   "answer": "poems",
+   "ans_zh": "诗歌"
+  },
+  {
+   "n": 40,
+   "en": "Viking society granted women certain rights, including the ability to go to court to request a divorce.",
+   "answer": "divorce",
+   "ans_zh": "离婚"
+  }
+ ]
+}

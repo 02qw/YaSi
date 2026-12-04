@@ -1,0 +1,36 @@
+{
+ "sId": "1248",
+ "name": "研究论文指导",
+ "items": [
+  {
+   "n": 26,
+   "en": "26 Make a good grade Society",
+   "answer": "Society",
+   "ans_zh": "协会"
+  },
+  {
+   "n": 27,
+   "en": "27 Meet engineering professionals people",
+   "answer": "people",
+   "ans_zh": "人脉"
+  },
+  {
+   "n": 28,
+   "en": "28 Visit the factory developments",
+   "answer": "developments",
+   "ans_zh": "新进展"
+  },
+  {
+   "n": 29,
+   "en": "29 Seek summer internship internship",
+   "answer": "internship",
+   "ans_zh": "实习"
+  },
+  {
+   "n": 30,
+   "en": "30 Present dissertation it",
+   "answer": "it",
+   "ans_zh": "论文"
+  }
+ ]
+}

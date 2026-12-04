@@ -1,0 +1,66 @@
+{
+ "sId": "940",
+ "name": "骑行旅行",
+ "items": [
+  {
+   "n": 11,
+   "en": "Taking tents 1 1 own",
+   "answer": "own",
+   "ans_zh": "自备"
+  },
+  {
+   "n": 12,
+   "en": "Booking campsites campsites",
+   "answer": "campsites",
+   "ans_zh": "露营地"
+  },
+  {
+   "n": 13,
+   "en": "Taking bicycles own",
+   "answer": "own",
+   "ans_zh": "自备"
+  },
+  {
+   "n": 14,
+   "en": "Buyi n g train tickets fare",
+   "answer": "fare",
+   "ans_zh": "票价"
+  },
+  {
+   "n": 15,
+   "en": "Buying tickets for a football match time",
+   "answer": "time",
+   "ans_zh": "时间"
+  },
+  {
+   "n": 16,
+   "en": "Collecting information about the area of the tour yet",
+   "answer": "yet",
+   "ans_zh": "尚未"
+  },
+  {
+   "n": 17,
+   "en": "Westbury 1 7 ago",
+   "answer": "ago",
+   "ans_zh": "以前"
+  },
+  {
+   "n": 18,
+   "en": "Cluny centuries",
+   "answer": "centuries",
+   "ans_zh": "几个世纪"
+  },
+  {
+   "n": 19,
+   "en": "Pennerley themselves",
+   "answer": "themselves",
+   "ans_zh": "他们自己"
+  },
+  {
+   "n": 20,
+   "en": "Farlow bicycles",
+   "answer": "bicycles",
+   "ans_zh": "自行车"
+  }
+ ]
+}

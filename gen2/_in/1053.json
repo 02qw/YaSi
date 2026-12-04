@@ -1,0 +1,36 @@
+{
+ "sId": "1053",
+ "name": "旅游管理课程",
+ "items": [
+  {
+   "n": 26,
+   "en": "26 Travel and Business time",
+   "answer": "time",
+   "ans_zh": "时间"
+  },
+  {
+   "n": 27,
+   "en": "27 Japanese much",
+   "answer": "much",
+   "ans_zh": "不多"
+  },
+  {
+   "n": 28,
+   "en": "28 Medical Care it",
+   "answer": "it",
+   "ans_zh": "该课程"
+  },
+  {
+   "n": 29,
+   "en": "29 Computer possess",
+   "answer": "possess",
+   "ans_zh": "具备"
+  },
+  {
+   "n": 30,
+   "en": "30 Public Relations them",
+   "answer": "them",
+   "ans_zh": "它们"
+  }
+ ]
+}

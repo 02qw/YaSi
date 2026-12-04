@@ -1,0 +1,24 @@
+{
+ "sId": "3593",
+ "name": "徒步度假",
+ "items": [
+  {
+   "n": 15,
+   "en": "spare socks",
+   "answer": "socks",
+   "ans_zh": "袜子"
+  },
+  {
+   "n": 16,
+   "en": "suncream: strength block",
+   "answer": "block",
+   "ans_zh": "全效防晒"
+  },
+  {
+   "n": 17,
+   "en": "a plastic folder for map, etc.",
+   "answer": "plastic",
+   "ans_zh": "塑料"
+  }
+ ]
+}

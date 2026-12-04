@@ -1,0 +1,48 @@
+{
+ "sId": "1584",
+ "name": "航班服务投诉",
+ "items": [
+  {
+   "n": 1,
+   "en": "Address: Hillcrest Road, Exeter",
+   "answer": "Hillcrest",
+   "ans_zh": "街道名称"
+  },
+  {
+   "n": 2,
+   "en": "Postcode: AL698GQ",
+   "answer": "AL698GQ",
+   "ans_zh": "邮政编码"
+  },
+  {
+   "n": 3,
+   "en": "Telephone: work: 754688 home: 798662",
+   "answer": "754688",
+   "ans_zh": "办公电话"
+  },
+  {
+   "n": 7,
+   "en": "The man felt satisfied with security because it was quick.",
+   "answer": "security",
+   "ans_zh": "安检"
+  },
+  {
+   "n": 8,
+   "en": "During the flight, entertainment facilities helped him distract from other poor quality of the service.",
+   "answer": "entertainment",
+   "ans_zh": "娱乐设施"
+  },
+  {
+   "n": 9,
+   "en": "As a gift, a 20% discount on the hotel fees will be offered.",
+   "answer": "hotel",
+   "ans_zh": "合作酒店"
+  },
+  {
+   "n": 10,
+   "en": "The flight company also offers the man a card worth £20.",
+   "answer": "card",
+   "ans_zh": "电话卡"
+  }
+ ]
+}

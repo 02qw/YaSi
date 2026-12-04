@@ -1,0 +1,66 @@
+{
+ "sId": "3523",
+ "name": "人类记忆",
+ "items": [
+  {
+   "n": 31,
+   "en": "Before 3000 BC, people were unable to write so they relied on memory.",
+   "answer": "write",
+   "ans_zh": "书写"
+  },
+  {
+   "n": 32,
+   "en": "People used memory to identify dangerous foods, such as some types of plants.",
+   "answer": "plants",
+   "ans_zh": "植物"
+  },
+  {
+   "n": 33,
+   "en": "Simonides believed that memories linked to a place are easier to recall.",
+   "answer": "place",
+   "ans_zh": "地点"
+  },
+  {
+   "n": 34,
+   "en": "In the 1st century, Greeks believed the senses, especially sight, could help memory.",
+   "answer": "sight",
+   "ans_zh": "视觉"
+  },
+  {
+   "n": 35,
+   "en": "Making a good speech depended on memory.",
+   "answer": "speech",
+   "ans_zh": "演讲"
+  },
+  {
+   "n": 36,
+   "en": "Cicero believed people have a memory that can be developed, in addition to their natural memory.",
+   "answer": "natural",
+   "ans_zh": "自然"
+  },
+  {
+   "n": 37,
+   "en": "Scholastics used earlier memory techniques to teach religion.",
+   "answer": "religion",
+   "ans_zh": "宗教"
+  },
+  {
+   "n": 38,
+   "en": "In the 17th century, people believed science could provide explanations.",
+   "answer": "science",
+   "ans_zh": "科学"
+  },
+  {
+   "n": 39,
+   "en": "In the 19th century, schoolchildren learned facts, such as dates, using repetition.",
+   "answer": "dates",
+   "ans_zh": "日期"
+  },
+  {
+   "n": 40,
+   "en": "In the 1940s, important research on \"S\", who worked as a journalist, but people started to rely on computers.",
+   "answer": "journalist",
+   "ans_zh": "记者"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "sId": "2822",
+ "name": "动物公园",
+ "items": [
+  {
+   "n": 1,
+   "en": "Name: Jane it",
+   "answer": "it",
+   "ans_zh": "其中"
+  },
+  {
+   "n": 2,
+   "en": "Address: Lane",
+   "answer": "Lane",
+   "ans_zh": "街道"
+  },
+  {
+   "n": 3,
+   "en": "Availability: Can start work on 11th",
+   "answer": "11th",
+   "ans_zh": "十一号"
+  },
+  {
+   "n": 4,
+   "en": "Preferred type of work: Assistant cook",
+   "answer": "cook",
+   "ans_zh": "厨师"
+  },
+  {
+   "n": 5,
+   "en": "Relevant skills: Familiar with kitchen equipment",
+   "answer": "equipment",
+   "ans_zh": "设备"
+  },
+  {
+   "n": 6,
+   "en": "Relevant qualifications: A handling certificate",
+   "answer": "handling",
+   "ans_zh": "处理"
+  },
+  {
+   "n": 7,
+   "en": "Training required: A Aid course",
+   "answer": "Aid",
+   "ans_zh": "急救"
+  },
+  {
+   "n": 8,
+   "en": "Position: tutor",
+   "answer": "tutor",
+   "ans_zh": "导师"
+  },
+  {
+   "n": 9,
+   "en": "Phone number: 114",
+   "answer": "114",
+   "ans_zh": "号码"
+  },
+  {
+   "n": 10,
+   "en": "Other: Applicant has a form of blindness",
+   "answer": "blindness",
+   "ans_zh": "色盲"
+  }
+ ]
+}

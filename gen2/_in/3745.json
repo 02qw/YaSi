@@ -1,0 +1,30 @@
+{
+ "sId": "3745",
+ "name": "JustCoffee",
+ "items": [
+  {
+   "n": 27,
+   "en": "Follow-up work The tutor asks Lena to write a reference document for the university's files.",
+   "answer": "reference",
+   "ans_zh": "参考"
+  },
+  {
+   "n": 28,
+   "en": "Lena should describe the company's eight products.",
+   "answer": "products",
+   "ans_zh": "产品"
+  },
+  {
+   "n": 29,
+   "en": "Lena will state that some of the profit is spent on equipment such as computers for the community.",
+   "answer": "computers",
+   "ans_zh": "电脑"
+  },
+  {
+   "n": 30,
+   "en": "Lena will add that what is known as \" sharing \" is the most significant benefit to Just Coffee's suppliers.",
+   "answer": "sharing",
+   "ans_zh": "共享"
+  }
+ ]
+}

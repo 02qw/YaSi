@@ -1,0 +1,36 @@
+{
+ "sId": "1790",
+ "name": "尼罗鳄",
+ "items": [
+  {
+   "n": 36,
+   "en": "32 Generally, crocodiles live in groups of about A 20 B 38 C 46 33 African crocodiles usually live in areas with A hot, dry climates.",
+   "answer": "8",
+   "ans_zh": "八个月"
+  },
+  {
+   "n": 37,
+   "en": "A hole dug by a female crocodile in which to lay eggs can have a depth of up to 60cm.",
+   "answer": "depth",
+   "ans_zh": "深度"
+  },
+  {
+   "n": 38,
+   "en": "B She found no mention in the literature of their existence there.",
+   "answer": "of",
+   "ans_zh": "所属"
+  },
+  {
+   "n": 39,
+   "en": "Crocodiles attack out of fear when humans populate their habitat.",
+   "answer": "attack",
+   "ans_zh": "攻击"
+  },
+  {
+   "n": 40,
+   "en": "Researchers want to study more about population size, patterns, and relations to other populations of crocodiles.",
+   "answer": "patterns",
+   "ans_zh": "模式"
+  }
+ ]
+}

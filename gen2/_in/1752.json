@@ -1,0 +1,66 @@
+{
+ "sId": "1752",
+ "name": "The Gherkin Building",
+ "items": [
+  {
+   "n": 31,
+   "en": "The Gherkin Building Commissioned by: law firm called Foster and Partners The features of its appearance:",
+   "answer": "law",
+   "ans_zh": "法律"
+  },
+  {
+   "n": 32,
+   "en": "Its shape is like a cigar",
+   "answer": "cigar",
+   "ans_zh": "雪茄"
+  },
+  {
+   "n": 33,
+   "en": "It can reduce the carbon footprints of the cities.",
+   "answer": "footprints",
+   "ans_zh": "足迹"
+  },
+  {
+   "n": 34,
+   "en": "It lets light pass through the building, both reducing heating costs and brightening up the workspace",
+   "answer": "light",
+   "ans_zh": "光线"
+  },
+  {
+   "n": 35,
+   "en": "One false story claimed that the exterior of the building is partly made of grass Architectural concept:",
+   "answer": "grass",
+   "ans_zh": "草坪"
+  },
+  {
+   "n": 36,
+   "en": "links nature with the workplace.",
+   "answer": "nature",
+   "ans_zh": "自然"
+  },
+  {
+   "n": 37,
+   "en": "relies less on air-conditioning for temperature control than other similar buildings.",
+   "answer": "air-conditioning",
+   "ans_zh": "空调"
+  },
+  {
+   "n": 38,
+   "en": "The atria that let fresh air pass through the interior are known as lungs",
+   "answer": "lungs",
+   "ans_zh": "肺腑"
+  },
+  {
+   "n": 39,
+   "en": "There is a place for entertainment called the clubroom at the top of the building.",
+   "answer": "clubroom",
+   "ans_zh": "会所"
+  },
+  {
+   "n": 40,
+   "en": "It is likely that the entire city will be designed with more similarly eco-friendly buildings in future.",
+   "answer": "city",
+   "ans_zh": "城市"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "sId": "2971",
+ "name": "洗衣机保修",
+ "items": [
+  {
+   "n": 1,
+   "en": "Washing Machine Warranty Personal details · Name: Judie Smith · Reference number: CWX576884 · Time of purchase: 2 months ago · Current address: 120 3 Street, Oxford · Postcode: 4 GO194KE Problems · The floor was wet because of the 5 water · The washing machine was out of control and the woman 6 off immediately · The floor is made of 7 wood Arrangement for the repair work · Ask a 8 engineer to repair the washing machine · The repairman is available 9 tuesday · The woman’s house is opposite the 10 office",
+   "answer": "CWX576884",
+   "ans_zh": "编号"
+  },
+  {
+   "n": 2,
+   "en": "Washing Machine Warranty Personal details · Name: Judie Smith · Reference number: 1 CWX576884 · Time of purchase: months ago · Current address: 120 3 Street, Oxford · Postcode: 4 GO194KE Problems · The floor was wet because of the 5 water · The washing machine was out of control and the woman 6 off immediately · The floor is made of 7 wood Arrangement for the repair work · Ask a 8 engineer to repair the washing machine · The repairman is available 9 tuesday · The woman’s house is opposite the 10 office",
+   "answer": "months",
+   "ans_zh": "月份"
+  },
+  {
+   "n": 3,
+   "en": "Washing Machine Warranty Personal details · Name: Judie Smith · Reference number: 1 CWX576884 · Time of purchase: 2 months ago · Current address: 120 Street, Oxford · Postcode: 4 GO194KE Problems · The floor was wet because of the 5 water · The washing machine was out of control and the woman 6 off immediately · The floor is made of 7 wood Arrangement for the repair work · Ask a 8 engineer to repair the washing machine · The repairman is available 9 tuesday · The woman’s house is opposite the 10 office",
+   "answer": "Street",
+   "ans_zh": "街道"
+  },
+  {
+   "n": 4,
+   "en": "Washing Machine Warranty Personal details · Name: Judie Smith · Reference number: 1 CWX576884 · Time of purchase: 2 months ago · Current address: 120 3 Street, Oxford · Postcode: GO194KE Problems · The floor was wet because of the 5 water · The washing machine was out of control and the woman 6 off immediately · The floor is made of 7 wood Arrangement for the repair work · Ask a 8 engineer to repair the washing machine · The repairman is available 9 tuesday · The woman’s house is opposite the 10 office",
+   "answer": "GO194KE",
+   "ans_zh": "邮编"
+  },
+  {
+   "n": 5,
+   "en": "Washing Machine Warranty Personal details · Name: Judie Smith · Reference number: 1 CWX576884 · Time of purchase: 2 months ago · Current address: 120 3 Street, Oxford · Postcode: 4 GO194KE Problems · The floor was wet because of the water · The washing machine was out of control and the woman 6 off immediately · The floor is made of 7 wood Arrangement for the repair work · Ask a 8 engineer to repair the washing machine · The repairman is available 9 tuesday · The woman’s house is opposite the 10 office",
+   "answer": "water",
+   "ans_zh": "漏水"
+  },
+  {
+   "n": 6,
+   "en": "Washing Machine Warranty Personal details · Name: Judie Smith · Reference number: 1 CWX576884 · Time of purchase: 2 months ago · Current address: 120 3 Street, Oxford · Postcode: 4 GO194KE Problems · The floor was wet because of the 5 water · The washing machine was out of control and the woman off immediately · The floor is made of 7 wood Arrangement for the repair work · Ask a 8 engineer to repair the washing machine · The repairman is available 9 tuesday · The woman’s house is opposite the 10 office",
+   "answer": "off",
+   "ans_zh": "关机"
+  },
+  {
+   "n": 7,
+   "en": "Washing Machine Warranty Personal details · Name: Judie Smith · Reference number: 1 CWX576884 · Time of purchase: 2 months ago · Current address: 120 3 Street, Oxford · Postcode: 4 GO194KE Problems · The floor was wet because of the 5 water · The washing machine was out of control and the woman 6 off immediately · The floor is made of wood Arrangement for the repair work · Ask a 8 engineer to repair the washing machine · The repairman is available 9 tuesday · The woman’s house is opposite the 10 office",
+   "answer": "wood",
+   "ans_zh": "木质"
+  },
+  {
+   "n": 8,
+   "en": "Washing Machine Warranty Personal details · Name: Judie Smith · Reference number: 1 CWX576884 · Time of purchase: 2 months ago · Current address: 120 3 Street, Oxford · Postcode: 4 GO194KE Problems · The floor was wet because of the 5 water · The washing machine was out of control and the woman 6 off immediately · The floor is made of 7 wood Arrangement for the repair work · Ask a engineer to repair the washing machine · The repairman is available 9 tuesday · The woman’s house is opposite the 10 office",
+   "answer": "engineer",
+   "ans_zh": "工程师"
+  },
+  {
+   "n": 9,
+   "en": "Washing Machine Warranty Personal details · Name: Judie Smith · Reference number: 1 CWX576884 · Time of purchase: 2 months ago · Current address: 120 3 Street, Oxford · Postcode: 4 GO194KE Problems · The floor was wet because of the 5 water · The washing machine was out of control and the woman 6 off immediately · The floor is made of 7 wood Arrangement for the repair work · Ask a 8 engineer to repair the washing machine · The repairman is available tuesday · The woman’s house is opposite the 10 office",
+   "answer": "tuesday",
+   "ans_zh": "周二"
+  },
+  {
+   "n": 10,
+   "en": "Washing Machine Warranty Personal details · Name: Judie Smith · Reference number: 1 CWX576884 · Time of purchase: 2 months ago · Current address: 120 3 Street, Oxford · Postcode: 4 GO194KE Problems · The floor was wet because of the 5 water · The washing machine was out of control and the woman 6 off immediately · The floor is made of 7 wood Arrangement for the repair work · Ask a 8 engineer to repair the washing machine · The repairman is available 9 tuesday · The woman’s house is opposite the office",
+   "answer": "office",
+   "ans_zh": "邮局"
+  }
+ ]
+}

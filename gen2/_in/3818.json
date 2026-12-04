@@ -1,0 +1,36 @@
+{
+ "sId": "3818",
+ "name": "红树林度假村",
+ "items": [
+  {
+   "n": 13,
+   "en": "courts 14. pool 15.",
+   "answer": "courts",
+   "ans_zh": "网球场"
+  },
+  {
+   "n": 14,
+   "en": "pool 15. center 16.",
+   "answer": "pool",
+   "ans_zh": "游泳池"
+  },
+  {
+   "n": 15,
+   "en": "center 16. center 17.",
+   "answer": "center",
+   "ans_zh": "中心"
+  },
+  {
+   "n": 16,
+   "en": "center 16. center 17.",
+   "answer": "center",
+   "ans_zh": "中心"
+  },
+  {
+   "n": 17,
+   "en": "southeast Questions18 - 20 Choose the correct letter, A, B or C.",
+   "answer": "southeast",
+   "ans_zh": "东南"
+  }
+ ]
+}

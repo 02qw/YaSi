@@ -1,0 +1,66 @@
+{
+ "sId": "1508",
+ "name": "Bayswater的交通方式",
+ "items": [
+  {
+   "n": 1,
+   "en": "Transport from Bayswater · Express train leaves at 9.30am · Nearest station is 2 H-E-L-E-N-D-A-L-E · Number 706 bus goes to 3 Street · Number 4 792 bus goes to station · Earlier bus leaves at 5 8.55 Questions6 - 10 Complete the table below.",
+   "answer": "9.30am",
+   "ans_zh": "九点半"
+  },
+  {
+   "n": 2,
+   "en": "Transport from Bayswater · Express train leaves at 1 9.30am · Nearest station is H-E-L-E-N-D-A-L-E · Number 706 bus goes to 3 Street · Number 4 792 bus goes to station · Earlier bus leaves at 5 8.55 Questions6 - 10 Complete the table below.",
+   "answer": "H-E-L-E-N-D-A-L-E",
+   "ans_zh": "车站名"
+  },
+  {
+   "n": 3,
+   "en": "Transport from Bayswater · Express train leaves at 1 9.30am · Nearest station is 2 H-E-L-E-N-D-A-L-E · Number 706 bus goes to Street · Number 4 792 bus goes to station · Earlier bus leaves at 5 8.55 Questions6 - 10 Complete the table below.",
+   "answer": "Street",
+   "ans_zh": "大街"
+  },
+  {
+   "n": 4,
+   "en": "Transport from Bayswater · Express train leaves at 1 9.30am · Nearest station is 2 H-E-L-E-N-D-A-L-E · Number 706 bus goes to 3 Street · Number 792 bus goes to station · Earlier bus leaves at 5 8.55 Questions6 - 10 Complete the table below.",
+   "answer": "792",
+   "ans_zh": "七九二路"
+  },
+  {
+   "n": 5,
+   "en": "Transport from Bayswater · Express train leaves at 1 9.30am · Nearest station is 2 H-E-L-E-N-D-A-L-E · Number 706 bus goes to 3 Street · Number 4 792 bus goes to station · Earlier bus leaves at 8.55 Questions6 - 10 Complete the table below.",
+   "answer": "8.55",
+   "ans_zh": "八点五五"
+  },
+  {
+   "n": 6,
+   "en": "Bus $ $1.80 $1.50",
+   "answer": "$1.80",
+   "ans_zh": "一点八元"
+  },
+  {
+   "n": 7,
+   "en": "Train (off-peak) 一 before 5pm or after 7 pm) $10 $ $7.15",
+   "answer": "7",
+   "ans_zh": "七点半"
+  },
+  {
+   "n": 8,
+   "en": "Train (off-peak) 一 before 5pm or after 7 pm) $10 $ $7.15",
+   "answer": "$7.15",
+   "ans_zh": "七点一五"
+  },
+  {
+   "n": 9,
+   "en": "commuter ferry $4.50 $3.55",
+   "answer": "commuter",
+   "ans_zh": "通勤"
+  },
+  {
+   "n": 10,
+   "en": "Tourist ferry ( afternoon ) $35 —",
+   "answer": "afternoon",
+   "ans_zh": "下午"
+  }
+ ]
+}

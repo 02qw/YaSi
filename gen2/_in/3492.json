@@ -1,0 +1,36 @@
+{
+ "sId": "3492",
+ "name": "数学能力研究",
+ "items": [
+  {
+   "n": 26,
+   "en": "Second No obvious applications for subject Belief that you need a talent for math",
+   "answer": "applications",
+   "ans_zh": "应用"
+  },
+  {
+   "n": 27,
+   "en": "Second No obvious applications for subject Belief that you need a talent for math",
+   "answer": "talent",
+   "ans_zh": "天赋"
+  },
+  {
+   "n": 28,
+   "en": "Research method: observation of people's strategies Questions29 - 30 Write ONE WORD ONLY for each answer.",
+   "answer": "observation",
+   "ans_zh": "观察"
+  },
+  {
+   "n": 29,
+   "en": "Most common Understanding the question as a whole Applying a solution learned previously",
+   "answer": "whole",
+   "ans_zh": "整体"
+  },
+  {
+   "n": 30,
+   "en": "Second most common Using visualization Giving up after first reading of the problem",
+   "answer": "reading",
+   "ans_zh": "阅读"
+  }
+ ]
+}

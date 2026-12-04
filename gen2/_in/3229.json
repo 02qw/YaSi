@@ -1,0 +1,66 @@
+{
+ "sId": "3229",
+ "name": "加拿大枫糖浆",
+ "items": [
+  {
+   "n": 31,
+   "en": "The production of sap needs a climate where night and day temperatures are very different History",
+   "answer": "different",
+   "ans_zh": "温差"
+  },
+  {
+   "n": 32,
+   "en": "Folk stories claim that maple syrup was first used to cook meat",
+   "answer": "meat",
+   "ans_zh": "煮肉"
+  },
+  {
+   "n": 33,
+   "en": "Sap collection in spring developed into a First Nations tradition",
+   "answer": "tradition",
+   "ans_zh": "传统"
+  },
+  {
+   "n": 34,
+   "en": "The sap was concentrated into syrup by: - using hot stones to produce steam - leaving it outside at night and then removing the layer of 35 ice on top.",
+   "answer": "steam",
+   "ans_zh": "蒸汽"
+  },
+  {
+   "n": 35,
+   "en": "The sap was concentrated into syrup by: - using hot stones to produce 34 steam - leaving it outside at night and then removing the layer of ice on top.",
+   "answer": "ice",
+   "ans_zh": "冰层"
+  },
+  {
+   "n": 36,
+   "en": "European settlers put the syrup in various types of medicine",
+   "answer": "medicine",
+   "ans_zh": "药物"
+  },
+  {
+   "n": 37,
+   "en": "Its use for making sugar declined after 1880, when the tax on Caribbean sugar was removed.",
+   "answer": "tax",
+   "ans_zh": "征税"
+  },
+  {
+   "n": 38,
+   "en": "Natural - Harvests may be affected by storms and destructive insects - Climate change may also affect sap production.",
+   "answer": "insects",
+   "ans_zh": "昆虫"
+  },
+  {
+   "n": 39,
+   "en": "Social - Maple syrup is expensive and faces considerable competition - The obesity issue is affecting sales.",
+   "answer": "competition",
+   "ans_zh": "竞争"
+  },
+  {
+   "n": 40,
+   "en": "It is quite healthy compared with other sweeteners.",
+   "answer": "healthy",
+   "ans_zh": "健康"
+  }
+ ]
+}

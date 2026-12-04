@@ -1,0 +1,30 @@
+{
+ "sId": "3503",
+ "name": "农民的态度",
+ "items": [
+  {
+   "n": 27,
+   "en": "Contemporary Farming Manual dull 28.",
+   "answer": "dull",
+   "ans_zh": "枯燥"
+  },
+  {
+   "n": 28,
+   "en": "Running a Small Farm wrong 29.",
+   "answer": "wrong",
+   "ans_zh": "错误"
+  },
+  {
+   "n": 29,
+   "en": "Agriculture and Economics agriculture 30.",
+   "answer": "agriculture",
+   "ans_zh": "农业"
+  },
+  {
+   "n": 30,
+   "en": "How to Survive in Farming addition",
+   "answer": "addition",
+   "ans_zh": "此外"
+  }
+ ]
+}

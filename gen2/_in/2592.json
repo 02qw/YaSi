@@ -1,0 +1,30 @@
+{
+ "sId": "2592",
+ "name": "主题公园介绍",
+ "items": [
+  {
+   "n": 17,
+   "en": "11 When does the riding in the park open?",
+   "answer": "in",
+   "ans_zh": "入场"
+  },
+  {
+   "n": 18,
+   "en": "Comments A doesn't have a long wait B is suitable for all families C is suitable for children D is suitable for young adults E is based on a real story F is the most frightening one G has a surprising ending Activities Cowboy Show in Driving School Ride metres Rollercoaster Jumping dropping 20 Magic Show you",
+   "answer": "metres",
+   "ans_zh": "身高"
+  },
+  {
+   "n": 19,
+   "en": "Comments A doesn't have a long wait B is suitable for all families C is suitable for children D is suitable for young adults E is based on a real story F is the most frightening one G has a surprising ending Activities Cowboy Show in Driving School Ride metres Rollercoaster Jumping dropping 20 Magic Show you",
+   "answer": "dropping",
+   "ans_zh": "坠落"
+  },
+  {
+   "n": 20,
+   "en": "A 9.00 am B 9.30 am C 10.00 am 12 How much does a Family-fast-line Track ticket cost if you book online?",
+   "answer": "you",
+   "ans_zh": "你们"
+  }
+ ]
+}

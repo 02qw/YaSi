@@ -1,0 +1,66 @@
+{
+ "sId": "3584",
+ "name": "租房申请表",
+ "items": [
+  {
+   "n": 1,
+   "en": "Phone number: 6-1-4-3-8-1-9-9-7 (mobile)",
+   "answer": "6-1-4-3-8-1-9-9-7",
+   "ans_zh": "电话号码"
+  },
+  {
+   "n": 2,
+   "en": "Email address: Susansmith@ post.com",
+   "answer": "post.com",
+   "ans_zh": "电子邮箱"
+  },
+  {
+   "n": 3,
+   "en": "Occupation: a chemist",
+   "answer": "chemist",
+   "ans_zh": "药剂师"
+  },
+  {
+   "n": 4,
+   "en": "Preferred property type: First preference: a house with a garden Second preference: an apartment with a big balcony",
+   "answer": "garden",
+   "ans_zh": "花园"
+  },
+  {
+   "n": 5,
+   "en": "Preferred property type: First preference: a house with a garden Second preference: an apartment with a big balcony",
+   "answer": "balcony",
+   "ans_zh": "阳台"
+  },
+  {
+   "n": 6,
+   "en": "Furnishings: a fridge is required",
+   "answer": "fridge",
+   "ans_zh": "冰箱"
+  },
+  {
+   "n": 7,
+   "en": "Maximum rent: $400 $ per week",
+   "answer": "$400",
+   "ans_zh": "四百美元"
+  },
+  {
+   "n": 8,
+   "en": "Preferred location: near the beach",
+   "answer": "beach",
+   "ans_zh": "海滩"
+  },
+  {
+   "n": 9,
+   "en": "Other requirements: Must have parking nearby Would like electricity included in the rent",
+   "answer": "parking",
+   "ans_zh": "停车位"
+  },
+  {
+   "n": 10,
+   "en": "Other requirements: Must have parking nearby Would like electricity included in the rent",
+   "answer": "electricity",
+   "ans_zh": "电费"
+  }
+ ]
+}

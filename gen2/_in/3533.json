@@ -1,0 +1,66 @@
+{
+ "sId": "3533",
+ "name": "未来科学",
+ "items": [
+  {
+   "n": 31,
+   "en": "The invention of computers is as significant as the discovery of how to create and use fire",
+   "answer": "fire",
+   "ans_zh": "生火"
+  },
+  {
+   "n": 32,
+   "en": "Computers will be seen as being intelligent Psychology",
+   "answer": "intelligent",
+   "ans_zh": "智能"
+  },
+  {
+   "n": 33,
+   "en": "Research will become much more varied, and also more practical since more women will be working in the field.",
+   "answer": "varied",
+   "ans_zh": "多样"
+  },
+  {
+   "n": 34,
+   "en": "Research will become much more varied, and also more practical since more women will be working in the field.",
+   "answer": "women",
+   "ans_zh": "女性"
+  },
+  {
+   "n": 35,
+   "en": "Imaging devices will give information about the behaviour of the brain Genetics",
+   "answer": "brain",
+   "ans_zh": "大脑"
+  },
+  {
+   "n": 36,
+   "en": "With increased life expectancy, it is important to consider the quality of elderly people's lives.",
+   "answer": "quality",
+   "ans_zh": "质量"
+  },
+  {
+   "n": 37,
+   "en": "Knowledge of a person's genome will indicate whether they are likely to be affected by a disease",
+   "answer": "disease",
+   "ans_zh": "疾病"
+  },
+  {
+   "n": 38,
+   "en": "The approach to treatment will be on an increasingly personal basis.",
+   "answer": "personal",
+   "ans_zh": "个性化"
+  },
+  {
+   "n": 39,
+   "en": "For example, it is possible to see the effects of the destruction of forests in East Africa.",
+   "answer": "forests",
+   "ans_zh": "森林"
+  },
+  {
+   "n": 40,
+   "en": "Such increased awareness should enable us to do more to look after the planet",
+   "answer": "planet",
+   "ans_zh": "星球"
+  }
+ ]
+}

@@ -68,8 +68,27 @@ table.local-ans tr.active td{border-bottom-color:#fde68a}
 .lt-line.flash{background:#ecfdf5!important}
 .lt-line.hit .en{font-weight:550}
 .ana-wrap p{margin:.45em 0;line-height:1.9;font-size:13.5px;color:#1f2937}
+.summary{margin:2px 0;font-size:13.5px;line-height:1.9;color:#1f2937}
+/* 左侧逐题翻译 */
+.qbtn{margin-left:3px;border:1px solid #bfdbfe;background:#eff6ff;color:#2563eb;border-radius:4px;
+  font-size:10px;line-height:1.4;padding:0 4px;cursor:pointer;vertical-align:middle;font-family:inherit;white-space:nowrap}
+.qbtn:hover{background:#dbeafe}
+.qbtn.on{background:#2563eb;color:#fff;border-color:#2563eb}
+.qtrans{display:none;margin:4px 0 8px;padding:7px 11px;background:#f8fafc;
+  border-left:3px solid #93c5fd;border-radius:4px;font-size:13px}
+.qtrans.show{display:block}
+.qtrans .qt{color:#374151;line-height:1.75}
+.qtrans .qt.en{color:#9ca3af;font-size:12px;margin-bottom:3px}
+.qtrans .qa{margin-top:4px;color:#6b7280;font-size:12.5px}
+.qtrans .ans{color:#e11d48;font-weight:650;background:#fff1f2;border-radius:3px;padding:0 2px}
+.qtrans .en{color:#9ca3af}
+
 .ana-wrap .ans{color:#e11d48;font-weight:650;background:#fff1f2;border-radius:3px;padding:0 1px}
 .ana-wrap .en{color:#6b7280;font-size:12px}
+.ans-hl{background:#fde68a;color:#92400e;font-weight:650;border-radius:3px;padding:0 1px}
+.zh .ans-hl{background:#fef3c7;color:#b45309}
+.lt-legend{color:#9ca3af;font-size:11.5px;font-weight:400;margin-left:6px}
+.lt-legend i{display:inline-block;width:10px;height:10px;background:#fde68a;border-radius:2px;margin:0 3px -1px 0}
 .qtag{display:inline-block;background:#ecfdf5;color:var(--ok);border:1px solid #a7f3d0;
   border-radius:4px;padding:0 4px;font-size:11px;font-weight:600;margin-left:2px}
 @media print{

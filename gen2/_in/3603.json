@@ -1,0 +1,36 @@
+{
+ "sId": "3603",
+ "name": "公司分析",
+ "items": [
+  {
+   "n": 21,
+   "en": "it does not fit our company D.",
+   "answer": "company",
+   "ans_zh": "公司"
+  },
+  {
+   "n": 22,
+   "en": "Drill Down ages 23. PMI it 24.",
+   "answer": "ages",
+   "ans_zh": "很久"
+  },
+  {
+   "n": 23,
+   "en": "Choose FIVE letters from the box and write letters A G, next to questions 21 25.",
+   "answer": "it",
+   "ans_zh": "该方法"
+  },
+  {
+   "n": 24,
+   "en": "Pareto workload 25. SWOT level Questions26 - 30 Choose the correct letter, A, B or C.",
+   "answer": "workload",
+   "ans_zh": "工作量"
+  },
+  {
+   "n": 25,
+   "en": "SWOT level Questions26 - 30 Choose the correct letter, A, B or C.",
+   "answer": "level",
+   "ans_zh": "层面"
+  }
+ ]
+}

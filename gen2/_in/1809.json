@@ -1,0 +1,60 @@
+{
+ "sId": "1809",
+ "name": "城市移民",
+ "items": [
+  {
+   "n": 31,
+   "en": "consume more carbon than the countryside Advantages for moving into the city:",
+   "answer": "carbon",
+   "ans_zh": "碳排放"
+  },
+  {
+   "n": 32,
+   "en": "good for some forests to recover",
+   "answer": "forests",
+   "ans_zh": "森林"
+  },
+  {
+   "n": 33,
+   "en": "poor transport in the countryside",
+   "answer": "transport",
+   "ans_zh": "交通"
+  },
+  {
+   "n": 34,
+   "en": "clean energy: recycling of methane gas produced from rubbish For women:",
+   "answer": "rubbish",
+   "ans_zh": "垃圾"
+  },
+  {
+   "n": 35,
+   "en": "better chance of getting a promotion at work Downsides of moving into the city:",
+   "answer": "promotion",
+   "ans_zh": "晋升"
+  },
+  {
+   "n": 36,
+   "en": "possible to lose culture because it is difficult to maintain previous lifestyle",
+   "answer": "culture",
+   "ans_zh": "文化"
+  },
+  {
+   "n": 37,
+   "en": "higher rates of crime in the city than in the country",
+   "answer": "crime",
+   "ans_zh": "犯罪"
+  },
+  {
+   "n": 38,
+   "en": "poor quality of Air in the city Economic factors:",
+   "answer": "Air",
+   "ans_zh": "空气"
+  },
+  {
+   "n": 39,
+   "en": "Increased welfare in population results in increase in energy consumption.",
+   "answer": "welfare",
+   "ans_zh": "福利"
+  }
+ ]
+}

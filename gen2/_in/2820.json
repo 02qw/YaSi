@@ -1,0 +1,36 @@
+{
+ "sId": "2820",
+ "name": "Tamerton Centre",
+ "items": [
+  {
+   "n": 16,
+   "en": "Objects 16 Electrical equipment house 17 Mobile phone afraid 18 Sun cream optional 19 Aerosol deodorant alarms 20 Towel own Rules A You MUST take this B You CAN take this, if you wish C You must NOT take this",
+   "answer": "house",
+   "ans_zh": "老房子"
+  },
+  {
+   "n": 17,
+   "en": "Objects 16 Electrical equipment house 17 Mobile phone afraid 18 Sun cream optional 19 Aerosol deodorant alarms 20 Towel own Rules A You MUST take this B You CAN take this, if you wish C You must NOT take this",
+   "answer": "afraid",
+   "ans_zh": "恐怕"
+  },
+  {
+   "n": 18,
+   "en": "Objects 16 Electrical equipment house 17 Mobile phone afraid 18 Sun cream optional 19 Aerosol deodorant alarms 20 Towel own Rules A You MUST take this B You CAN take this, if you wish C You must NOT take this",
+   "answer": "optional",
+   "ans_zh": "可选"
+  },
+  {
+   "n": 19,
+   "en": "Objects 16 Electrical equipment house 17 Mobile phone afraid 18 Sun cream optional 19 Aerosol deodorant alarms 20 Towel own Rules A You MUST take this B You CAN take this, if you wish C You must NOT take this",
+   "answer": "alarms",
+   "ans_zh": "报警器"
+  },
+  {
+   "n": 20,
+   "en": "14 The speaker advises people to bring A their own board games.",
+   "answer": "own",
+   "ans_zh": "自带"
+  }
+ ]
+}

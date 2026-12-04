@@ -1,0 +1,66 @@
+{
+ "sId": "3236",
+ "name": "汽车在澳洲的影响",
+ "items": [
+  {
+   "n": 31,
+   "en": "transport transport was used for 60% of journeys Buses:",
+   "answer": "transport",
+   "ans_zh": "交通"
+  },
+  {
+   "n": 32,
+   "en": "Problems crowded and uncomfortable",
+   "answer": "uncomfortable",
+   "ans_zh": "不舒适"
+  },
+  {
+   "n": 33,
+   "en": "Cars were associated with freedom Problems of car ownership:",
+   "answer": "freedom",
+   "ans_zh": "自由"
+  },
+  {
+   "n": 34,
+   "en": "high taxes on cars",
+   "answer": "taxes",
+   "ans_zh": "税收"
+  },
+  {
+   "n": 35,
+   "en": "Result of pressure from motorists new government in Australia in 1949 1960s",
+   "answer": "government",
+   "ans_zh": "政府"
+  },
+  {
+   "n": 36,
+   "en": "Main streets were congested and polluted (and usually straight)",
+   "answer": "polluted",
+   "ans_zh": "污染"
+  },
+  {
+   "n": 37,
+   "en": "Roads had more lanes",
+   "answer": "lanes",
+   "ans_zh": "车道"
+  },
+  {
+   "n": 38,
+   "en": "Car use affected the relationships between people",
+   "answer": "relationships",
+   "ans_zh": "人际关系"
+  },
+  {
+   "n": 39,
+   "en": "New types of advertisements were designed to attract motorists 1980s and 1990s",
+   "answer": "advertisements",
+   "ans_zh": "广告"
+  },
+  {
+   "n": 40,
+   "en": "Less business in town centres because of introduction of malls",
+   "answer": "malls",
+   "ans_zh": "购物中心"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "sId": "2160",
+ "name": "课程任务分工",
+ "items": [
+  {
+   "n": 26,
+   "en": "Tasks A Acknowledgement B Methodology C Bibliography D Literature review E Results F Discussion Person lrene choice Kate effort Jen job Bill Linda",
+   "answer": "choice",
+   "ans_zh": "选择"
+  },
+  {
+   "n": 27,
+   "en": "Tasks A Acknowledgement B Methodology C Bibliography D Literature review E Results F Discussion Person lrene choice Kate effort Jen job Bill Linda",
+   "answer": "effort",
+   "ans_zh": "精力"
+  },
+  {
+   "n": 28,
+   "en": "Tasks A Acknowledgement B Methodology C Bibliography D Literature review E Results F Discussion Person lrene choice Kate effort Jen job Bill Linda",
+   "answer": "job",
+   "ans_zh": "工作"
+  }
+ ]
+}

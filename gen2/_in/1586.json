@@ -1,0 +1,66 @@
+{
+ "sId": "1586",
+ "name": "毕业生求职",
+ "items": [
+  {
+   "n": 1,
+   "en": "POWER (manufacturing company) · work in a warehouse section SW35FT Jane 2 H-i-t-c-h-e-r",
+   "answer": "warehouse",
+   "ans_zh": "仓库"
+  },
+  {
+   "n": 2,
+   "en": "POWER (manufacturing company) · work in a 1 warehouse section SW35FT Jane H-i-t-c-h-e-r",
+   "answer": "H-i-t-c-h-e-r",
+   "ans_zh": "姓氏"
+  },
+  {
+   "n": 3,
+   "en": "COTTON (grocery company) · good pay · work - in supermarket office - in a bakery · chance of promotion 5 ARW204 go to office",
+   "answer": "supermarket",
+   "ans_zh": "超市"
+  },
+  {
+   "n": 4,
+   "en": "COTTON (grocery company) · good pay · work - in supermarket office - in a bakery · chance of promotion 5 ARW204 go to office",
+   "answer": "bakery",
+   "ans_zh": "面包房"
+  },
+  {
+   "n": 5,
+   "en": "COTTON (grocery company) · good pay · work - in supermarket office - in a bakery · chance of promotion ARW204 go to office",
+   "answer": "ARW204",
+   "ans_zh": "编号"
+  },
+  {
+   "n": 6,
+   "en": "Notes on Jobs Local jobs can be found in the adverts Buy the newspaper to get one free magazine (Job Plus) Feel stress and spend a lot of time looking for jobs Advisable to go to an agency instead of the recruitment seminar Bring a student card (10% discount) Referee: - former boss (once had a job) - one of the tutors (if not) Intend to take the art course Fill out a feedback form at the end of the course",
+   "answer": "adverts",
+   "ans_zh": "广告"
+  },
+  {
+   "n": 7,
+   "en": "Notes on Jobs Local jobs can be found in the adverts Buy the newspaper to get one free magazine (Job Plus) Feel stress and spend a lot of time looking for jobs Advisable to go to an agency instead of the recruitment seminar Bring a student card (10% discount) Referee: - former boss (once had a job) - one of the tutors (if not) Intend to take the art course Fill out a feedback form at the end of the course",
+   "answer": "newspaper",
+   "ans_zh": "报纸"
+  },
+  {
+   "n": 8,
+   "en": "Notes on Jobs Local jobs can be found in the adverts Buy the newspaper to get one free magazine (Job Plus) Feel stress and spend a lot of time looking for jobs Advisable to go to an agency instead of the recruitment seminar Bring a student card (10% discount) Referee: - former boss (once had a job) - one of the tutors (if not) Intend to take the art course Fill out a feedback form at the end of the course",
+   "answer": "agency",
+   "ans_zh": "中介机构"
+  },
+  {
+   "n": 9,
+   "en": "Notes on Jobs Local jobs can be found in the adverts Buy the newspaper to get one free magazine (Job Plus) Feel stress and spend a lot of time looking for jobs Advisable to go to an agency instead of the recruitment seminar Bring a student card (10% discount) Referee: - former boss (once had a job) - one of the tutors (if not) Intend to take the art course Fill out a feedback form at the end of the course",
+   "answer": "tutors",
+   "ans_zh": "导师"
+  },
+  {
+   "n": 10,
+   "en": "Notes on Jobs Local jobs can be found in the adverts Buy the newspaper to get one free magazine (Job Plus) Feel stress and spend a lot of time looking for jobs Advisable to go to an agency instead of the recruitment seminar Bring a student card (10% discount) Referee: - former boss (once had a job) - one of the tutors (if not) Intend to take the art course Fill out a feedback form at the end of the course",
+   "answer": "feedback",
+   "ans_zh": "反馈"
+  }
+ ]
+}

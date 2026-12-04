@@ -1,0 +1,60 @@
+{
+ "sId": "1524",
+ "name": "租房",
+ "items": [
+  {
+   "n": 1,
+   "en": "Facility available: pool",
+   "answer": "pool",
+   "ans_zh": "游泳池"
+  },
+  {
+   "n": 2,
+   "en": "General layout: upstairs: living room bedrooms downstairs: room",
+   "answer": "room",
+   "ans_zh": "餐厅"
+  },
+  {
+   "n": 3,
+   "en": "Car park: availability of a large garage",
+   "answer": "garage",
+   "ans_zh": "车库"
+  },
+  {
+   "n": 4,
+   "en": "Shopping: at the supermarket",
+   "answer": "supermarket",
+   "ans_zh": "超市"
+  },
+  {
+   "n": 5,
+   "en": "Place for children playing: park",
+   "answer": "park",
+   "ans_zh": "公园"
+  },
+  {
+   "n": 6,
+   "en": "Education resources: a school in the community",
+   "answer": "school",
+   "ans_zh": "小学"
+  },
+  {
+   "n": 7,
+   "en": "Rent: $980 a month (including the maintenance fees of the garden )",
+   "answer": "garden",
+   "ans_zh": "花园"
+  },
+  {
+   "n": 8,
+   "en": "Date of house available: April",
+   "answer": "April",
+   "ans_zh": "四月"
+  },
+  {
+   "n": 10,
+   "en": "Address: 8 Street",
+   "answer": "Street",
+   "ans_zh": "街道"
+  }
+ ]
+}

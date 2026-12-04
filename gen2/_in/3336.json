@@ -1,0 +1,30 @@
+{
+ "sId": "3336",
+ "name": "国际周庆祝活动",
+ "items": [
+  {
+   "n": 17,
+   "en": "Mexico songs 18. South Africa robes 19.",
+   "answer": "songs",
+   "ans_zh": "歌曲"
+  },
+  {
+   "n": 18,
+   "en": "South Africa robes 19. Indonesia dishes 20.",
+   "answer": "robes",
+   "ans_zh": "长袍"
+  },
+  {
+   "n": 19,
+   "en": "Indonesia dishes 20. Canada legends",
+   "answer": "dishes",
+   "ans_zh": "菜肴"
+  },
+  {
+   "n": 20,
+   "en": "Canada legends",
+   "answer": "legends",
+   "ans_zh": "传说"
+  }
+ ]
+}

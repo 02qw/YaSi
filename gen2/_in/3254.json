@@ -1,0 +1,66 @@
+{
+ "sId": "3254",
+ "name": "红树林The Mangrove",
+ "items": [
+  {
+   "n": 31,
+   "en": "protect coastal areas from flooding by the sea",
+   "answer": "flooding",
+   "ans_zh": "洪水"
+  },
+  {
+   "n": 32,
+   "en": "mangroves had been used by farmers as firewood",
+   "answer": "firewood",
+   "ans_zh": "柴火"
+  },
+  {
+   "n": 33,
+   "en": "mangroves were poisoned by the use of fertilizer",
+   "answer": "fertilizer",
+   "ans_zh": "化肥"
+  },
+  {
+   "n": 34,
+   "en": "local people used the mangroves as a place to put their trash Actions taken to protect the mangroves:",
+   "answer": "trash",
+   "ans_zh": "垃圾"
+  },
+  {
+   "n": 35,
+   "en": "a barrier which was made of barrier was constructed but it failed",
+   "answer": "barrier",
+   "ans_zh": "屏障"
+  },
+  {
+   "n": 36,
+   "en": "the seeds of the mangroves mangrove were used First set of seedlings:",
+   "answer": "mangroves",
+   "ans_zh": "红树林"
+  },
+  {
+   "n": 37,
+   "en": "kept in small pots in a hothouse",
+   "answer": "hothouse",
+   "ans_zh": "温室"
+  },
+  {
+   "n": 38,
+   "en": "watered with water water",
+   "answer": "water",
+   "ans_zh": "雨水"
+  },
+  {
+   "n": 39,
+   "en": "at risk from the large colony population Second set of seedlings:",
+   "answer": "colony",
+   "ans_zh": "野兔群"
+  },
+  {
+   "n": 40,
+   "en": "the young plants were destroyed in a storm Results:",
+   "answer": "storm",
+   "ans_zh": "风暴"
+  }
+ ]
+}

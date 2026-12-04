@@ -1,0 +1,30 @@
+{
+ "sId": "2610",
+ "name": "运动鞋项目",
+ "items": [
+  {
+   "n": 27,
+   "en": "A foot shape B foot movement C raw materials 24 What proportion of the essay does Martin suggest Rosie do?",
+   "answer": "essay",
+   "ans_zh": "论文"
+  },
+  {
+   "n": 28,
+   "en": "A He downloaded a diagram from the internet B He took apart his old shoes.",
+   "answer": "part",
+   "ans_zh": "部分"
+  },
+  {
+   "n": 29,
+   "en": "Decisions A change the layout B write it longer C give a detailed example D change to another part E use simple language F write in the last part Parts of the essay Summary essay Result part Conclusion explanations Discussion list",
+   "answer": "explanations",
+   "ans_zh": "解释"
+  },
+  {
+   "n": 30,
+   "en": "Decisions A change the layout B write it longer C give a detailed example D change to another part E use simple language F write in the last part Parts of the essay Summary essay Result part Conclusion explanations Discussion list",
+   "answer": "list",
+   "ans_zh": "清单"
+  }
+ ]
+}

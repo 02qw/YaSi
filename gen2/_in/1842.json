@@ -1,0 +1,48 @@
+{
+ "sId": "1842",
+ "name": "自行车历史",
+ "items": [
+  {
+   "n": 31,
+   "en": "1830s wooden wheels covered with metal need effort than walking quite 32 uncomfortable",
+   "answer": "effort",
+   "ans_zh": "省力"
+  },
+  {
+   "n": 32,
+   "en": "1830s wooden wheels covered with metal need 31 effort than walking quite uncomfortable",
+   "answer": "uncomfortable",
+   "ans_zh": "不舒服"
+  },
+  {
+   "n": 33,
+   "en": "1860s Chain and sprocket ar e 34 connected easier and 35 smoothly ride harder to balance",
+   "answer": "1860s",
+   "ans_zh": "六十年代"
+  },
+  {
+   "n": 34,
+   "en": "33 1860s Chain and sprocket ar e connected easier and 35 smoothly ride harder to balance",
+   "answer": "connected",
+   "ans_zh": "咬合连接"
+  },
+  {
+   "n": 35,
+   "en": "33 1860s Chain and sprocket ar e 34 connected easier and smoothly ride harder to balance",
+   "answer": "smoothly",
+   "ans_zh": "平稳"
+  },
+  {
+   "n": 36,
+   "en": "1880s use wheels more comfortable The faster you go, the more you feel every bump.",
+   "answer": "wheels",
+   "ans_zh": "车轮"
+  },
+  {
+   "n": 37,
+   "en": "1890s equal-sized wheels safer dangerous before brakes appeared",
+   "answer": "safer",
+   "ans_zh": "更安全"
+  }
+ ]
+}
