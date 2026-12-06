@@ -1,0 +1,7821 @@
+[
+ {
+  "sid": "2969",
+  "code": "机经10T1P1",
+  "name": "罂粟花",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2971",
+  "code": "机经10T2P1",
+  "name": "洗衣机保修",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 3,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2973",
+  "code": "机经10T3P1",
+  "name": "国际俱乐部",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 52,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3204",
+  "code": "机经10T4P1",
+  "name": "生日宴会筹备",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 11,
+   "opts": 4,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 11,
+   "opts": 4,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MATCH",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3194",
+  "code": "机经11T1P1",
+  "name": "游泳课程",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 36,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3207",
+  "code": "机经11T2P1",
+  "name": "二手车",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3215",
+  "code": "机经11T3P1",
+  "name": "电影俱乐部",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 23,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3219",
+  "code": "机经11T4P1",
+  "name": "航空公司求职",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 26,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3227",
+  "code": "机经12T1P1",
+  "name": "租自行车",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3318",
+  "code": "机经12T2P1",
+  "name": "亚太旅游假期",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3320",
+  "code": "机经12T3P1",
+  "name": "婚礼筹备",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 22,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3334",
+  "code": "机经12T4P1",
+  "name": "伦敦搬家服务",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 23,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3463",
+  "code": "机经13T1P1",
+  "name": "骑马之旅",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3464",
+  "code": "机经13T2P1",
+  "name": "福克斯顿湾度假",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 10,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3466",
+  "code": "机经13T3P1",
+  "name": "家具购买",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3468",
+  "code": "机经13T4P1",
+  "name": "美国夏令营工作咨询",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3470",
+  "code": "机经14T1P1",
+  "name": "公寓验收",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3472",
+  "code": "机经14T2P1",
+  "name": "租办公室",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3474",
+  "code": "机经14T3P1",
+  "name": "拉努克酒店Ranook Hotel",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3476",
+  "code": "机经14T4P1",
+  "name": "道路救援 Driver Support",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3582",
+  "code": "机经15T1P1",
+  "name": "上普罗旺斯民谣音乐节",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3584",
+  "code": "机经15T2P1",
+  "name": "租房申请表",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 18,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3586",
+  "code": "机经15T3P1",
+  "name": "家具店询价",
+  "part": "1",
+  "blanks": 10,
+  "answers": 9,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 8,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3587",
+  "code": "机经15T4P1",
+  "name": "杰克逊岛度假",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3626",
+  "code": "机经16T1P1",
+  "name": "人工滑雪设施",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3719",
+  "code": "机经16T2P1",
+  "name": "给女儿庆祝生日",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "934",
+  "code": "机经1T1P1",
+  "name": "临时就诊",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "939",
+  "code": "机经1T2P1",
+  "name": "DVD店铺",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 3,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 9,
+   "opts": 9,
+   "imgs": 1,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 9,
+   "opts": 9,
+   "imgs": 1,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 7,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "943",
+  "code": "机经1T3P1",
+  "name": "野生动物保护协会申请",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1190",
+  "code": "机经1T4P1",
+  "name": "岛屿酒店",
+  "part": "1",
+  "blanks": 10,
+  "answers": 6,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1002",
+  "code": "机经2T1P1",
+  "name": "学生住宿选择",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1044",
+  "code": "机经2T2P1",
+  "name": "驾校",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1061",
+  "code": "机经2T3P1",
+  "name": "救生员面试",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1524",
+  "code": "机经2T4P1",
+  "name": "租房",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1350",
+  "code": "机经3T1P1",
+  "name": "搬家公司服务报告",
+  "part": "1",
+  "blanks": 10,
+  "answers": 8,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 6,
+   "opts": 4,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 6,
+   "opts": 4,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MATCH",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1508",
+  "code": "机经3T3P1",
+  "name": "Bayswater的交通方式",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 7,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1584",
+  "code": "机经3T4P1",
+  "name": "航班服务投诉",
+  "part": "1",
+  "blanks": 7,
+  "answers": 10,
+  "mc": 3,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 15,
+   "opts": 9,
+   "imgs": 0,
+   "blanks": 7
+  },
+  "data": {
+   "letters": 15,
+   "opts": 9,
+   "imgs": 0,
+   "blanks": 7
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1586",
+  "code": "机经4T1P1",
+  "name": "毕业生求职",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1612",
+  "code": "机经4T2P1",
+  "name": "日落酒店预订",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1792",
+  "code": "机经4T3P1",
+  "name": "合租计划",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 2,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 2,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1815",
+  "code": "机经4T4P1",
+  "name": "音乐会工作交接",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1843",
+  "code": "机经5T1P1",
+  "name": "戏剧课程反馈",
+  "part": "1",
+  "blanks": 7,
+  "answers": 10,
+  "mc": 3,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 27,
+   "opts": 12,
+   "imgs": 0,
+   "blanks": 7
+  },
+  "data": {
+   "letters": 27,
+   "opts": 12,
+   "imgs": 0,
+   "blanks": 7
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1862",
+  "code": "机经5T2P1",
+  "name": "伯明翰展览",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1991",
+  "code": "机经5T3P1",
+  "name": "酒店宣传册印刷",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2148",
+  "code": "机经5T4P1",
+  "name": "就业中心求职咨询",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2223",
+  "code": "机经6T1P1",
+  "name": "古董订单问题沟通",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2240",
+  "code": "机经6T2P1",
+  "name": "学生兼职求职",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2492",
+  "code": "机经6T3P1",
+  "name": "水果采摘工作申请",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2538",
+  "code": "机经6T4P1",
+  "name": "北区居住情况调查",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2560",
+  "code": "机经7T1P1",
+  "name": "乡村度假住宿",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2574",
+  "code": "机经7T2P1",
+  "name": "房屋出租信息",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2590",
+  "code": "机经7T3P1",
+  "name": "社区中心课程咨询",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 2,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 2,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2606",
+  "code": "机经7T4P1",
+  "name": "救生员面试",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2620",
+  "code": "机经8T1P1",
+  "name": "回收服务咨询",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2640",
+  "code": "机经8T2P1",
+  "name": "托儿中心服务咨询",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 1,
+   "opts": 1,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 1,
+   "opts": 1,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2648",
+  "code": "机经8T3P1",
+  "name": "热气球之旅",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2662",
+  "code": "机经8T4P1",
+  "name": "乡村市场",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2819",
+  "code": "机经9T1P1",
+  "name": "健身俱乐部客户调研",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2822",
+  "code": "机经9T2P1",
+  "name": "动物公园",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 6,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 6,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2825",
+  "code": "机经9T3P1",
+  "name": "二手车",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2829",
+  "code": "机经9T4P1",
+  "name": "出行准备清单",
+  "part": "1",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3266",
+  "code": "机经10T1P2",
+  "name": "MUFS城市农耕计划​​",
+  "part": "2",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 36,
+   "opts": 24,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 36,
+   "opts": 24,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3276",
+  "code": "机经10T2P2",
+  "name": "Pine Garden",
+  "part": "2",
+  "blanks": 6,
+  "answers": 6,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 26,
+   "opts": 18,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 26,
+   "opts": 18,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MATCH",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3278",
+  "code": "机经10T3P2",
+  "name": "英国驾照",
+  "part": "2",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 31,
+   "opts": 23,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 31,
+   "opts": 23,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3280",
+  "code": "机经10T4P2",
+  "name": "消防员信息",
+  "part": "2",
+  "blanks": 6,
+  "answers": 10,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 18,
+   "opts": 15,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 18,
+   "opts": 15,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3314",
+  "code": "机经11T1P2",
+  "name": "Connect Club",
+  "part": "2",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 31,
+   "opts": 24,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 31,
+   "opts": 24,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3282",
+  "code": "机经11T2P2",
+  "name": "麦克法丁徒步",
+  "part": "2",
+  "blanks": 6,
+  "answers": 10,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 28,
+   "opts": 20,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 28,
+   "opts": 20,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3332",
+  "code": "机经11T3P2",
+  "name": "岛屿旅游Stanley Island",
+  "part": "2",
+  "blanks": 9,
+  "answers": 10,
+  "mc": 1,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 9,
+   "opts": 9,
+   "imgs": 0,
+   "blanks": 9
+  },
+  "data": {
+   "letters": 9,
+   "opts": 9,
+   "imgs": 0,
+   "blanks": 9
+  },
+  "library": {
+   "stems": 9,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3336",
+  "code": "机经11T4P2",
+  "name": "国际周庆祝活动",
+  "part": "2",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 32,
+   "opts": 25,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 32,
+   "opts": 25,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3478",
+  "code": "机经12T1P2",
+  "name": "合唱团",
+  "part": "2",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 21,
+   "opts": 18,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 21,
+   "opts": 18,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3484",
+  "code": "机经12T2P2",
+  "name": "摄影杂志",
+  "part": "2",
+  "blanks": 6,
+  "answers": 6,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 26,
+   "opts": 18,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 26,
+   "opts": 18,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MATCH",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3486",
+  "code": "机经12T3P2",
+  "name": "眼睛保护慈善机构",
+  "part": "2",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 30,
+   "opts": 24,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 30,
+   "opts": 24,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3592",
+  "code": "机经12T4P2",
+  "name": "博物馆导览",
+  "part": "2",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 19,
+   "opts": 30,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 19,
+   "opts": 30,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3593",
+  "code": "机经13T1P2",
+  "name": "徒步度假",
+  "part": "2",
+  "blanks": 3,
+  "answers": 7,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 19,
+   "opts": 20,
+   "imgs": 0,
+   "blanks": 3
+  },
+  "data": {
+   "letters": 19,
+   "opts": 20,
+   "imgs": 0,
+   "blanks": 3
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3594",
+  "code": "机经13T2P2",
+  "name": "下午茶",
+  "part": "2",
+  "blanks": 6,
+  "answers": 10,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 12,
+   "opts": 29,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 12,
+   "opts": 29,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3615",
+  "code": "机经13T3P2",
+  "name": "Bibliostack书店",
+  "part": "2",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 10,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 15,
+   "opts": 16,
+   "imgs": 1,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 15,
+   "opts": 16,
+   "imgs": 1,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3627",
+  "code": "机经13T4P2",
+  "name": "参加志愿工作",
+  "part": "2",
+  "blanks": 0,
+  "answers": 6,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 29,
+   "opts": 30,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "data": {
+   "letters": 29,
+   "opts": 30,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "library": {
+   "stems": 3,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3657",
+  "code": "机经14T1P2",
+  "name": "Johnson Jones工作演讲",
+  "part": "2",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 31,
+   "opts": 25,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 31,
+   "opts": 25,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3721",
+  "code": "机经14T2P2",
+  "name": "格林岛自然公园",
+  "part": "2",
+  "blanks": 6,
+  "answers": 8,
+  "mc": 2,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 13,
+   "opts": 20,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 13,
+   "opts": 20,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3723",
+  "code": "机经14T3P2",
+  "name": "成为百万富翁",
+  "part": "2",
+  "blanks": 0,
+  "answers": 6,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 29,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "data": {
+   "letters": 29,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "library": {
+   "stems": 3,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3736",
+  "code": "机经15T2P2",
+  "name": "历史悠久的采矿村",
+  "part": "2",
+  "blanks": 6,
+  "answers": 6,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 10,
+   "opts": 10,
+   "imgs": 1,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 10,
+   "opts": 10,
+   "imgs": 1,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3748",
+  "code": "机经15T3P2",
+  "name": "如何使用城市自行车",
+  "part": "2",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 19,
+   "imgs": 1,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 19,
+   "imgs": 1,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3749",
+  "code": "机经15T4P2",
+  "name": "城市书店",
+  "part": "2",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 12,
+   "imgs": 1,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 12,
+   "imgs": 1,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3751",
+  "code": "机经16T2P2",
+  "name": "社区中心",
+  "part": "2",
+  "blanks": 6,
+  "answers": 6,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 10,
+   "opts": 10,
+   "imgs": 1,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 10,
+   "opts": 10,
+   "imgs": 1,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3752",
+  "code": "机经16T3P2",
+  "name": "巴克斯特体育中心",
+  "part": "2",
+  "blanks": 4,
+  "answers": 9,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 19,
+   "opts": 30,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 19,
+   "opts": 30,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3753",
+  "code": "机经16T4P2",
+  "name": "墨尔本动物园",
+  "part": "2",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 10,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 16,
+   "opts": 15,
+   "imgs": 1,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 16,
+   "opts": 15,
+   "imgs": 1,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3759",
+  "code": "机经17T1P2",
+  "name": "海滩赛跑",
+  "part": "2",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 10,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 18,
+   "opts": 18,
+   "imgs": 1,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 18,
+   "opts": 18,
+   "imgs": 1,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3760",
+  "code": "机经17T2P2",
+  "name": "菲奇顿火车站",
+  "part": "2",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 10,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 16,
+   "opts": 15,
+   "imgs": 1,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 16,
+   "opts": 15,
+   "imgs": 1,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3761",
+  "code": "机经17T3P2",
+  "name": "森林湖露营地",
+  "part": "2",
+  "blanks": 6,
+  "answers": 6,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 10,
+   "opts": 10,
+   "imgs": 1,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 10,
+   "opts": 10,
+   "imgs": 1,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3762",
+  "code": "机经17T4P2",
+  "name": "里奇兰兹车站规划图",
+  "part": "2",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 14,
+   "imgs": 1,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 14,
+   "imgs": 1,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3763",
+  "code": "机经18T1P2",
+  "name": "克利夫顿鸟类公园",
+  "part": "2",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 10,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 15,
+   "opts": 15,
+   "imgs": 1,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 15,
+   "opts": 15,
+   "imgs": 1,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3764",
+  "code": "机经18T2P2",
+  "name": "通往布里斯班的趣味跑",
+  "part": "2",
+  "blanks": 6,
+  "answers": 10,
+  "mc": 10,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 13,
+   "opts": 12,
+   "imgs": 1,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 13,
+   "opts": 12,
+   "imgs": 1,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3765",
+  "code": "机经18T3P2",
+  "name": "烹饪学校",
+  "part": "2",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 16,
+   "imgs": 1,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 16,
+   "imgs": 1,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3766",
+  "code": "机经18T4P2",
+  "name": "巴顿博物馆",
+  "part": "2",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 3,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 1,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 1,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3767",
+  "code": "机经19T1P2",
+  "name": "海洋边缘酒店",
+  "part": "2",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 10,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 16,
+   "opts": 15,
+   "imgs": 1,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 16,
+   "opts": 15,
+   "imgs": 1,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3769",
+  "code": "机经19T3P2",
+  "name": "卡拉拉体育休闲中心",
+  "part": "2",
+  "blanks": 6,
+  "answers": 6,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 10,
+   "opts": 10,
+   "imgs": 1,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 10,
+   "opts": 10,
+   "imgs": 1,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3770",
+  "code": "机经19T4P2",
+  "name": "社区内部联结",
+  "part": "2",
+  "blanks": 6,
+  "answers": 7,
+  "mc": 3,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 13,
+   "opts": 31,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 13,
+   "opts": 31,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "935",
+  "code": "机经1T1P2",
+  "name": "Gisborne旅游",
+  "part": "2",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 24,
+   "opts": 29,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 24,
+   "opts": 29,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 3,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "940",
+  "code": "机经1T2P2",
+  "name": "骑行旅行",
+  "part": "2",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 14,
+   "opts": 23,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 14,
+   "opts": 23,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MATCH",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "944",
+  "code": "机经1T3P2",
+  "name": "春节",
+  "part": "2",
+  "blanks": 8,
+  "answers": 10,
+  "mc": 2,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 6,
+   "opts": 6,
+   "imgs": 0,
+   "blanks": 8
+  },
+  "data": {
+   "letters": 6,
+   "opts": 6,
+   "imgs": 0,
+   "blanks": 8
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1003",
+  "code": "机经1T4P2",
+  "name": "全球博物馆",
+  "part": "2",
+  "blanks": 2,
+  "answers": 10,
+  "mc": 8,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 24,
+   "opts": 24,
+   "imgs": 0,
+   "blanks": 2
+  },
+  "data": {
+   "letters": 24,
+   "opts": 24,
+   "imgs": 0,
+   "blanks": 2
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3785",
+  "code": "机经20T1P2",
+  "name": "汉密尔顿汽车销售",
+  "part": "2",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 10,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 16,
+   "opts": 15,
+   "imgs": 1,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 16,
+   "opts": 15,
+   "imgs": 1,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3786",
+  "code": "机经20T2P2",
+  "name": "新西兰农夫市场",
+  "part": "2",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 19,
+   "imgs": 1,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 19,
+   "imgs": 1,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3787",
+  "code": "机经20T3P2",
+  "name": "阿斯彭滑雪胜地",
+  "part": "2",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 19,
+   "opts": 32,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 19,
+   "opts": 32,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3788",
+  "code": "机经20T4P2",
+  "name": "风暴清理活动",
+  "part": "2",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 18,
+   "opts": 30,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 18,
+   "opts": 30,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3817",
+  "code": "机经21T3P2",
+  "name": "UNSW新南威尔士大学地图",
+  "part": "2",
+  "blanks": 10,
+  "answers": 9,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 1,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 1,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3818",
+  "code": "机经22T1P2",
+  "name": "红树林度假村",
+  "part": "2",
+  "blanks": 7,
+  "answers": 8,
+  "mc": 3,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 10,
+   "opts": 9,
+   "imgs": 1,
+   "blanks": 7
+  },
+  "data": {
+   "letters": 10,
+   "opts": 9,
+   "imgs": 1,
+   "blanks": 7
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "3821",
+  "code": "机经22T2P2",
+  "name": "费克斯图斯学校开放日",
+  "part": "2",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 19,
+   "opts": 31,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 19,
+   "opts": 31,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3823",
+  "code": "机经22T4P2",
+  "name": "户外教育中心",
+  "part": "2",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 10,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 18,
+   "opts": 18,
+   "imgs": 1,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 18,
+   "opts": 18,
+   "imgs": 1,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "1045",
+  "code": "机经2T1P2",
+  "name": "医疗诊所",
+  "part": "2",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 10,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 15,
+   "opts": 15,
+   "imgs": 1,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 15,
+   "opts": 15,
+   "imgs": 1,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "1076",
+  "code": "机经2T2P2",
+  "name": "公司实习项目",
+  "part": "2",
+  "blanks": 6,
+  "answers": 10,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 18,
+   "opts": 19,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 18,
+   "opts": 19,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1416",
+  "code": "机经2T3P2",
+  "name": "家庭寄宿申请",
+  "part": "2",
+  "blanks": 6,
+  "answers": 10,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 15,
+   "opts": 12,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 15,
+   "opts": 12,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1588",
+  "code": "机经3T2P2",
+  "name": "森林度假中心",
+  "part": "2",
+  "blanks": 6,
+  "answers": 10,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 23,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 23,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1623",
+  "code": "机经3T4P2",
+  "name": "家庭节能",
+  "part": "2",
+  "blanks": 0,
+  "answers": 6,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 31,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "data": {
+   "letters": 31,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "library": {
+   "stems": 2,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1680",
+  "code": "机经4T1P2",
+  "name": "研究项目指导",
+  "part": "2",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 27,
+   "opts": 24,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 27,
+   "opts": 24,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1783",
+  "code": "机经4T2P2",
+  "name": "冰壶俱乐部",
+  "part": "2",
+  "blanks": 6,
+  "answers": 10,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 15,
+   "opts": 12,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 15,
+   "opts": 12,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1850",
+  "code": "机经5T1P2",
+  "name": "滑雪",
+  "part": "2",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 30,
+   "opts": 24,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 30,
+   "opts": 24,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2031",
+  "code": "机经5T3P2",
+  "name": "租车公司与公共交通",
+  "part": "2",
+  "blanks": 6,
+  "answers": 10,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 24,
+   "opts": 15,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 24,
+   "opts": 15,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 3,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2227",
+  "code": "机经6T1P2",
+  "name": "校园安全讲座",
+  "part": "2",
+  "blanks": 0,
+  "answers": 8,
+  "mc": 8,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 33,
+   "opts": 30,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "data": {
+   "letters": 33,
+   "opts": 30,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "library": {
+   "stems": 2,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2242",
+  "code": "机经6T2P2",
+  "name": "Treloar Valley",
+  "part": "2",
+  "blanks": 6,
+  "answers": 10,
+  "mc": 10,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 15,
+   "opts": 12,
+   "imgs": 1,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 15,
+   "opts": 12,
+   "imgs": 1,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "2500",
+  "code": "机经6T3P2",
+  "name": "体育中心介绍",
+  "part": "2",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 27,
+   "opts": 26,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 27,
+   "opts": 26,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2562",
+  "code": "机经7T1P2",
+  "name": "Muna Island",
+  "part": "2",
+  "blanks": 0,
+  "answers": 10,
+  "mc": 10,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 33,
+   "opts": 30,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "data": {
+   "letters": 33,
+   "opts": 30,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "library": {
+   "stems": 2,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2576",
+  "code": "机经7T2P2",
+  "name": "椰子海滩度假村",
+  "part": "2",
+  "blanks": 0,
+  "answers": 6,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 35,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "data": {
+   "letters": 35,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "library": {
+   "stems": 2,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2592",
+  "code": "机经7T3P2",
+  "name": "主题公园介绍",
+  "part": "2",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 35,
+   "opts": 25,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 35,
+   "opts": 25,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 3,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2608",
+  "code": "机经7T4P2",
+  "name": "Hobson Park",
+  "part": "2",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 10,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 21,
+   "opts": 18,
+   "imgs": 1,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 21,
+   "opts": 18,
+   "imgs": 1,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "2642",
+  "code": "机经8T2P2",
+  "name": "自行车游览路线介绍",
+  "part": "2",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 10,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 21,
+   "opts": 18,
+   "imgs": 1,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 21,
+   "opts": 18,
+   "imgs": 1,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "2649",
+  "code": "机经8T3P2",
+  "name": "电子玩具公司",
+  "part": "2",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 30,
+   "opts": 21,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 30,
+   "opts": 21,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2663",
+  "code": "机经8T4P2",
+  "name": "社区改进介绍",
+  "part": "2",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 14,
+   "opts": 3,
+   "imgs": 1,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 14,
+   "opts": 3,
+   "imgs": 1,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "IMG_DATA",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options",
+   "C_stems_loss_images"
+  ]
+ },
+ {
+  "sid": "2820",
+  "code": "机经9T1P2",
+  "name": "Tamerton Centre",
+  "part": "2",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 27,
+   "opts": 18,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 27,
+   "opts": 18,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2830",
+  "code": "机经9T4P2",
+  "name": "Camber's Theme Park",
+  "part": "2",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 40,
+   "opts": 25,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 40,
+   "opts": 25,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 3,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3268",
+  "code": "机经10T1P3",
+  "name": "洗发水营销项目",
+  "part": "3",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 32,
+   "opts": 25,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 32,
+   "opts": 25,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3274",
+  "code": "机经10T2P3",
+  "name": "工作缺勤研究",
+  "part": "3",
+  "blanks": 0,
+  "answers": 4,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 27,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "data": {
+   "letters": 27,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "library": {
+   "stems": 3,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3270",
+  "code": "机经10T3P3",
+  "name": "个人支持工作者 PSWs",
+  "part": "3",
+  "blanks": 6,
+  "answers": 6,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 24,
+   "opts": 17,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 24,
+   "opts": 17,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MATCH",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3272",
+  "code": "机经10T4P3",
+  "name": "新西兰海豚",
+  "part": "3",
+  "blanks": 6,
+  "answers": 10,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 28,
+   "opts": 20,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 28,
+   "opts": 20,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3284",
+  "code": "机经11T1P3",
+  "name": "科学技术用于艺术创作",
+  "part": "3",
+  "blanks": 6,
+  "answers": 10,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 28,
+   "opts": 20,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 28,
+   "opts": 20,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 7,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3286",
+  "code": "机经11T2P3",
+  "name": "足部损伤",
+  "part": "3",
+  "blanks": 0,
+  "answers": 6,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 28,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "data": {
+   "letters": 28,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3288",
+  "code": "机经11T3P3",
+  "name": "蚊帐Mosquito Net",
+  "part": "3",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 29,
+   "opts": 22,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 29,
+   "opts": 22,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 7,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3295",
+  "code": "机经11T4P3",
+  "name": "毛利雕刻Maori Carving",
+  "part": "3",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 25,
+   "opts": 20,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 25,
+   "opts": 20,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3306",
+  "code": "机经12T1P3",
+  "name": "房价调查",
+  "part": "3",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 22,
+   "opts": 22,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 22,
+   "opts": 22,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3488",
+  "code": "机经12T2P3",
+  "name": "食品包装",
+  "part": "3",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 29,
+   "opts": 25,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 29,
+   "opts": 25,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3490",
+  "code": "机经12T3P3",
+  "name": "Willows公司研究",
+  "part": "3",
+  "blanks": 0,
+  "answers": 6,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 28,
+   "opts": 29,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "data": {
+   "letters": 28,
+   "opts": 29,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3492",
+  "code": "机经12T4P3",
+  "name": "数学能力研究",
+  "part": "3",
+  "blanks": 7,
+  "answers": 9,
+  "mc": 3,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 10,
+   "opts": 9,
+   "imgs": 0,
+   "blanks": 7
+  },
+  "data": {
+   "letters": 10,
+   "opts": 9,
+   "imgs": 0,
+   "blanks": 7
+  },
+  "library": {
+   "stems": 10,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3505",
+  "code": "机经13T1P3",
+  "name": "气候变化与过敏",
+  "part": "3",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 29,
+   "opts": 22,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 29,
+   "opts": 22,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3503",
+  "code": "机经13T2P3",
+  "name": "农民的态度",
+  "part": "3",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 32,
+   "opts": 25,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 32,
+   "opts": 25,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3509",
+  "code": "机经13T3P3",
+  "name": "塑料建筑",
+  "part": "3",
+  "blanks": 6,
+  "answers": 10,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 26,
+   "opts": 19,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 26,
+   "opts": 19,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3511",
+  "code": "机经13T4P3",
+  "name": "户外活动",
+  "part": "3",
+  "blanks": 0,
+  "answers": 4,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 27,
+   "opts": 27,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "data": {
+   "letters": 27,
+   "opts": 27,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3513",
+  "code": "机经14T1P3",
+  "name": "大象与农场",
+  "part": "3",
+  "blanks": 0,
+  "answers": 6,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 28,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "data": {
+   "letters": 28,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "library": {
+   "stems": 3,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3515",
+  "code": "机经14T2P3",
+  "name": "Chumbe自然保护区",
+  "part": "3",
+  "blanks": 0,
+  "answers": 4,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 27,
+   "opts": 27,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "data": {
+   "letters": 27,
+   "opts": 27,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3600",
+  "code": "机经14T3P3",
+  "name": "组织辩论",
+  "part": "3",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 18,
+   "opts": 31,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 18,
+   "opts": 31,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3601",
+  "code": "机经14T4P3",
+  "name": "法律语言学 Forensic Linguistics",
+  "part": "3",
+  "blanks": 0,
+  "answers": 4,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 27,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "data": {
+   "letters": 27,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3602",
+  "code": "机经15T1P3",
+  "name": "水葫芦 water hyacinth",
+  "part": "3",
+  "blanks": 4,
+  "answers": 8,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 19,
+   "opts": 29,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 19,
+   "opts": 29,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3603",
+  "code": "机经15T2P3",
+  "name": "公司分析",
+  "part": "3",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 17,
+   "opts": 32,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 17,
+   "opts": 32,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3738",
+  "code": "机经15T3P3",
+  "name": "牛仔裤",
+  "part": "3",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 19,
+   "opts": 32,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 19,
+   "opts": 32,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3739",
+  "code": "机经15T4P3",
+  "name": "儿童肥胖项目",
+  "part": "3",
+  "blanks": 0,
+  "answers": 6,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 29,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "data": {
+   "letters": 29,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "library": {
+   "stems": 3,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3740",
+  "code": "机经16T1P3",
+  "name": "光对环境的影响",
+  "part": "3",
+  "blanks": 5,
+  "answers": 7,
+  "mc": 2,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 14,
+   "opts": 27,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 14,
+   "opts": 27,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3741",
+  "code": "机经16T2P3",
+  "name": "地理实地考察报告",
+  "part": "3",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 20,
+   "opts": 30,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 20,
+   "opts": 30,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3742",
+  "code": "机经16T3P3",
+  "name": "目击者可靠性Eyewitness reliability",
+  "part": "3",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 19,
+   "opts": 30,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 19,
+   "opts": 30,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3743",
+  "code": "机经16T4P3",
+  "name": "音乐学生调查",
+  "part": "3",
+  "blanks": 4,
+  "answers": 4,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 15,
+   "opts": 29,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 15,
+   "opts": 29,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MATCH",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3744",
+  "code": "机经17T2P3",
+  "name": "口述历史 Oral history",
+  "part": "3",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 17,
+   "opts": 31,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 17,
+   "opts": 31,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3746",
+  "code": "机经17T3P3",
+  "name": "读书俱乐部",
+  "part": "3",
+  "blanks": 4,
+  "answers": 4,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 15,
+   "opts": 27,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 15,
+   "opts": 27,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MATCH",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3745",
+  "code": "机经17T4P3",
+  "name": "JustCoffee",
+  "part": "3",
+  "blanks": 4,
+  "answers": 7,
+  "mc": 3,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 18,
+   "opts": 17,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 18,
+   "opts": 17,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3737",
+  "code": "机经18T1P3",
+  "name": "步行对创造力的影响",
+  "part": "3",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 19,
+   "opts": 32,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 19,
+   "opts": 32,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1035",
+  "code": "机经1T2P3",
+  "name": "Pacific tapa cloth",
+  "part": "3",
+  "blanks": 6,
+  "answers": 10,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 20,
+   "opts": 16,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 20,
+   "opts": 16,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "936",
+  "code": "机经1T3P3",
+  "name": "SUVs",
+  "part": "3",
+  "blanks": 10,
+  "answers": 9,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 3,
+   "opts": 2,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 3,
+   "opts": 2,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "948",
+  "code": "机经1T4P3",
+  "name": "考古学课程",
+  "part": "3",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 10,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1053",
+  "code": "机经2T1P3",
+  "name": "旅游管理课程",
+  "part": "3",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 29,
+   "opts": 22,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 29,
+   "opts": 22,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1248",
+  "code": "机经2T3P3",
+  "name": "研究论文指导",
+  "part": "3",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 27,
+   "opts": 23,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 27,
+   "opts": 23,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 3,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1482",
+  "code": "机经2T4P3",
+  "name": "毕业论文指导",
+  "part": "3",
+  "blanks": 7,
+  "answers": 10,
+  "mc": 3,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 15,
+   "opts": 9,
+   "imgs": 0,
+   "blanks": 7
+  },
+  "data": {
+   "letters": 15,
+   "opts": 9,
+   "imgs": 0,
+   "blanks": 7
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1611",
+  "code": "机经3T3P3",
+  "name": "反思日志作业",
+  "part": "3",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 26,
+   "opts": 26,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 26,
+   "opts": 26,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1621",
+  "code": "机经3T4P3",
+  "name": "节能创新技术",
+  "part": "3",
+  "blanks": 3,
+  "answers": 8,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 23,
+   "opts": 20,
+   "imgs": 0,
+   "blanks": 3
+  },
+  "data": {
+   "letters": 23,
+   "opts": 20,
+   "imgs": 0,
+   "blanks": 3
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1787",
+  "code": "机经4T2P3",
+  "name": "护理课程",
+  "part": "3",
+  "blanks": 6,
+  "answers": 10,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 23,
+   "opts": 23,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 23,
+   "opts": 23,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1824",
+  "code": "机经4T4P3",
+  "name": "创业经验访谈",
+  "part": "3",
+  "blanks": 5,
+  "answers": 9,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 18,
+   "opts": 15,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 18,
+   "opts": 15,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1856",
+  "code": "机经5T1P3",
+  "name": "新西兰恐鸟",
+  "part": "3",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 33,
+   "opts": 24,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 33,
+   "opts": 24,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2039",
+  "code": "机经5T3P3",
+  "name": "网络填字游戏研究",
+  "part": "3",
+  "blanks": 0,
+  "answers": 4,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 30,
+   "opts": 27,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "data": {
+   "letters": 30,
+   "opts": 27,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "library": {
+   "stems": 2,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2160",
+  "code": "机经5T4P3",
+  "name": "课程任务分工",
+  "part": "3",
+  "blanks": 5,
+  "answers": 8,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 24,
+   "opts": 21,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 24,
+   "opts": 21,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2232",
+  "code": "机经6T1P3",
+  "name": "火山课题讨论",
+  "part": "3",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 30,
+   "opts": 21,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 30,
+   "opts": 21,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2316",
+  "code": "机经6T2P3",
+  "name": "足球研究项目",
+  "part": "3",
+  "blanks": 7,
+  "answers": 10,
+  "mc": 3,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 18,
+   "opts": 17,
+   "imgs": 0,
+   "blanks": 7
+  },
+  "data": {
+   "letters": 18,
+   "opts": 17,
+   "imgs": 0,
+   "blanks": 7
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2502",
+  "code": "机经6T3P3",
+  "name": "论文写作经验指导",
+  "part": "3",
+  "blanks": 0,
+  "answers": 4,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 27,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "data": {
+   "letters": 27,
+   "opts": 28,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "library": {
+   "stems": 3,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2552",
+  "code": "机经6T4P3",
+  "name": "澳大利亚的风电场",
+  "part": "3",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2564",
+  "code": "机经7T1P3",
+  "name": "火山课堂展示准备",
+  "part": "3",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 27,
+   "opts": 22,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 27,
+   "opts": 22,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 3,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2578",
+  "code": "机经7T2P3",
+  "name": "酒店实习",
+  "part": "3",
+  "blanks": 6,
+  "answers": 10,
+  "mc": 4,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 29,
+   "opts": 18,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "data": {
+   "letters": 29,
+   "opts": 18,
+   "imgs": 0,
+   "blanks": 6
+  },
+  "library": {
+   "stems": 3,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2594",
+  "code": "机经7T3P3",
+  "name": "餐厅音乐对顾客的影响",
+  "part": "3",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 33,
+   "opts": 23,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 33,
+   "opts": 23,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 3,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2610",
+  "code": "机经7T4P3",
+  "name": "运动鞋项目",
+  "part": "3",
+  "blanks": 4,
+  "answers": 10,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 27,
+   "opts": 24,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "data": {
+   "letters": 27,
+   "opts": 24,
+   "imgs": 0,
+   "blanks": 4
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2624",
+  "code": "机经8T1P3",
+  "name": "实习选择与职业规划讨论",
+  "part": "3",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 25,
+   "opts": 22,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 25,
+   "opts": 22,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2644",
+  "code": "机经8T2P3",
+  "name": "返校学业规划咨询",
+  "part": "3",
+  "blanks": 0,
+  "answers": 10,
+  "mc": 10,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 36,
+   "opts": 30,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "data": {
+   "letters": 36,
+   "opts": 30,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "library": {
+   "stems": 2,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2652",
+  "code": "机经8T3P3",
+  "name": "暑期课程咨询",
+  "part": "3",
+  "blanks": 0,
+  "answers": 6,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 30,
+   "opts": 27,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "data": {
+   "letters": 30,
+   "opts": 27,
+   "imgs": 0,
+   "blanks": 0
+  },
+  "library": {
+   "stems": 2,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "2664",
+  "code": "机经8T4P3",
+  "name": "大学选课指导",
+  "part": "3",
+  "blanks": 1,
+  "answers": 7,
+  "mc": 6,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 27,
+   "opts": 25,
+   "imgs": 0,
+   "blanks": 1
+  },
+  "data": {
+   "letters": 27,
+   "opts": 25,
+   "imgs": 0,
+   "blanks": 1
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "3229",
+  "code": "机经10T1P4",
+  "name": "加拿大枫糖浆",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 23,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3231",
+  "code": "机经10T2P4",
+  "name": "催产素与信任",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 17,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3234",
+  "code": "机经10T3P4",
+  "name": "鳄鱼研究",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 1,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 1,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 27,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3236",
+  "code": "机经10T4P4",
+  "name": "汽车在澳洲的影响",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 28,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3238",
+  "code": "机经11T1P4",
+  "name": "维京人",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 1,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 1,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 19,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3240",
+  "code": "机经11T2P4",
+  "name": "柏柏尔人 The Berbers",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 20,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3246",
+  "code": "机经11T3P4",
+  "name": "电影导演Ingmar Bergman",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 1,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 1,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 20,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3254",
+  "code": "机经11T4P4",
+  "name": "红树林The Mangrove",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 25,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3257",
+  "code": "机经12T1P4",
+  "name": "Calotype卡罗式摄影",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 17,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3260",
+  "code": "机经12T2P4",
+  "name": "昆虫作为食物来源",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 20,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3262",
+  "code": "机经12T3P4",
+  "name": "发明一种通用语言",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 18,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3264",
+  "code": "机经12T4P4",
+  "name": "塑料展览会",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 20,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3312",
+  "code": "机经13T1P4",
+  "name": "最古老的机械计算机Antikythera",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 16,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3316",
+  "code": "机经13T2P4",
+  "name": "极限运动的历史",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 19,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3322",
+  "code": "机经13T3P4",
+  "name": "重新引入河狸",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 1,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 1,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 20,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3324",
+  "code": "机经13T4P4",
+  "name": "早期黄金开采",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 1,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 1,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 16,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3326",
+  "code": "机经14T1P4",
+  "name": "天然橡胶生产",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 7,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3330",
+  "code": "机经14T2P4",
+  "name": "古代洞穴艺术符号",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 1,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 1,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 20,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3328",
+  "code": "机经14T3P4",
+  "name": "苏格兰运河",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 1,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 1,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 28,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3517",
+  "code": "机经14T4P4",
+  "name": "办公室设计",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 8,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3519",
+  "code": "机经15T1P4",
+  "name": "国际空间站的生活",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 7,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3521",
+  "code": "机经15T2P4",
+  "name": "公共纪念碑",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 8,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3523",
+  "code": "机经15T3P4",
+  "name": "人类记忆",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 9,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3525",
+  "code": "机经15T4P4",
+  "name": "Salvatore Sciarrino的音乐",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 7,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3527",
+  "code": "机经16T1P4",
+  "name": "怀旧 Nostalgia",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 8,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3529",
+  "code": "机经16T2P4",
+  "name": "气候与建筑",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 8,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3531",
+  "code": "机经16T3P4",
+  "name": "南极洲实地考察",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 7,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3533",
+  "code": "机经16T4P4",
+  "name": "未来科学",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 8,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3535",
+  "code": "机经17T1P4",
+  "name": "智力调查",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 8,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3537",
+  "code": "机经17T2P4",
+  "name": "海胆 Sea Urchins",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3539",
+  "code": "机经17T3P4",
+  "name": "加拿大采矿",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 6,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 6,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 8,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3541",
+  "code": "机经17T4P4",
+  "name": "大象研究",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 8,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3543",
+  "code": "机经18T1P4",
+  "name": "阿德维塔龟 Adwaita Turtles",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 7,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3589",
+  "code": "机经18T2P4",
+  "name": "古代油画修复",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 7,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3590",
+  "code": "机经18T3P4",
+  "name": "藏红花 Saﬀron",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 7,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3591",
+  "code": "机经18T4P4",
+  "name": "水下考古",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 8,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3616",
+  "code": "机经19T1P4",
+  "name": "教学方法差异",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 17,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3617",
+  "code": "机经19T2P4",
+  "name": "钱包的历史",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 18,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "3720",
+  "code": "机经19T3P4",
+  "name": "白唇林螺 White-lipped grove snail",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 8,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "938",
+  "code": "机经1T1P4",
+  "name": "儿童对成人饮食影响的研究",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1036",
+  "code": "机经1T2P4",
+  "name": "学习持久性研究",
+  "part": "4",
+  "blanks": 8,
+  "answers": 10,
+  "mc": 2,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 6,
+   "opts": 6,
+   "imgs": 0,
+   "blanks": 8
+  },
+  "data": {
+   "letters": 6,
+   "opts": 6,
+   "imgs": 0,
+   "blanks": 8
+  },
+  "library": {
+   "stems": 9,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "942",
+  "code": "机经1T3P4",
+  "name": "物种灭绝",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "949",
+  "code": "机经2T1P4",
+  "name": "数字技术",
+  "part": "4",
+  "blanks": 7,
+  "answers": 10,
+  "mc": 3,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 10,
+   "opts": 14,
+   "imgs": 0,
+   "blanks": 7
+  },
+  "data": {
+   "letters": 10,
+   "opts": 14,
+   "imgs": 0,
+   "blanks": 7
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1166",
+  "code": "机经2T2P4",
+  "name": "黑猩猩行为研究",
+  "part": "4",
+  "blanks": 8,
+  "answers": 6,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 5,
+   "opts": 5,
+   "imgs": 0,
+   "blanks": 8
+  },
+  "data": {
+   "letters": 5,
+   "opts": 5,
+   "imgs": 0,
+   "blanks": 8
+  },
+  "library": {
+   "stems": 7,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MATCH",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1526",
+  "code": "机经3T2P4",
+  "name": "图形符号",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 16,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1606",
+  "code": "机经3T3P4",
+  "name": "广告效应",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 20,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1752",
+  "code": "机经4T1P4",
+  "name": "The Gherkin Building",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 18,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1790",
+  "code": "机经4T2P4",
+  "name": "尼罗鳄",
+  "part": "4",
+  "blanks": 5,
+  "answers": 10,
+  "mc": 5,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 18,
+   "opts": 16,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "data": {
+   "letters": 18,
+   "opts": 16,
+   "imgs": 0,
+   "blanks": 5
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MC",
+   "MATCH",
+   "D_mc_no_letter_answers",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1809",
+  "code": "机经4T3P4",
+  "name": "城市移民",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1836",
+  "code": "机经4T4P4",
+  "name": "非洲的企鹅",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "1842",
+  "code": "机经5T1P4",
+  "name": "自行车历史",
+  "part": "4",
+  "blanks": 7,
+  "answers": 7,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 6,
+   "opts": 6,
+   "imgs": 0,
+   "blanks": 7
+  },
+  "data": {
+   "letters": 6,
+   "opts": 6,
+   "imgs": 0,
+   "blanks": 7
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": [
+   "MATCH",
+   "D_matching_word_answers",
+   "C_stems_loss_options"
+  ]
+ },
+ {
+  "sid": "1917",
+  "code": "机经5T2P4",
+  "name": "黑脉金斑蝴蝶",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 2,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 2,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 17,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2044",
+  "code": "机经5T3P4",
+  "name": "英国连锁店",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 18,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2168",
+  "code": "机经5T4P4",
+  "name": "新西兰的鸟类",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 2,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 2,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2238",
+  "code": "机经6T1P4",
+  "name": "鱼类养殖",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2318",
+  "code": "机经6T2P4",
+  "name": "时间测量的历史",
+  "part": "4",
+  "blanks": 10,
+  "answers": 8,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 6,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2566",
+  "code": "机经7T1P4",
+  "name": "非洲爪蛙",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 5,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2580",
+  "code": "机经7T2P4",
+  "name": "澳大利亚鸟类研究",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2596",
+  "code": "机经7T3P4",
+  "name": "日本博物馆",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 5,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 5,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2612",
+  "code": "机经7T4P4",
+  "name": "纳米技术",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 1,
+   "opts": 1,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 1,
+   "opts": 1,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2626",
+  "code": "机经8T1P4",
+  "name": "盐的早期历史",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2646",
+  "code": "机经8T2P4",
+  "name": "动物睡眠",
+  "part": "4",
+  "blanks": 10,
+  "answers": 8,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2654",
+  "code": "机经8T3P4",
+  "name": "海豚智力",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2665",
+  "code": "机经8T4P4",
+  "name": "儿童幽默",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 0,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 4,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ },
+ {
+  "sid": "2828",
+  "code": "机经9T3P4",
+  "name": "拯救濒危杜松 juniper plant",
+  "part": "4",
+  "blanks": 10,
+  "answers": 10,
+  "mc": 0,
+  "letter_ans": 0,
+  "raw": {
+   "letters": 0,
+   "opts": 1,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "data": {
+   "letters": 0,
+   "opts": 1,
+   "imgs": 0,
+   "blanks": 10
+  },
+  "library": {
+   "stems": 19,
+   "opts": 0,
+   "imgs": 0
+  },
+  "flags": []
+ }
+]

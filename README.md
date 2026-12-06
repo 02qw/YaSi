@@ -183,4 +183,9 @@ python enrich_snap.py
 - 数据：全部存浏览器 `localStorage`（键 `ielts_nb_v1`），支持导出/导入备份。
 - 页面：`snap/notebook.html`（列表 / 详情 / 抽背三视图）+ `assets/notebook.js`、`notebook.css`、`nb-store.js`。
 - 题库：`snap/library_index.json`（252 篇元信息，搜索用）+ `snap/library/<sid>.json`（单篇骨架/答案/原文/翻译，抽背时按需加载）。
-- 生成：`python build_library.py`（DOM 剪枝生成题干骨架，保留表头与含空位的整行 <tr>）。
+- 生成：`python build_library.py`（DOM 剪枝生成题干骨架，保留表头与含空位的整行 <tr>、选择题/配对题选项、地图图片）。
+- 题型与判分：`answer_kinds.py` 区分填空题 / 选择题 / 配对题；只有填空题参与抽背判分。
+  选择题在答案速查显示「暂无官方答案（题库未收录）」，配对题显示「官方字母答案未收录｜原文定位词: …」，
+  若将来补入 `aiAnswer` 字段会优先展示并标 AI 徽标。
+- `library_index.json` 的 `gradableCount` = 该篇可判分填空题数；默认抽背跳过 `gradableCount=0` 的篇目，
+  笔记本列表右上角「允许无可判分篇目」可放开。

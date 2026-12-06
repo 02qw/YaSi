@@ -107,6 +107,9 @@ table.local-ans tr.active td{border-bottom-color:#fde68a}
 .zh .ans-hl{background:#fef3c7;color:#b45309}
 .lt-legend{color:#9ca3af;font-size:11.5px;font-weight:400;margin-left:6px}
 .lt-legend i{display:inline-block;width:10px;height:10px;background:#fde68a;border-radius:2px;margin:0 3px -1px 0}
+.ans-muted{color:#9ca3af;font-size:12.5px}
+.ans-loc{color:#6b7280;font-size:12px}
+.ai-badge{display:inline-block;margin-left:6px;background:#eff6ff;color:#2563eb;border:1px solid #bfdbfe;border-radius:4px;font-size:10.5px;padding:0 4px;font-weight:700}
 .qtag{display:inline-block;background:#ecfdf5;color:var(--ok);border:1px solid #a7f3d0;
   border-radius:4px;padding:0 4px;font-size:11px;font-weight:600;margin-left:2px}
 @media print{

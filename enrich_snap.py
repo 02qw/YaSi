@@ -22,6 +22,8 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup
 
+from answer_kinds import question_kinds
+
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 except Exception:
@@ -171,6 +173,9 @@ table.local-ans tr.active td{border-bottom-color:#fde68a}
 .zh .ans-hl{background:#fef3c7;color:#b45309}
 .lt-legend{color:#9ca3af;font-size:11.5px;font-weight:400;margin-left:6px}
 .lt-legend i{display:inline-block;width:10px;height:10px;background:#fde68a;border-radius:2px;margin:0 3px -1px 0}
+.ans-muted{color:#9ca3af;font-size:12.5px}
+.ans-loc{color:#6b7280;font-size:12px}
+.ai-badge{display:inline-block;margin-left:6px;background:#eff6ff;color:#2563eb;border:1px solid #bfdbfe;border-radius:4px;font-size:10.5px;padding:0 4px;font-weight:700}
 .qtag{display:inline-block;background:#ecfdf5;color:var(--ok);border:1px solid #a7f3d0;
   border-radius:4px;padding:0 4px;font-size:11px;font-weight:600;margin-left:2px}
 @media print{
@@ -302,13 +307,24 @@ APP_JS = r"""
 
   /* 答案表 */
   panel.querySelector('#body-answers').innerHTML =
-    '<div class="local-note">官方「正确答案 / 解析」属于题库 VIP 内容，本页展示的是从听力原文 (Qxx) 标注推导的答案与定位句。</div>'+
+    '<div class="local-note">官方「正确答案 / 解析」属于题库 VIP 内容。填空题答案由听力原文 (Qxx) 标注推导；选择题与配对题的字母答案未收录，仅展示原文定位。</div>'+
     '<table class="local-ans"><thead><tr><th>题号</th><th>答案</th><th>原文定位句</th></tr></thead><tbody>'+
     ans.map(function(a){
-      var cell = a.answer ? '<span style="color:#0f766e;font-weight:650">'+esc(a.answer)+'</span>'
-                          : (a.mc ? '<span style="color:#9ca3af">选择题</span>'
-                                  : '<span style="color:#9ca3af">—</span>');
-      return '<tr data-line="'+a.line+'" data-num="'+a.num+'"><td class="n">'+a.num+'</td><td class="a">'+cell+'</td>'+
+      var cell;
+      var ai = a.aiAnswer || '';
+      if(a.kind === 'mc'){
+        cell = '<span class="ans-muted">暂无官方答案（题库未收录）</span>';
+      } else if(a.kind === 'matching'){
+        cell = '<span class="ans-muted">官方字母答案未收录</span>' +
+               (a.answer ? '<br><span class="ans-loc">原文定位词：'+esc(a.answer)+'</span>' : '');
+      } else if(ai){
+        cell = '<span style="color:#0f766e;font-weight:650">'+esc(ai)+'</span><span class="ai-badge">AI</span>';
+      } else if(a.answer){
+        cell = '<span style="color:#0f766e;font-weight:650">'+esc(a.answer)+'</span>';
+      } else {
+        cell = '<span class="ans-muted">—</span>';
+      }
+      return '<tr data-line="'+a.line+'" data-num="'+a.num+'" data-kind="'+(a.kind||'fill')+'"><td class="n">'+a.num+'</td><td class="a">'+cell+'</td>'+
         '<td class="s">'+esc(a.en)+(a.zh?'<br><span style="color:#9ca3af">'+esc(a.zh)+'</span>':'')+'</td></tr>';
     }).join('')+'</tbody></table>';
 
@@ -374,8 +390,8 @@ APP_JS = r"""
   (function(){
     var left = document.querySelector('#single_left');
     if(!left) return;
-    var ansByNum = {};
-    (data.answers||[]).forEach(function(a){ ansByNum[a.num] = a.answer||''; });
+    var ansByNum = {}, kindByNum = {};
+    (data.answers||[]).forEach(function(a){ ansByNum[a.num] = a.answer||''; kindByNum[a.num] = a.kind||'fill'; });
 
     Array.prototype.forEach.call(left.querySelectorAll('input[question-num]'), function(inp){
       var n = inp.getAttribute('question-num');
@@ -387,6 +403,7 @@ APP_JS = r"""
 
       var answer = ansByNum[n] || '';
       var term = terms[answer] || '';
+      var kind = kindByNum[n] || 'fill';
       var q = (data.qtrans||{})[n] || null;
       var box = document.createElement('div');
       box.className='qtrans'; box.id='qtrans-'+n;
@@ -398,12 +415,12 @@ APP_JS = r"""
         box.innerHTML =
           (q.en ? '<div class="qt en">'+esc(q.en)+'</div>' : '') +
           '<div class="qt zh'+(longQ?' long':'')+'">'+zhHtml+'</div>' +
-          (answer ? '<div class="qa">答案：'+(term?'<span class="ans">'+esc(term)+'</span>':'')+
+          (answer ? '<div class="qa">'+(kind==='matching'?'原文定位词：':'答案：')+(term?'<span class="ans">'+esc(term)+'</span>':'')+
                     '<span class="en">（'+esc(answer)+'）</span></div>' : '');
       } else {
         box.innerHTML =
           '<div class="qt" style="color:#9ca3af">暂无题目译文</div>' +
-          (answer ? '<div class="qa">答案：'+(term?'<span class="ans">'+esc(term)+'</span>':'')+
+          (answer ? '<div class="qa">'+(kind==='matching'?'原文定位词：':'答案：')+(term?'<span class="ans">'+esc(term)+'</span>':'')+
                     '<span class="en">（'+esc(answer)+'）</span></div>' : '');
       }
       inp.parentNode.appendChild(box);
@@ -728,6 +745,15 @@ def main() -> int:
                 for zh, en in re.findall(r"\[\[([^\]|]+)\|([^\]]+)\]\]", para):
                     terms.setdefault(en, zh)
 
+        kinds = question_kinds(it.get("questions", ""), it.get("answers") or [])
+        enriched_answers = []
+        for a in it.get("answers") or []:
+            b = dict(a)
+            k = kinds.get(str(a["num"]), {"kind": "fill", "gradable": False})
+            b["kind"] = k["kind"]
+            b["gradable"] = k["gradable"]
+            enriched_answers.append(b)
+
         payload = {
             "sid": sid,
             "code": it.get("code", ""),
@@ -739,7 +765,7 @@ def main() -> int:
             "prev": order[idx - 1] if idx > 0 else "",
             "next": order[idx + 1] if idx < len(order) - 1 else "",
             "transcript": it.get("transcript", []),
-            "answers": it.get("answers", []),
+            "answers": enriched_answers,
             "analysis": analysis,
             "terms": terms,
             "summary": gen.get("summary") or "",

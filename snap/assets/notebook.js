@@ -7,6 +7,11 @@
   var toastEl = document.getElementById('toast');
   var importFile = document.getElementById('import-file');
 
+  var SETTINGS_KEY = 'ielts_nb_settings';
+  function settings(){ try { return JSON.parse(localStorage.getItem(SETTINGS_KEY) || '{}'); } catch(e){ return {}; } }
+  function saveSettings(v){ try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(v)); } catch(e){} }
+  function allowUngradable(){ return !!settings().allowUngradable; }
+
   var INDEX = null;          // library_index.json
   var byId = {};             // sid -> 索引项
   var current = null;        // 当前抽背：{nbId, sid, data, graded}
@@ -69,6 +74,7 @@
     titleEl.textContent = '笔记本';
     subEl.textContent = '把做过的篇目收进本子，随时抽背';
     actionsEl.innerHTML =
+      '<label class="switch"><input type="checkbox" id="allow-ungradable"' + (allowUngradable() ? ' checked' : '') + '> 允许无可判分篇目</label>' +
       '<button id="new-nb" class="primary">＋ 新建笔记本</button>' +
       '<button id="export-nb">导出备份</button>' +
       '<button id="import-nb">导入恢复</button>';
@@ -95,6 +101,11 @@
     }
     app.innerHTML = html;
 
+    var allowCb = document.getElementById('allow-ungradable');
+    allowCb.onchange = function () {
+      var v = settings(); v.allowUngradable = allowCb.checked; saveSettings(v);
+      toast(allowCb.checked ? '已允许抽到无可判分篇目' : '抽背将跳过无可判分篇目');
+    };
     document.getElementById('new-nb').onclick = function () {
       var name = prompt('笔记本名称', '新笔记本');
       if (name === null) return;
@@ -159,7 +170,9 @@
       return { meta: byId[it.sid] || null, item: it };
     }).filter(function (x) { return x.meta; });
 
-    var canRecall = items.some(function (x) { return x.meta.hasBlanks; });
+    var canRecall = items.some(function (x) {
+      return x.meta.hasBlanks && (x.meta.gradableCount > 0 || allowUngradable());
+    });
     var html =
       '<div class="detail-head">' +
       '<h2>' + esc(nb.name) + '</h2>' +
@@ -177,14 +190,16 @@
 
     html += items.map(function (x) {
       var m = x.meta, weak = x.item.weight === 3;
+      var g = m.gradableCount || 0;
       return '<div class="item" data-sid="' + m.sid + '">' +
         '<span class="code">' + esc(m.code) + '</span>' +
         '<a class="name" href="' + m.sid + '.html">' + esc(m.name) + '</a>' +
         '<span class="meta">Section ' + esc(m.part) + ' · ' + esc(m.scene) + '</span>' +
+        (g > 0 ? '<span class="meta">可判分 ' + g + ' 空</span>' : '<span class="meta">无可判分空</span>') +
         (weak ? '<span class="weak">薄弱</span>' : '') +
         '<span class="sp"></span>' +
         '<div class="acts">' +
-        (m.hasBlanks ? '<button class="recall-one" data-sid="' + m.sid + '">抽背</button>' : '') +
+        (m.hasBlanks ? '<button class="recall-one" data-sid="' + m.sid + '"' + ((g > 0 || allowUngradable()) ? '' : ' disabled title="本篇没有可判分的填空题"') + '>抽背</button>' : '') +
         '<button class="toggle-weak" data-sid="' + m.sid + '">' + (weak ? '取消薄弱' : '标为薄弱') + '</button>' +
         '<button class="danger rm" data-sid="' + m.sid + '">移除</button>' +
         '</div></div>';
@@ -299,9 +314,10 @@
 
   /* ---------- 加权随机 ---------- */
   function pickWeighted(nb, avoidSid) {
+    var allow = allowUngradable();
     var pool = nb.items.filter(function (it) {
       var m = byId[it.sid];
-      return m && m.hasBlanks;
+      return m && m.hasBlanks && (m.gradableCount > 0 || allow);
     });
     if (!pool.length) return null;
     if (pool.length === 1) return pool[0].sid;
@@ -365,13 +381,16 @@
     // 给每个空位加上题号标签
     Array.prototype.forEach.call(stems.querySelectorAll('.recall-input'), function (inp) {
       var n = inp.getAttribute('data-n');
-      var prev = inp.previousSibling, parts = [];
-      for (var k = 0; k < 4 && prev; k++, prev = prev.previousSibling) {
-        var t = prev.nodeType === 3 ? prev.nodeValue : (prev.textContent || '');
-        if (t && t.trim()) parts.unshift(t);
-      }
-      var prevText = parts.join('').replace(/\s+$/, '');
-      if (prevText && prevText.slice(-String(n).length) === String(n)) return;
+      var block = inp.closest('#stems > *') || inp.parentElement;
+      var before = '';
+      try {
+        var rg = document.createRange();
+        rg.selectNodeContents(block);
+        rg.setEndBefore(inp);
+        before = rg.toString();
+      } catch (e) { before = ''; }
+      var tok = new RegExp('(^|[^0-9])' + n + '([^0-9]|$)');
+      if (tok.test(before)) return;
       var tag = document.createElement('span');
       tag.className = 'qn';
       tag.textContent = n;
@@ -425,39 +444,49 @@
   function submitRecall() {
     if (current.graded) return;
     var d = current.data;
-    var answers = {};
-    (d.answers || []).forEach(function (a) { if (a.answer) answers[String(a.num)] = a.answer; });
+    var byNum = {};
+    (d.answers || []).forEach(function (a) { byNum[String(a.num)] = a; });
     var inputs = Array.prototype.slice.call(document.querySelectorAll('.recall-input'));
-    var right = 0, wrong = 0, blank = 0;
+    var right = 0, wrong = 0, blank = 0, gradableN = 0, ungraded = 0;
 
     inputs.forEach(function (inp) {
       var n = inp.getAttribute('data-n');
-      var ans = answers[n] || '';
+      var a = byNum[n] || null;
+      var ans = a ? (a.aiAnswer || a.answer || '') : '';
+      var grad = !!(a && a.gradable && ans);
       var val = inp.value.trim();
       inp.readOnly = true;
-      if (!ans) { inp.classList.add('ok'); return; }
+
+      if (!grad) {
+        inp.classList.add('nograde');
+        ungraded++;
+        var tip0 = document.createElement('span');
+        tip0.className = 'ans-tip nograde-tip';
+        tip0.textContent = '无官方答案';
+        inp.parentNode.insertBefore(tip0, inp.nextSibling);
+        return;
+      }
+
+      gradableN++;
       if (!val) { blank++; inp.classList.add('bad'); }
       else if (isCorrect(val, ans)) { right++; inp.classList.add('ok'); }
       else { wrong++; inp.classList.add('bad'); }
-      if (!isCorrect(val, ans) && val) {
+
+      if (!isCorrect(val, ans)) {
         var tip = document.createElement('span');
         tip.className = 'ans-tip';
         tip.textContent = '→ ' + ans;
         inp.parentNode.insertBefore(tip, inp.nextSibling);
-      } else if (!val && ans) {
-        var tip2 = document.createElement('span');
-        tip2.className = 'ans-tip';
-        tip2.textContent = '→ ' + ans;
-        inp.parentNode.insertBefore(tip2, inp.nextSibling);
       }
     });
 
     var jd = document.getElementById('judge');
-    jd.innerHTML = '<div class="judge"><span>本篇共 ' + inputs.length + ' 空：</span>' +
+    jd.innerHTML = '<div class="judge"><span>可判分 ' + gradableN + ' 空：</span>' +
       '<span class="ok">对 ' + right + '</span>' +
       '<span class="bad">错 ' + wrong + '</span>' +
       '<span class="bad">未填 ' + blank + '</span>' +
-      '<span class="muted">· 错题已标红并显示正确答案</span></div>';
+      (ungraded ? '<span class="muted">· 另有 ' + ungraded + ' 空为选择题/配对题，无官方答案，不计分</span>' : '') +
+      (gradableN ? '<span class="muted">· 错题已标红并显示正确答案</span>' : '') + '</div>';
 
     // 每题原句上下文
     Array.prototype.forEach.call(document.querySelectorAll('#stems > *'), function (block) {

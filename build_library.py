@@ -22,6 +22,8 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup, NavigableString
 
+from answer_kinds import question_kinds
+
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 except Exception:
@@ -43,7 +45,7 @@ def make_input(tag: NavigableString | None = None, n: str = "") -> str:
 
 
 def prepare(html: str) -> str:
-    """把 span.blank 换成输入框（在剪枝后的片段上做）。"""
+    """把 span.blank 换成输入框；把 A/B/C 选项整理成独立行。"""
     soup = BeautifulSoup(html, "lxml")
     for span in soup.select("span.blank"):
         n = span.get("data-n") or ""
@@ -58,6 +60,44 @@ def prepare(html: str) -> str:
             },
         )
         span.replace_with(new)
+
+    for st in soup.find_all(["strong", "b"]):
+        t = st.get_text(" ", strip=True)
+        if not re.fullmatch(r"[A-H]", t):
+            continue
+        sib = st.find_next_sibling(["div", "span"])
+        if sib is None:
+            continue
+        txt = sib.get_text(" ", strip=True)
+        if not txt or len(txt) > 120:
+            continue
+        wrap = soup.new_tag("div")
+        wrap["class"] = "stem-opt"
+        lab = soup.new_tag("span")
+        lab["class"] = "ol"
+        lab.string = t
+        body = soup.new_tag("span")
+        body.string = txt
+        wrap.append(lab)
+        wrap.append(body)
+        st.decompose()
+        sib.replace_with(wrap)
+
+    # 远程图片改成本地快照资源
+    for img in soup.find_all("img"):
+        src = img.get("src") or ""
+        if src.startswith("http"):
+            name = src.rsplit("/", 1)[-1]
+            if (SNAP / "assets" / name).exists():
+                img["src"] = f"assets/{name}"
+
+    # 选项行之间多余的 <br> 去掉
+    for opt in soup.select(".stem-opt"):
+        parent = opt.parent
+        if parent is not None:
+            for br in parent.find_all("br", recursive=False):
+                br.decompose()
+
     return str(soup)
 
 
@@ -111,9 +151,14 @@ def prune(cont) -> list[str]:
                     continue
                 walk(el)
                 continue
-            # 不含空位：整组选择题（A/B/C… 选项）直接丢弃
+            # 图片块（地图/流程图）整体保留
+            if el.name == "img" or el.find("img") is not None:
+                blocks.append(str(el))
+                continue
+            # 选择题/配对题选项组整体保留（不丢选项）
             marks = [x.get_text(" ", strip=True) for x in el.find_all(["strong", "b", "span"])]
             if sum(1 for m in marks if re.fullmatch(r"[A-H]", m)) >= 2:
+                blocks.append(str(el))
                 continue
             # 有子块则下钻，否则按文字判断
             if el.find(["p", "li", "div", "table"]) is not None:
@@ -167,6 +212,15 @@ def main() -> int:
         if not has_blanks:
             no_blank.append(sid)
 
+        kinds = question_kinds(it.get("questions", ""), it.get("answers") or [])
+        enriched_answers = []
+        for a in it.get("answers") or []:
+            b = dict(a)
+            k = kinds.get(str(a["num"]), {"kind": "fill", "gradable": False})
+            b["kind"] = k["kind"]
+            b["gradable"] = k["gradable"]
+            enriched_answers.append(b)
+        gradable_count = sum(1 for a in enriched_answers if a.get("gradable"))
         payload = {
             "sid": sid,
             "code": it.get("code", ""),
@@ -175,7 +229,7 @@ def main() -> int:
             "scene": it.get("scene", ""),
             "qrange": it.get("qrange", ""),
             "audio": it.get("audio", ""),
-            "answers": it.get("answers", []),
+            "answers": enriched_answers,
             "transcript": it.get("transcript", []),
             "qtrans": it.get("qtrans", {}),
             "summary": it.get("summary", ""),
@@ -194,6 +248,7 @@ def main() -> int:
                 "scene": it.get("scene", ""),
                 "qrange": it.get("qrange", ""),
                 "hasBlanks": has_blanks,
+                "gradableCount": gradable_count,
             }
         )
 
