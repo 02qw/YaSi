@@ -387,24 +387,50 @@
     buildDrawer(d);
 
     var stems = document.getElementById('stems');
-    // 给每个空位加上题号标签
+    // 给每个空位加上题号标签（匹配题放行首；填空题贴着空位）
+    var kindByNum = {};
+    (d.answers || []).forEach(function (a) { kindByNum[String(a.num)] = a.kind || 'fill'; });
     Array.prototype.forEach.call(stems.querySelectorAll('.recall-input'), function (inp) {
       var n = inp.getAttribute('data-n');
-      var block = inp.closest('#stems > *') || inp.parentElement;
+      if (!n) return;
+      var tok = new RegExp('(^|[^0-9])' + n + '([^0-9]|$)');
+      var kind = kindByNum[n] || 'fill';
+
+      if (kind === 'matching') {
+        var host = inp.parentElement;
+        while (host && host !== stems && !(host.textContent || '').trim()) {
+          host = host.parentElement;
+        }
+        if (!host) host = inp.parentElement;
+        if (tok.test(host.textContent || '')) return;
+        var above = host.parentElement;
+        if (above && above !== stems && tok.test(above.textContent || '')) return;
+        if (host.tagName === 'TD') {
+          var tr = host.closest('tr');
+          if (tr && tok.test(tr.textContent || '')) return;
+        }
+        var qs = document.createElement('span');
+        qs.className = 'qnum';
+        qs.textContent = n;
+        host.insertBefore(qs, host.firstChild);
+        return;
+      }
+
+      // 填空题：题号缺失时贴在空位前
       var before = '';
       try {
         var rg = document.createRange();
-        rg.selectNodeContents(block);
+        rg.selectNodeContents(inp.parentElement);
         rg.setEndBefore(inp);
         before = rg.toString();
       } catch (e) { before = ''; }
-      var tok = new RegExp('(^|[^0-9])' + n + '([^0-9]|$)');
       if (tok.test(before)) return;
       var tag = document.createElement('span');
       tag.className = 'qn';
       tag.textContent = n;
       inp.parentNode.insertBefore(tag, inp);
     });
+
     // 选择题：AI 有答案的，注入字母作答区
     var ansByNum = {};
     (d.answers || []).forEach(function (a) { ansByNum[String(a.num)] = a; });

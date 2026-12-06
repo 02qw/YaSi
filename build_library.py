@@ -49,6 +49,10 @@ def prepare(html: str) -> str:
     soup = BeautifulSoup(html, "lxml")
     for span in soup.select("span.blank"):
         n = span.get("data-n") or ""
+        if not n.isdigit():
+            # 没有题号的占位（选择题选项框/地图标签）不做输入框
+            span.replace_with("______")
+            continue
         new = soup.new_tag(
             "input",
             attrs={
@@ -343,6 +347,8 @@ def main() -> int:
                 b["gradable"] = True  # AI 推演答案可判分
             enriched_answers.append(b)
         gradable_count = sum(1 for a in enriched_answers if a.get("gradable"))
+        # AI 能判分的选择题也算可练（前端会注入字母作答区）
+        has_blanks = has_blanks or gradable_count > 0
         payload = {
             "sid": sid,
             "code": it.get("code", ""),
