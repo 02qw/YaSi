@@ -12,3 +12,8 @@ out/auth_state.json
 out/ai_dryrun.json
 out/ai_run.log
 out/retry_sids.txt
+
+# 打包产物与音频缓存
+.audio_cache/
+dist/
+dist_*.zip
