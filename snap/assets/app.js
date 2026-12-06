@@ -16,8 +16,62 @@
     '<span class="sp"></span>'+
     (data.prev?'<a href="'+data.prev+'.html">← 上一篇</a>':'')+
     (data.next?'<a href="'+data.next+'.html">下一篇 →</a>':'')+
+    '<a href="notebook.html">笔记本</a>'+
+    '<a href="javascript:void(0)" id="nb-add">加入笔记本</a>'+
     '<a href="index.html">目录</a><a href="javascript:window.print()">打印</a>';
   document.body.insertBefore(bar, document.body.firstChild);
+
+  /* ---------- 加入笔记本弹层 ---------- */
+  var addBtn = document.getElementById('nb-add');
+  if(addBtn) addBtn.addEventListener('click', function(){ openNbModal(data.sid); });
+
+  function openNbModal(sid){
+    if(!window.NBStore){ alert('笔记本组件未加载'); return; }
+    var nbs = NBStore.list();
+    var mine = NBStore.notebooksOf(sid);
+    var mask = document.createElement('div');
+    mask.className='nb-mask';
+    mask.innerHTML =
+      '<div class="nb-modal">'+
+      '<div class="nb-mh"><b>加入笔记本</b><button class="nb-x">×</button></div>'+
+      '<div class="nb-mb">'+
+        (nbs.length? nbs.map(function(nb){
+          return '<label class="nb-row"><input type="checkbox" value="'+nb.id+'"'+(mine.indexOf(nb.id)>=0?' checked':'')+'>'+
+            '<span>'+esc(nb.name)+'</span><em>'+nb.items.length+' 篇</em></label>';
+        }).join('') : '<div class="nb-empty">还没有笔记本</div>')+
+        '<div class="nb-new"><input id="nb-new-name" placeholder="新建笔记本名称"><button id="nb-create">新建</button></div>'+
+      '</div>'+
+      '<div class="nb-mf"><button class="nb-cancel">取消</button><button class="nb-ok primary">保存</button></div>'+
+      '</div>';
+    document.body.appendChild(mask);
+
+    function close(){ mask.remove(); }
+    mask.querySelector('.nb-x').onclick=close;
+    mask.querySelector('.nb-cancel').onclick=close;
+    mask.querySelector('.nb-ok').onclick=function(){
+      var ids = Array.prototype.slice.call(mask.querySelectorAll('input[type=checkbox]:checked')).map(function(c){return c.value;});
+      NBStore.setMembership(sid, ids);
+      close();
+      var tip=document.createElement('div');
+      tip.className='nb-toast'; tip.textContent='已保存到 '+ids.length+' 个笔记本';
+      document.body.appendChild(tip);
+      setTimeout(function(){ tip.remove(); }, 1600);
+    };
+    var create=function(){
+      var input=mask.querySelector('#nb-new-name');
+      var name=(input.value||'').trim();
+      if(!name) return;
+      var nb=NBStore.create(name);
+      var label=document.createElement('label');
+      label.className='nb-row';
+      label.innerHTML='<input type="checkbox" value="'+nb.id+'" checked><span>'+esc(nb.name)+'</span><em>0 篇</em>';
+      var empty=mask.querySelector('.nb-empty'); if(empty) empty.remove();
+      mask.querySelector('.nb-new').before(label);
+      input.value='';
+    };
+    mask.querySelector('#nb-create').onclick=create;
+    mask.querySelector('#nb-new-name').addEventListener('keydown',function(e){ if(e.key==='Enter'){e.preventDefault();create();} });
+  }
 
   /* ---------- 右栏面板 ---------- */
   var right = document.querySelector('.single_right_in');
@@ -153,16 +207,18 @@
       var box = document.createElement('div');
       box.className='qtrans'; box.id='qtrans-'+n;
       var longQ = !!(q && q.en && q.en.length > 200);
-      if(q && q.zh && !longQ){
+      if(q && q.zh){
         var zhHtml = esc(q.zh);
         var key = esc(q.ans_zh || term || '');
         if(key) zhHtml = zhHtml.split(key).join('<span class="ans">'+key+'</span>');
         box.innerHTML =
           (q.en ? '<div class="qt en">'+esc(q.en)+'</div>' : '') +
-          '<div class="qt zh">'+zhHtml+'</div>';
+          '<div class="qt zh'+(longQ?' long':'')+'">'+zhHtml+'</div>' +
+          (answer ? '<div class="qa">答案：'+(term?'<span class="ans">'+esc(term)+'</span>':'')+
+                    '<span class="en">（'+esc(answer)+'）</span></div>' : '');
       } else {
         box.innerHTML =
-          '<div class="qt" style="color:#9ca3af">'+(longQ?'该题为匹配/表格题，题目句未单独拆分':'暂无题目译文')+'</div>' +
+          '<div class="qt" style="color:#9ca3af">暂无题目译文</div>' +
           (answer ? '<div class="qa">答案：'+(term?'<span class="ans">'+esc(term)+'</span>':'')+
                     '<span class="en">（'+esc(answer)+'）</span></div>' : '');
       }

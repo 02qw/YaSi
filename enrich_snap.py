@@ -66,6 +66,23 @@ APP_CSS = r"""
 :root{--ink:#1f2328;--muted:#6b7280;--line:#e9ebef;--brand:#ff4d4f;--ok:#0f766e}
 body{background:#f5f7fa}
 a{text-decoration:none}
+/* 加入笔记本弹层 */
+.nb-mask{position:fixed;inset:0;background:rgba(17,24,39,.42);z-index:10001;display:flex;align-items:flex-start;justify-content:center;padding:90px 16px}
+.nb-modal{background:#fff;border-radius:12px;width:min(420px,100%);box-shadow:0 20px 60px rgba(0,0,0,.25);overflow:hidden}
+.nb-mh{display:flex;align-items:center;padding:13px 16px;border-bottom:1px solid var(--line);font-size:15px}
+.nb-mh .nb-x{margin-left:auto;border:none;background:none;font-size:20px;color:#9ca3af;cursor:pointer}
+.nb-mb{padding:10px 16px;max-height:320px;overflow:auto}
+.nb-row{display:flex;align-items:center;gap:9px;padding:7px 2px;border-bottom:1px solid #f3f4f6;font-size:14px;cursor:pointer}
+.nb-row em{margin-left:auto;color:#9ca3af;font-style:normal;font-size:12px}
+.nb-empty{color:#9ca3af;font-size:13px;padding:10px 2px}
+.nb-new{display:flex;gap:8px;padding:10px 0 4px}
+.nb-new input{flex:1;padding:7px 10px;border:1px solid var(--line);border-radius:7px;font-size:13px;outline:none}
+.nb-new button{border:1px solid var(--line);background:#fff;border-radius:7px;padding:6px 12px;font-size:13px;cursor:pointer}
+.nb-mf{display:flex;justify-content:flex-end;gap:8px;padding:11px 16px;border-top:1px solid var(--line)}
+.nb-mf button{border:1px solid var(--line);background:#fff;border-radius:7px;padding:6px 14px;font-size:13px;cursor:pointer}
+.nb-mf .primary{background:#2563eb;border-color:#2563eb;color:#fff}
+.nb-toast{position:fixed;left:50%;bottom:34px;transform:translateX(-50%);background:#111827;color:#fff;
+  padding:9px 16px;border-radius:999px;font-size:13px;z-index:10002}
 /* 顶部本地导航 */
 #local-bar{display:flex;align-items:center;gap:14px;padding:8px 22px;background:#fff;
   border-bottom:1px solid var(--line);font-size:13px;color:var(--muted);position:sticky;top:0;z-index:9999}
@@ -143,6 +160,7 @@ table.local-ans tr.active td{border-bottom-color:#fde68a}
 .qtrans.show{display:block}
 .qtrans .qt{color:#374151;line-height:1.75}
 .qtrans .qt.en{color:#9ca3af;font-size:12px;margin-bottom:3px}
+.qtrans .qt.long{max-height:220px;overflow:auto;background:#fff;border:1px dashed #e5e7eb;padding:6px 8px;border-radius:4px}
 .qtrans .qa{margin-top:4px;color:#6b7280;font-size:12.5px}
 .qtrans .ans{color:#e11d48;font-weight:650;background:#fff1f2;border-radius:3px;padding:0 2px}
 .qtrans .en{color:#9ca3af}
@@ -182,8 +200,62 @@ APP_JS = r"""
     '<span class="sp"></span>'+
     (data.prev?'<a href="'+data.prev+'.html">← 上一篇</a>':'')+
     (data.next?'<a href="'+data.next+'.html">下一篇 →</a>':'')+
+    '<a href="notebook.html">笔记本</a>'+
+    '<a href="javascript:void(0)" id="nb-add">加入笔记本</a>'+
     '<a href="index.html">目录</a><a href="javascript:window.print()">打印</a>';
   document.body.insertBefore(bar, document.body.firstChild);
+
+  /* ---------- 加入笔记本弹层 ---------- */
+  var addBtn = document.getElementById('nb-add');
+  if(addBtn) addBtn.addEventListener('click', function(){ openNbModal(data.sid); });
+
+  function openNbModal(sid){
+    if(!window.NBStore){ alert('笔记本组件未加载'); return; }
+    var nbs = NBStore.list();
+    var mine = NBStore.notebooksOf(sid);
+    var mask = document.createElement('div');
+    mask.className='nb-mask';
+    mask.innerHTML =
+      '<div class="nb-modal">'+
+      '<div class="nb-mh"><b>加入笔记本</b><button class="nb-x">×</button></div>'+
+      '<div class="nb-mb">'+
+        (nbs.length? nbs.map(function(nb){
+          return '<label class="nb-row"><input type="checkbox" value="'+nb.id+'"'+(mine.indexOf(nb.id)>=0?' checked':'')+'>'+
+            '<span>'+esc(nb.name)+'</span><em>'+nb.items.length+' 篇</em></label>';
+        }).join('') : '<div class="nb-empty">还没有笔记本</div>')+
+        '<div class="nb-new"><input id="nb-new-name" placeholder="新建笔记本名称"><button id="nb-create">新建</button></div>'+
+      '</div>'+
+      '<div class="nb-mf"><button class="nb-cancel">取消</button><button class="nb-ok primary">保存</button></div>'+
+      '</div>';
+    document.body.appendChild(mask);
+
+    function close(){ mask.remove(); }
+    mask.querySelector('.nb-x').onclick=close;
+    mask.querySelector('.nb-cancel').onclick=close;
+    mask.querySelector('.nb-ok').onclick=function(){
+      var ids = Array.prototype.slice.call(mask.querySelectorAll('input[type=checkbox]:checked')).map(function(c){return c.value;});
+      NBStore.setMembership(sid, ids);
+      close();
+      var tip=document.createElement('div');
+      tip.className='nb-toast'; tip.textContent='已保存到 '+ids.length+' 个笔记本';
+      document.body.appendChild(tip);
+      setTimeout(function(){ tip.remove(); }, 1600);
+    };
+    var create=function(){
+      var input=mask.querySelector('#nb-new-name');
+      var name=(input.value||'').trim();
+      if(!name) return;
+      var nb=NBStore.create(name);
+      var label=document.createElement('label');
+      label.className='nb-row';
+      label.innerHTML='<input type="checkbox" value="'+nb.id+'" checked><span>'+esc(nb.name)+'</span><em>0 篇</em>';
+      var empty=mask.querySelector('.nb-empty'); if(empty) empty.remove();
+      mask.querySelector('.nb-new').before(label);
+      input.value='';
+    };
+    mask.querySelector('#nb-create').onclick=create;
+    mask.querySelector('#nb-new-name').addEventListener('keydown',function(e){ if(e.key==='Enter'){e.preventDefault();create();} });
+  }
 
   /* ---------- 右栏面板 ---------- */
   var right = document.querySelector('.single_right_in');
@@ -319,16 +391,18 @@ APP_JS = r"""
       var box = document.createElement('div');
       box.className='qtrans'; box.id='qtrans-'+n;
       var longQ = !!(q && q.en && q.en.length > 200);
-      if(q && q.zh && !longQ){
+      if(q && q.zh){
         var zhHtml = esc(q.zh);
         var key = esc(q.ans_zh || term || '');
         if(key) zhHtml = zhHtml.split(key).join('<span class="ans">'+key+'</span>');
         box.innerHTML =
           (q.en ? '<div class="qt en">'+esc(q.en)+'</div>' : '') +
-          '<div class="qt zh">'+zhHtml+'</div>';
+          '<div class="qt zh'+(longQ?' long':'')+'">'+zhHtml+'</div>' +
+          (answer ? '<div class="qa">答案：'+(term?'<span class="ans">'+esc(term)+'</span>':'')+
+                    '<span class="en">（'+esc(answer)+'）</span></div>' : '');
       } else {
         box.innerHTML =
-          '<div class="qt" style="color:#9ca3af">'+(longQ?'该题为匹配/表格题，题目句未单独拆分':'暂无题目译文')+'</div>' +
+          '<div class="qt" style="color:#9ca3af">暂无题目译文</div>' +
           (answer ? '<div class="qa">答案：'+(term?'<span class="ans">'+esc(term)+'</span>':'')+
                     '<span class="en">（'+esc(answer)+'）</span></div>' : '');
       }
@@ -489,7 +563,9 @@ header{background:#fff;border-bottom:1px solid #e9ebef;position:sticky;top:0;z-i
   font-weight:700;font-size:14px;background:linear-gradient(135deg,#2563eb,#7c3aed)}
 h1{margin:0;font-size:17px;font-weight:650}
 .sub{color:#6b7280;font-size:12.5px;margin-top:2px}
-.search{margin-left:auto;position:relative}
+.navlink{margin-left:auto;padding:8px 14px;border:1px solid #e5e7eb;border-radius:999px;font-size:13px;color:#374151;background:#fff}
+.navlink:hover{border-color:#bfdbfe;color:#2563eb;background:#eff6ff}
+.search{margin-left:12px;position:relative}
 .search input{width:300px;padding:9px 14px 9px 34px;border:1px solid #e5e7eb;border-radius:999px;
   font-size:13.5px;outline:none;background:#fafbfc}
 .search input:focus{border-color:#2563eb;box-shadow:0 0 0 3px #eff6ff;background:#fff}
@@ -517,6 +593,7 @@ h1{margin:0;font-size:17px;font-weight:650}
 <header><div class="hd">
   <div class="logo">机经</div>
   <div><h1>雅思听力机经 · 本地题库</h1><div class="sub">__SUB__</div></div>
+  <a class="navlink" href="notebook.html">📒 笔记本</a>
   <div class="search">
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
       <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
@@ -671,6 +748,8 @@ def main() -> int:
         data_tag = soup.new_tag("script", id="local-data", type="application/json")
         data_tag.string = json.dumps(payload, ensure_ascii=False)
         soup.body.append(data_tag)
+        nb = soup.new_tag("script", src="assets/nb-store.js")
+        soup.body.append(nb)
         js = soup.new_tag("script", src="assets/app.js")
         soup.body.append(js)
 

@@ -2,6 +2,23 @@
 :root{--ink:#1f2328;--muted:#6b7280;--line:#e9ebef;--brand:#ff4d4f;--ok:#0f766e}
 body{background:#f5f7fa}
 a{text-decoration:none}
+/* 加入笔记本弹层 */
+.nb-mask{position:fixed;inset:0;background:rgba(17,24,39,.42);z-index:10001;display:flex;align-items:flex-start;justify-content:center;padding:90px 16px}
+.nb-modal{background:#fff;border-radius:12px;width:min(420px,100%);box-shadow:0 20px 60px rgba(0,0,0,.25);overflow:hidden}
+.nb-mh{display:flex;align-items:center;padding:13px 16px;border-bottom:1px solid var(--line);font-size:15px}
+.nb-mh .nb-x{margin-left:auto;border:none;background:none;font-size:20px;color:#9ca3af;cursor:pointer}
+.nb-mb{padding:10px 16px;max-height:320px;overflow:auto}
+.nb-row{display:flex;align-items:center;gap:9px;padding:7px 2px;border-bottom:1px solid #f3f4f6;font-size:14px;cursor:pointer}
+.nb-row em{margin-left:auto;color:#9ca3af;font-style:normal;font-size:12px}
+.nb-empty{color:#9ca3af;font-size:13px;padding:10px 2px}
+.nb-new{display:flex;gap:8px;padding:10px 0 4px}
+.nb-new input{flex:1;padding:7px 10px;border:1px solid var(--line);border-radius:7px;font-size:13px;outline:none}
+.nb-new button{border:1px solid var(--line);background:#fff;border-radius:7px;padding:6px 12px;font-size:13px;cursor:pointer}
+.nb-mf{display:flex;justify-content:flex-end;gap:8px;padding:11px 16px;border-top:1px solid var(--line)}
+.nb-mf button{border:1px solid var(--line);background:#fff;border-radius:7px;padding:6px 14px;font-size:13px;cursor:pointer}
+.nb-mf .primary{background:#2563eb;border-color:#2563eb;color:#fff}
+.nb-toast{position:fixed;left:50%;bottom:34px;transform:translateX(-50%);background:#111827;color:#fff;
+  padding:9px 16px;border-radius:999px;font-size:13px;z-index:10002}
 /* 顶部本地导航 */
 #local-bar{display:flex;align-items:center;gap:14px;padding:8px 22px;background:#fff;
   border-bottom:1px solid var(--line);font-size:13px;color:var(--muted);position:sticky;top:0;z-index:9999}
@@ -79,6 +96,7 @@ table.local-ans tr.active td{border-bottom-color:#fde68a}
 .qtrans.show{display:block}
 .qtrans .qt{color:#374151;line-height:1.75}
 .qtrans .qt.en{color:#9ca3af;font-size:12px;margin-bottom:3px}
+.qtrans .qt.long{max-height:220px;overflow:auto;background:#fff;border:1px dashed #e5e7eb;padding:6px 8px;border-radius:4px}
 .qtrans .qa{margin-top:4px;color:#6b7280;font-size:12.5px}
 .qtrans .ans{color:#e11d48;font-weight:650;background:#fff1f2;border-radius:3px;padding:0 2px}
 .qtrans .en{color:#9ca3af}
