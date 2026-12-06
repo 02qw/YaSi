@@ -1,0 +1,354 @@
+{
+ "2624": {
+  "sid": "2624",
+  "code": "机经8T1P3",
+  "name": "实习选择与职业规划讨论",
+  "model": "deepseek-chat",
+  "generatedAt": "2026-12-06T07:42:43.107294+00:00",
+  "items": {
+   "21": {
+    "status": "ok",
+    "answer": "B",
+    "evidence": "I still need a lot of practical training in dealing with statistics(Q21).",
+    "reason_zh": "dealing with statistics 对应选项 B 的 handle data，是同义替换。",
+    "q_zh": "彼得想学习什么技能？",
+    "opts_zh": {
+     "A": "如何组织思路",
+     "B": "如何处理数据",
+     "C": "如何撰写商业提案"
+    },
+    "confidence": "high",
+    "source": "ai"
+   },
+   "22": {
+    "status": "ok",
+    "answer": "B",
+    "evidence": "They admire that I could work around the clock to finish projects on time(Q22).",
+    "reason_zh": "work around the clock 对应选项 B 的 work long hours，是同义替换。",
+    "q_zh": "彼得的主要优势是什么？",
+    "opts_zh": {
+     "A": "他是一位优秀的领导者",
+     "B": "他能长时间工作",
+     "C": "他能与许多人良好沟通"
+    },
+    "confidence": "high",
+    "source": "ai"
+   },
+   "23": {
+    "status": "ok",
+    "answer": "B",
+    "evidence": "Then I'll ask the careers officer to look at my personal statement and give me some tips on polishing it up(Q23).",
+    "reason_zh": "personal statement 直接对应选项 B，且原文明确排除了 CV 和申请表。",
+    "q_zh": "职业顾问将帮助彼得做什么？",
+    "opts_zh": {
+     "A": "简历",
+     "B": "个人陈述",
+     "C": "学校申请表"
+    },
+    "confidence": "high",
+    "source": "ai"
+   },
+   "24": {
+    "status": "ok",
+    "answer": "A",
+    "evidence": "I'm prepared to work in an IT company and fill in the information gap(Q24).",
+    "reason_zh": "fill in the information gap 对应选项 A 的 update his knowledge，是同义替换。",
+    "q_zh": "彼得为什么选择 IT 行业？",
+    "opts_zh": {
+     "A": "为了更新他在该领域的知识",
+     "B": "为了擅长做演示",
+     "C": "为了为讲座做准备"
+    },
+    "confidence": "high",
+    "source": "ai"
+   },
+   "25": {
+    "status": "ok",
+    "answer": "B",
+    "evidence": "I'd better drop it before wasting more time. I think I'll learn Spanish instead(Q25).",
+    "reason_zh": "放弃日语改学西班牙语，对应选项 B 的 change to another language。",
+    "q_zh": "彼得下学期将做什么？",
+    "opts_zh": {
+     "A": "继续学习同一门语言",
+     "B": "改学另一门语言",
+     "C": "停止语言课程"
+    },
+    "confidence": "high",
+    "source": "ai"
+   },
+   "26": {
+    "status": "ok",
+    "answer": "B",
+    "evidence": "Well, the position offers the chance to become fully aware of customer value and keep in touch with customers to keep them highly engaged and satisfied(Q26).",
+    "reason_zh": "become fully aware of customer value 对应选项 B 的 understand customer relations。",
+    "q_zh": "SAIC 提供什么工作机会？",
+    "opts_zh": {
+     "A": "建立商业联系",
+     "B": "了解客户关系",
+     "C": "学习时间管理",
+     "D": "使用外语",
+     "E": "前往另一个国家",
+     "F": "接受财务培训",
+     "G": "学习项目管理"
+    },
+    "confidence": "high",
+    "source": "ai"
+   },
+   "27": {
+    "status": "ok",
+    "answer": "C",
+    "evidence": "As an observer and participant of a particular project, an intern can learn how to work to a strict deadline(Q27).",
+    "reason_zh": "work to a strict deadline 对应选项 C 的 learn time management。",
+    "q_zh": "Gemini Technologies 提供什么工作机会？",
+    "opts_zh": {
+     "A": "建立商业联系",
+     "B": "了解客户关系",
+     "C": "学习时间管理",
+     "D": "使用外语",
+     "E": "前往另一个国家",
+     "F": "接受财务培训",
+     "G": "学习项目管理"
+    },
+    "confidence": "high",
+    "source": "ai"
+   },
+   "28": {
+    "status": "ok",
+    "answer": "F",
+    "evidence": "That's a renowned accounting firm, and thus its internships offer excellent learning experiences in this regard(Q28).",
+    "reason_zh": "会计事务所及后文财务报表内容对应选项 F 的 receive financial training。",
+    "q_zh": "Deloitte 提供什么工作机会？",
+    "opts_zh": {
+     "A": "建立商业联系",
+     "B": "了解客户关系",
+     "C": "学习时间管理",
+     "D": "使用外语",
+     "E": "前往另一个国家",
+     "F": "接受财务培训",
+     "G": "学习项目管理"
+    },
+    "confidence": "high",
+    "source": "ai"
+   },
+   "29": {
+    "status": "ok",
+    "answer": "A",
+    "evidence": "It provides opportunities to reach out to other business partners and pay attention to networking(Q29).",
+    "reason_zh": "reach out to other business partners 和 networking 对应选项 A 的 make business contacts。",
+    "q_zh": "Kearney 提供什么工作机会？",
+    "opts_zh": {
+     "A": "建立商业联系",
+     "B": "了解客户关系",
+     "C": "学习时间管理",
+     "D": "使用外语",
+     "E": "前往另一个国家",
+     "F": "接受财务培训",
+     "G": "学习项目管理"
+    },
+    "confidence": "high",
+    "source": "ai"
+   },
+   "30": {
+    "status": "ok",
+    "answer": "D",
+    "evidence": "Thanks to the internship experience,I became fluent in it(Q30).",
+    "reason_zh": "became fluent in Spanish 对应选项 D 的 use a foreign language。",
+    "q_zh": "Vortex 提供什么工作机会？",
+    "opts_zh": {
+     "A": "建立商业联系",
+     "B": "了解客户关系",
+     "C": "学习时间管理",
+     "D": "使用外语",
+     "E": "前往另一个国家",
+     "F": "接受财务培训",
+     "G": "学习项目管理"
+    },
+    "confidence": "high",
+    "source": "ai"
+   }
+  }
+ },
+ "3204": {
+  "sid": "3204",
+  "code": "机经10T4P1",
+  "name": "生日宴会筹备",
+  "model": "deepseek-chat",
+  "generatedAt": "2026-12-06T07:42:46.439208+00:00",
+  "items": {
+   "1": {
+    "status": "ok",
+    "answer": "B",
+    "evidence": "The Star looks right out over the bay.",
+    "reason_zh": "原文说Star酒店正对海湾，对应sea view，其他两家未提及海景。",
+    "q_zh": "海景",
+    "opts_zh": {
+     "A": "皇家酒店",
+     "B": "星辰酒店",
+     "C": "温彻斯特酒店",
+     "D": "三家酒店都符合"
+    },
+    "confidence": "high",
+    "source": "ai"
+   },
+   "2": {
+    "status": "ok",
+    "answer": "D",
+    "evidence": "I know that the Winchester would be fine, and the Star, because I've been there with her before.",
+    "reason_zh": "Winchester和Star无障碍没问题，Royal也已装坡道，三家都适合轮椅进出。",
+    "q_zh": "无障碍通道",
+    "opts_zh": {
+     "A": "皇家酒店",
+     "B": "星辰酒店",
+     "C": "温彻斯特酒店",
+     "D": "三家酒店都符合"
+    },
+    "confidence": "high",
+    "source": "ai"
+   },
+   "3": {
+    "status": "ok",
+    "answer": "C",
+    "evidence": "The Royal hasn't got anything, but the Winchester has one.",
+    "reason_zh": "Royal没有儿童游乐区，Star的游乐区无顶棚，只有Winchester有室内游乐区。",
+    "q_zh": "室内游乐区",
+    "opts_zh": {
+     "A": "皇家酒店",
+     "B": "星辰酒店",
+     "C": "温彻斯特酒店",
+     "D": "三家酒店都符合"
+    },
+    "confidence": "high",
+    "source": "ai"
+   },
+   "4": {
+    "status": "ok",
+    "answer": "A",
+    "evidence": "The Royal's the only one where there'd be a choice.",
+    "reason_zh": "只有Royal提供可选菜单，另两家是固定套餐。",
+    "q_zh": "食物选择",
+    "opts_zh": {
+     "A": "皇家酒店",
+     "B": "星辰酒店",
+     "C": "温彻斯特酒店",
+     "D": "三家酒店都符合"
+    },
+    "confidence": "high",
+    "source": "ai"
+   },
+   "5": {
+    "status": "ok",
+    "answer": "A",
+    "evidence": "The only one that can provide that is the Royal.",
+    "reason_zh": "只有Royal能提供独立包间，另两家只能与其他客人同厅分区就座。",
+    "q_zh": "私人包间",
+    "opts_zh": {
+     "A": "皇家酒店",
+     "B": "星辰酒店",
+     "C": "温彻斯特酒店",
+     "D": "三家酒店都符合"
+    },
+    "confidence": "high",
+    "source": "ai"
+   },
+   "6": {
+    "status": "ok",
+    "answer": "C",
+    "evidence": "the Winchester is offering quite a good reduction because there's so many of us.",
+    "reason_zh": "Winchester因人数多给出较大折扣，Star和Royal只按标准价收费。",
+    "q_zh": "团体折扣",
+    "opts_zh": {
+     "A": "皇家酒店",
+     "B": "星辰酒店",
+     "C": "温彻斯特酒店",
+     "D": "三家酒店都符合"
+    },
+    "confidence": "high",
+    "source": "ai"
+   }
+  }
+ },
+ "1584": {
+  "sid": "1584",
+  "code": "机经3T4P1",
+  "name": "航班服务投诉",
+  "model": "deepseek-chat",
+  "generatedAt": "2026-12-06T07:42:48.464045+00:00",
+  "items": {
+   "4": {
+    "status": "ok",
+    "answer": "C",
+    "evidence": "the air conditioning on the plane was broken, so I spent the entire flight in discomfort as it was too hot and the air was stuffy.",
+    "reason_zh": "男士明确抱怨空调坏了、太热空气闷，对应 temperature；他虽提到 legroom 和 punctuality，但那是他主动付费/准时做到的，并非抱怨点。",
+    "q_zh": "男士抱怨航班的哪个方面？",
+    "opts_zh": {
+     "A": "准点性",
+     "B": "腿部空间",
+     "C": "温度"
+    },
+    "confidence": "high",
+    "source": "ai"
+   },
+   "5": {
+    "status": "ok",
+    "answer": "A",
+    "evidence": "I was still very hungry afterwards as it was a very small portion and more of a snack.",
+    "reason_zh": "他说分量很小、只算零食，之后仍很饿，即不够吃；他明确说 inexpensive 且 delicious，排除 B、C。",
+    "q_zh": "男士认为航班上提供的食物怎么样？",
+    "opts_zh": {
+     "A": "不够吃",
+     "B": "很贵",
+     "C": "味道差"
+    },
+    "confidence": "high",
+    "source": "ai"
+   },
+   "6": {
+    "status": "ok",
+    "answer": "B",
+    "evidence": "each time I pressed the button to request service it took a long time for a staff member to arrive.",
+    "reason_zh": "他抱怨按铃后要等很久才有员工来，即等待时间长；他说 staff were very helpful，排除 C，也未表示满意，排除 A。",
+    "q_zh": "男士认为员工的服务怎么样？",
+    "opts_zh": {
+     "A": "满意",
+     "B": "等待时间长",
+     "C": "态度差"
+    },
+    "confidence": "high",
+    "source": "ai"
+   }
+  }
+ },
+ "3736": {
+  "sid": "3736",
+  "code": "机经15T2P2",
+  "name": "历史悠久的采矿村",
+  "model": "deepseek-chat",
+  "generatedAt": "2026-12-06T07:42:50.234461+00:00",
+  "items": {
+   "11": {
+    "status": "needs_vision",
+    "reason": "地图/图片题，纯文本模式不猜字母"
+   },
+   "12": {
+    "status": "needs_vision",
+    "reason": "地图/图片题，纯文本模式不猜字母"
+   },
+   "13": {
+    "status": "needs_vision",
+    "reason": "地图/图片题，纯文本模式不猜字母"
+   },
+   "14": {
+    "status": "needs_vision",
+    "reason": "地图/图片题，纯文本模式不猜字母"
+   },
+   "15": {
+    "status": "needs_vision",
+    "reason": "地图/图片题，纯文本模式不猜字母"
+   },
+   "16": {
+    "status": "needs_vision",
+    "reason": "地图/图片题，纯文本模式不猜字母"
+   }
+  }
+ }
+}

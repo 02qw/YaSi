@@ -1,0 +1,105 @@
+{
+  "cookies": [
+    {
+      "name": "JSESSIONID",
+      "value": "8D135D9586BFDF28A68312D3D3EC559B",
+      "domain": "ielts.itongzhuo.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "autoLogin",
+      "value": "1",
+      "domain": "ielts.itongzhuo.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.1387258899.1796382846",
+      "domain": ".itongzhuo.com",
+      "path": "/",
+      "expires": 1830942846.457615,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_FDS6ZF9F0R",
+      "value": "GS2.1.s1796382846$o1$g0$t1796382846$j60$l0$h1327075884",
+      "domain": ".itongzhuo.com",
+      "path": "/",
+      "expires": 1830942846.497118,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ielts_sessionId",
+      "value": "8D135D9586BFDF28A68312D3D3EC559B",
+      "domain": "ielts.itongzhuo.com",
+      "path": "/",
+      "expires": 1796386449.036154,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "useNameEP",
+      "value": "19551961003",
+      "domain": "ielts.itongzhuo.com",
+      "path": "/",
+      "expires": 1827918849.036186,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sessionoverdue",
+      "value": "1",
+      "domain": "ielts.itongzhuo.com",
+      "path": "/",
+      "expires": 1796386449.42714,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "pwdEP",
+      "value": "2569d419bfea999ff13fd1f7f4498b89",
+      "domain": "ielts.itongzhuo.com",
+      "path": "/",
+      "expires": 1827918849.03627,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "useNameIelts",
+      "value": "19551961003",
+      "domain": ".itongzhuo.com",
+      "path": "/",
+      "expires": 1827918849.036287,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "pwdEPIelts",
+      "value": "2569d419bfea999ff13fd1f7f4498b89",
+      "domain": ".itongzhuo.com",
+      "path": "/",
+      "expires": 1827918849.036307,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
