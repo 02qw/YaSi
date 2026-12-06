@@ -135,7 +135,7 @@ table.ans th{color:var(--muted);font-size:12px}
 .recall-input.nograde{border-bottom-color:#d1d5db;background:#f9fafb;color:#9ca3af}
 .nograde-tip{color:#9ca3af;font-size:12px}
 /* 题型选项 */
-.stem-opt{display:flex;gap:8px;margin:2px 0;line-height:1.9}
+.stem-opt{display:flex;gap:8px;margin:0;font-size:15px;line-height:30px}
 .stem-opt .ol{color:var(--blue);font-weight:700;min-width:14px}
 /* 设置开关 */
 .switch{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted);

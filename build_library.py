@@ -61,27 +61,122 @@ def prepare(html: str) -> str:
         )
         span.replace_with(new)
 
-    for st in soup.find_all(["strong", "b"]):
-        t = st.get_text(" ", strip=True)
+    # 选项行统一成 .stem-opt（A. xxx），避免部分选项保留原样式造成大小/间距不一致
+    for st in list(soup.find_all(["strong", "b"])):
+        t = st.get_text(" ", strip=True).strip().rstrip(".)").strip()
         if not re.fullmatch(r"[A-H]", t):
             continue
-        sib = st.find_next_sibling(["div", "span"])
-        if sib is None:
+        parent = st.parent
+        if parent is None or parent.name not in ("span", "div", "td", "p", "li"):
             continue
-        txt = sib.get_text(" ", strip=True)
-        if not txt or len(txt) > 120:
+        if len(parent.find_all(["strong", "b"])) > 1:
             continue
+        ptext = parent.get_text(" ", strip=True)
+        if not ptext.startswith(t):
+            continue
+        rest = ptext[len(t):].strip().lstrip(".)").strip()
+        if not rest or len(rest) > 140:
+            continue
+
         wrap = soup.new_tag("div")
         wrap["class"] = "stem-opt"
         lab = soup.new_tag("span")
         lab["class"] = "ol"
         lab.string = t
         body = soup.new_tag("span")
-        body.string = txt
+        body.string = rest
         wrap.append(lab)
         wrap.append(body)
-        st.decompose()
-        sib.replace_with(wrap)
+
+        if parent.name == "td":
+            parent.clear()
+            parent.append(wrap)
+        else:
+            parent.replace_with(wrap)
+        for sib in list(wrap.next_siblings):
+            if getattr(sib, "name", None) == "br":
+                sib.decompose()
+            else:
+                break
+
+    # 多选项挤在同一个 <p>/<td>（用 <br> 分隔）时，按 br 切成多行
+    for parent in list(soup.find_all(["p", "td", "div"])):
+        if parent.find("input") is not None or parent.select_one("span.blank"):
+            continue
+        strongs = [
+            x for x in parent.find_all(["strong", "b"], recursive=False)
+            if re.fullmatch(r"[A-H]", x.get_text(" ", strip=True).strip().rstrip(".)").strip())
+        ]
+        if len(strongs) < 2:
+            continue
+        rows = []
+        cur = None
+        for node in list(parent.children):
+            name = getattr(node, "name", None)
+            if name in ("strong", "b"):
+                t = node.get_text(" ", strip=True).strip().rstrip(".)").strip()
+                if re.fullmatch(r"[A-H]", t):
+                    cur = {"l": t, "text": ""}
+                    rows.append(cur)
+                    continue
+            if name == "br":
+                cur = None
+                continue
+            txt = node.get_text(" ", strip=True) if hasattr(node, "get_text") else str(node)
+            txt = (txt or "").strip()
+            if cur is not None and txt:
+                cur["text"] = (cur["text"] + " " + txt).strip()
+        if len(rows) < 2 or not all(r["text"] and len(r["text"]) <= 140 for r in rows):
+            continue
+        parent.clear()
+        for r in rows:
+            wrap = soup.new_tag("div")
+            wrap["class"] = "stem-opt"
+            lab = soup.new_tag("span")
+            lab["class"] = "ol"
+            lab.string = r["l"]
+            body = soup.new_tag("span")
+            body.string = r["text"]
+            wrap.append(lab)
+            wrap.append(body)
+            parent.append(wrap)
+
+    # 同一行里挤着的 A. xxx B. xxx C. xxx 选项，拆成多行
+    INSTR = re.compile(r"(choose the (correct|letter)|write .*letter|example)", re.I)
+    for el in list(soup.find_all(["div", "p", "li", "td"])):
+        if el.find(["div", "p", "li", "td", "table"]) is not None:
+            continue
+        if el.find(["span"]):
+            continue
+        if el.find("input") is not None:
+            continue
+        text = el.get_text(" ", strip=True)
+        if not text or len(text) > 600 or INSTR.search(text):
+            continue
+        parts = [x.strip() for x in re.split(r"(?=(?<![A-Za-z])[A-H][.)]?\s)", text) if x.strip()]
+        opts = [x for x in parts if re.match(r"^[A-H][.)]?\s+\S", x)]
+        if len(opts) < 3:
+            continue
+        rows = []
+        for part in opts:
+            m = re.match(r"^([A-H])[.)]?\s+(.+)$", part)
+            if not m:
+                continue
+            wrap = soup.new_tag("div")
+            wrap["class"] = "stem-opt"
+            lab = soup.new_tag("span")
+            lab["class"] = "ol"
+            lab.string = m.group(1)
+            body = soup.new_tag("span")
+            body.string = m.group(2)
+            wrap.append(lab)
+            wrap.append(body)
+            rows.append(wrap)
+        if len(rows) < 3:
+            continue
+        el.clear()
+        for row in rows:
+            el.append(row)
 
     # 远程图片改成本地快照资源
     for img in soup.find_all("img"):
@@ -97,6 +192,13 @@ def prepare(html: str) -> str:
         if parent is not None:
             for br in parent.find_all("br", recursive=False):
                 br.decompose()
+
+    # 去掉只剩空行/空白的块，避免题组之间出现大段空隙
+    for el in soup.find_all(["div", "p"]):
+        if el.find(["img", "input", "table"]) is not None:
+            continue
+        if not el.get_text(" ", strip=True):
+            el.decompose()
 
     return str(soup)
 
