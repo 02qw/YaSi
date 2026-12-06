@@ -50,8 +50,17 @@
     if (m) { out[norm(m[1] + m[3])] = 1; out[norm(m[1] + m[2] + m[3])] = 1; }
     return Object.keys(out);
   }
+  function letterSet(s) {
+    var m = String(s || '').toUpperCase().match(/[A-H]/g) || [];
+    m.sort();
+    return m.join('');
+  }
   function isCorrect(val, ans) {
     if (!ans) return false;
+    // 纯字母答案：忽略顺序、逗号、空格（B,D / bd / D B 都算对）
+    if (/^[A-H](\s*[,，/ ]\s*[A-H])*$/i.test(String(ans).trim())) {
+      return letterSet(val) === letterSet(ans);
+    }
     var v = variants(ans), x = norm(val);
     return v.indexOf(x) >= 0;
   }
@@ -396,6 +405,48 @@
       tag.textContent = n;
       inp.parentNode.insertBefore(tag, inp);
     });
+    // 选择题：AI 有答案的，注入字母作答区
+    var ansByNum = {};
+    (d.answers || []).forEach(function (a) { ansByNum[String(a.num)] = a; });
+    Array.prototype.forEach.call(stems.querySelectorAll(':scope > *'), function (block) {
+      var txt = (block.textContent || '').replace(/\s+/g, ' ').trim();
+      var m = txt.match(/^(\d+)(?!\d)/);
+      if (!m) return;
+      var a = ansByNum[m[1]];
+      if (!a || a.kind !== 'mc' || !a.aiAnswer) return;
+      var letters = Object.keys(a.aiOpts || {}).sort();
+      if (!letters.length) return;
+      var wrapEl = document.createElement('div');
+      wrapEl.className = 'mc-answer';
+      wrapEl.setAttribute('data-n', m[1]);
+      var multi = /[,，/]/.test(String(a.aiAnswer));
+      wrapEl.innerHTML = '<span class="mc-tip">作答（字母）：</span>';
+      var inp = document.createElement('input');
+      inp.className = 'recall-input mc-input';
+      inp.setAttribute('data-n', m[1]);
+      inp.setAttribute('placeholder', multi ? '如 B,D' : '输入字母');
+      inp.setAttribute('autocomplete', 'off');
+      wrapEl.appendChild(inp);
+      letters.forEach(function (L) {
+        var chip = document.createElement('button');
+        chip.type = 'button';
+        chip.className = 'mc-chip';
+        chip.textContent = L;
+        chip.onclick = function () {
+          if (multi) {
+            var cur = letterSet(inp.value).split('');
+            var idx = cur.indexOf(L);
+            if (idx >= 0) cur.splice(idx, 1); else cur.push(L);
+            inp.value = cur.sort().join(',');
+          } else {
+            inp.value = L;
+          }
+        };
+        wrapEl.appendChild(chip);
+      });
+      block.appendChild(wrapEl);
+    });
+
     var inputs = Array.prototype.slice.call(stems.querySelectorAll('.recall-input'));
     inputs.forEach(function (inp, i) {
       inp.addEventListener('keydown', function (e) {
@@ -468,6 +519,7 @@
       }
 
       gradableN++;
+      if (a && a.aiAnswer) inp.classList.add('ai-graded');
       if (!val) { blank++; inp.classList.add('bad'); }
       else if (isCorrect(val, ans)) { right++; inp.classList.add('ok'); }
       else { wrong++; inp.classList.add('bad'); }
@@ -480,13 +532,28 @@
       }
     });
 
+    (d.answers || []).forEach(function (a) {
+      if (!a.aiAnswer) return;
+      var n = String(a.num);
+      var host = document.querySelector('.mc-answer[data-n="' + n + '"]') ||
+                 document.querySelector('.recall-input[data-n="' + n + '"]');
+      if (!host) return;
+      var note = document.createElement('div');
+      note.className = 'ai-note';
+      note.innerHTML = '<span class="ai-badge">AI</span> 推演答案：<b>' + esc(a.aiAnswer) + '</b>' +
+        (a.aiReason ? ' · ' + esc(a.aiReason) : '') +
+        (a.aiEvidence ? '<div class="muted" style="font-size:11.5px">原文：' + esc(a.aiEvidence) + '</div>' : '');
+      host.parentNode.insertBefore(note, host.nextSibling);
+    });
+
     var jd = document.getElementById('judge');
     jd.innerHTML = '<div class="judge"><span>可判分 ' + gradableN + ' 空：</span>' +
       '<span class="ok">对 ' + right + '</span>' +
       '<span class="bad">错 ' + wrong + '</span>' +
       '<span class="bad">未填 ' + blank + '</span>' +
       (ungraded ? '<span class="muted">· 另有 ' + ungraded + ' 空为选择题/配对题，无官方答案，不计分</span>' : '') +
-      (gradableN ? '<span class="muted">· 错题已标红并显示正确答案</span>' : '') + '</div>';
+      (gradableN ? '<span class="muted">· 错题已标红并显示正确答案</span>' : '') +
+      (document.querySelector('.ai-graded') ? '<span class="muted">· 部分答案为 AI 推演，已标注</span>' : '') + '</div>';
 
     // 每题原句上下文
     Array.prototype.forEach.call(document.querySelectorAll('#stems > *'), function (block) {
@@ -532,7 +599,12 @@
       (d.audio ? '<div class="card"><h4>音频</h4><audio controls preload="metadata" style="width:100%" src="' + esc(d.audio) + '"></audio></div>' : '') +
       '<div class="card"><h4>答案速查</h4><table class="ans"><thead><tr><th>题号</th><th>答案</th></tr></thead><tbody>' +
       answers.map(function (a) {
-        return '<tr><td>' + a.num + '</td><td>' + esc(a.answer || '选择题') + '</td></tr>';
+        var cell;
+        if (a.aiAnswer) cell = '<b style="color:#0f766e">' + esc(a.aiAnswer) + '</b> <span class="ai-badge">AI</span>' +
+          (a.aiReason ? '<div class="muted" style="font-size:11.5px">' + esc(a.aiReason) + '</div>' : '');
+        else if (a.kind === 'mc' || a.kind === 'matching') cell = '<span class="muted">无官方答案</span>';
+        else cell = esc(a.answer || '—');
+        return '<tr><td>' + a.num + '</td><td>' + cell + '</td></tr>';
       }).join('') + '</tbody></table></div>' +
       (d.summary ? '<div class="card"><h4>超级精简解析</h4><div>' + esc(d.summary) + '</div></div>' : '') +
       '<div class="card"><h4>听力原文</h4><div class="lt">' +

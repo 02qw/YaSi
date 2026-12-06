@@ -212,6 +212,17 @@ def main() -> int:
         if not has_blanks:
             no_blank.append(sid)
 
+        ai_map = {}
+        for cand in (Path("site/ai_enrichment.json"), Path("out/ai_dryrun.json")):
+            if cand.exists():
+                try:
+                    all_ai = json.loads(cand.read_text(encoding="utf-8"))
+                except json.JSONDecodeError:
+                    continue
+                ai_map = (all_ai.get(sid) or {}).get("items") or {}
+                if ai_map:
+                    break
+
         kinds = question_kinds(it.get("questions", ""), it.get("answers") or [])
         enriched_answers = []
         for a in it.get("answers") or []:
@@ -219,6 +230,15 @@ def main() -> int:
             k = kinds.get(str(a["num"]), {"kind": "fill", "gradable": False})
             b["kind"] = k["kind"]
             b["gradable"] = k["gradable"]
+            ai = ai_map.get(str(a["num"])) or {}
+            if ai.get("status") == "ok" and ai.get("answer"):
+                b["aiAnswer"] = ai["answer"]
+                b["aiReason"] = ai.get("reason_zh", "")
+                b["aiEvidence"] = ai.get("evidence", "")
+                b["aiConfidence"] = ai.get("confidence", "")
+                b["aiQzh"] = ai.get("q_zh", "")
+                b["aiOpts"] = ai.get("opts_zh", {})
+                b["gradable"] = True  # AI 推演答案可判分
             enriched_answers.append(b)
         gradable_count = sum(1 for a in enriched_answers if a.get("gradable"))
         payload = {

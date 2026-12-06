@@ -7,3 +7,8 @@ out/auth_state.json
 
 # 下载临时文件
 *.part
+
+# AI 批处理临时产物
+out/ai_dryrun.json
+out/ai_run.log
+out/retry_sids.txt

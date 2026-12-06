@@ -189,3 +189,14 @@ python enrich_snap.py
   若将来补入 `aiAnswer` 字段会优先展示并标 AI 徽标。
 - `library_index.json` 的 `gradableCount` = 该篇可判分填空题数；默认抽背跳过 `gradableCount=0` 的篇目，
   笔记本列表右上角「允许无可判分篇目」可放开。
+
+## AI 补全选择题 / 配对题答案（第二阶段）
+
+- 脚本：`enrich_ai_answers.py`，读取 `AI_BASE_URL / AI_API_KEY / AI_MODEL`（默认 DeepSeek `deepseek-chat`），
+  整篇一次请求，返回结构化 JSON（答案字母、evidence、reason_zh、q_zh、opts_zh、confidence）。
+- 结果写入 `site/ai_enrichment.json`（按 sid 增量，断点续传；`--sids 2624,3204` 可指定重跑，`--dry-run` 只写 `out/ai_dryrun.json`）。
+- 校验：字母必须在该题合法选项内、evidence 必须能在 transcript 中匹配、opts_zh 必须覆盖全部选项；失败重试 1 次，仍失败记入 `out/ai_enrich_failed.json`。
+- 地图/图片题（`Label the map/plan/diagram` 或含 `<img>`）标记 `needs_vision` 跳过，纯文本模型不猜字母。
+- 详情页/抽背页优先展示 `AI 答案`（带 AI 徽标、原文依据、中文理由）；AI 答案计入抽背可判分题数。
+- 抽背作答：选择题点字母芯片或输入字母；配对题在空位填字母；多选忽略顺序、逗号与空格。
+- 批量命令：`python enrich_ai_answers.py --all` → `python build_library.py` → `python enrich_snap.py`。

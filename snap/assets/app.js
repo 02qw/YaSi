@@ -123,7 +123,9 @@
     ans.map(function(a){
       var cell;
       var ai = a.aiAnswer || '';
-      if(a.kind === 'mc'){
+      if(ai){
+        cell = '<span style="color:#0f766e;font-weight:650">'+esc(ai)+'</span><span class="ai-badge">AI</span>';
+      } else if(a.kind === 'mc'){
         cell = '<span class="ans-muted">暂无官方答案（题库未收录）</span>';
       } else if(a.kind === 'matching'){
         cell = '<span class="ans-muted">官方字母答案未收录</span>' +
@@ -136,7 +138,8 @@
         cell = '<span class="ans-muted">—</span>';
       }
       return '<tr data-line="'+a.line+'" data-num="'+a.num+'" data-kind="'+(a.kind||'fill')+'"><td class="n">'+a.num+'</td><td class="a">'+cell+'</td>'+
-        '<td class="s">'+esc(a.en)+(a.zh?'<br><span style="color:#9ca3af">'+esc(a.zh)+'</span>':'')+'</td></tr>';
+        '<td class="s">'+esc(a.en)+(a.zh?'<br><span style="color:#9ca3af">'+esc(a.zh)+'</span>':'')+
+          (a.aiReason?'<br><span style="color:#9ca3af;font-size:11.5px">AI：'+esc(a.aiReason)+'</span>':'')+'</td></tr>';
     }).join('')+'</tbody></table>';
 
   /* 听力原文 */
@@ -201,8 +204,8 @@
   (function(){
     var left = document.querySelector('#single_left');
     if(!left) return;
-    var ansByNum = {}, kindByNum = {};
-    (data.answers||[]).forEach(function(a){ ansByNum[a.num] = a.answer||''; kindByNum[a.num] = a.kind||'fill'; });
+    var ansByNum = {}, kindByNum = {}, ansByIdx = {};
+    (data.answers||[]).forEach(function(a){ ansByNum[a.num] = a.answer||''; kindByNum[a.num] = a.kind||'fill'; ansByIdx[a.num] = a; });
 
     Array.prototype.forEach.call(left.querySelectorAll('input[question-num]'), function(inp){
       var n = inp.getAttribute('question-num');
@@ -215,11 +218,26 @@
       var answer = ansByNum[n] || '';
       var term = terms[answer] || '';
       var kind = kindByNum[n] || 'fill';
+      var aobj = ansByIdx[n] || {};
       var q = (data.qtrans||{})[n] || null;
+      var hasAi = !!(aobj.aiQzh || aobj.aiAnswer);
+      if(kind !== 'fill' && !hasAi) return;
+
       var box = document.createElement('div');
       box.className='qtrans'; box.id='qtrans-'+n;
       var longQ = !!(q && q.en && q.en.length > 200);
-      if(q && q.zh){
+      if(kind !== 'fill' && hasAi){
+        var opts = aobj.aiOpts || {};
+        var optHtml = Object.keys(opts).sort().map(function(k){
+          return '<div class="qopt"><b>'+esc(k)+'</b> '+esc(opts[k])+'</div>';
+        }).join('');
+        box.innerHTML =
+          (aobj.aiQzh ? '<div class="qt zh">'+esc(aobj.aiQzh)+'</div>' : '') +
+          (optHtml ? '<div class="qopts">'+optHtml+'</div>' : '') +
+          (aobj.aiAnswer ? '<div class="qa">AI 答案：<span class="ans">'+esc(aobj.aiAnswer)+'</span><span class="ai-badge">AI</span></div>' : '') +
+          (aobj.aiEvidence ? '<div class="qev">原文：'+esc(aobj.aiEvidence)+'</div>' : '') +
+          (aobj.aiReason ? '<div class="qwhy">'+esc(aobj.aiReason)+'</div>' : '');
+      } else if(q && q.zh){
         var zhHtml = esc(q.zh);
         var key = esc(q.ans_zh || term || '');
         if(key) zhHtml = zhHtml.split(key).join('<span class="ans">'+key+'</span>');
@@ -236,6 +254,42 @@
       }
       inp.parentNode.appendChild(box);
 
+      btn.addEventListener('click', function(e){
+        e.preventDefault(); e.stopPropagation();
+        box.classList.toggle('show');
+        btn.classList.toggle('on');
+      });
+    });
+
+    // 选择题：用 AI 译文补「译」按钮
+    function aiPanel(a){
+      var opts = a.aiOpts || {};
+      var optHtml = Object.keys(opts).sort().map(function(k){
+        return '<div class="qopt"><b>'+esc(k)+'</b> '+esc(opts[k])+'</div>';
+      }).join('');
+      return (a.aiQzh ? '<div class="qt zh">'+esc(a.aiQzh)+'</div>' : '') +
+        (optHtml ? '<div class="qopts">'+optHtml+'</div>' : '') +
+        (a.aiAnswer ? '<div class="qa">AI 答案：<span class="ans">'+esc(a.aiAnswer)+'</span><span class="ai-badge">AI</span></div>' : '') +
+        (a.aiEvidence ? '<div class="qev">原文：'+esc(a.aiEvidence)+'</div>' : '') +
+        (a.aiReason ? '<div class="qwhy">'+esc(a.aiReason)+'</div>' : '');
+    }
+    (data.answers||[]).forEach(function(a){
+      if(a.kind !== 'mc' || !a.aiQzh) return;
+      var n = String(a.num);
+      var el = null;
+      var all = left.querySelectorAll('div,p,li,td');
+      for(var i=0;i<all.length;i++){
+        var t = (all[i].textContent||'').replace(/\s+/g,' ').trim();
+        if(t.length < 320 && new RegExp('^0*'+n+'(?!\\d)').test(t)){ el = all[i]; break; }
+      }
+      if(!el) return;
+      var btn = document.createElement('button');
+      btn.type='button'; btn.className='qbtn'; btn.textContent='译'; btn.title='查看该题译文';
+      var box = document.createElement('div');
+      box.className='qtrans';
+      box.innerHTML = aiPanel(a);
+      el.appendChild(btn);
+      el.parentNode.insertBefore(box, el.nextSibling);
       btn.addEventListener('click', function(e){
         e.preventDefault(); e.stopPropagation();
         box.classList.toggle('show');

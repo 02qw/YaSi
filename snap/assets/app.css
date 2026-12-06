@@ -96,6 +96,10 @@ table.local-ans tr.active td{border-bottom-color:#fde68a}
 .qtrans.show{display:block}
 .qtrans .qt{color:#374151;line-height:1.75}
 .qtrans .qt.en{color:#9ca3af;font-size:12px;margin-bottom:3px}
+.qtrans .qopts{margin:6px 0 2px;padding:6px 10px;background:#f8fafc;border-radius:5px;font-size:12.5px;line-height:1.8}
+.qtrans .qopt b{color:#2563eb;margin-right:6px}
+.qtrans .qev{color:#6b7280;font-size:12px;margin-top:4px}
+.qtrans .qwhy{color:#374151;font-size:12.5px;margin-top:2px}
 .qtrans .qt.long{max-height:220px;overflow:auto;background:#fff;border:1px dashed #e5e7eb;padding:6px 8px;border-radius:4px}
 .qtrans .qa{margin-top:4px;color:#6b7280;font-size:12.5px}
 .qtrans .ans{color:#e11d48;font-weight:650;background:#fff1f2;border-radius:3px;padding:0 2px}
