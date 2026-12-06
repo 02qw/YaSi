@@ -5,6 +5,32 @@
 
 入口：**http://127.0.0.1:8765/**
 
+## 轻量版（`lite` 分支）
+
+仓库另有一个独立的 `lite` 分支，只含可运行站点（252 篇页面 + 抽背数据 + 图片，**不含离线音频**），
+解压后约 52 MB / zip 约 16.5 MB：
+
+```bash
+# 只拿轻量版（务必带 --depth 1，见下方注意事项）
+git clone -b lite --depth 1 https://github.com/02qw/YaSi.git
+cd YaSi
+# Windows 双击 一键启动.bat；macOS 双击 一键启动.command
+```
+
+⚠️ 注意事项：
+
+- `lite` 分支不含 `assets/audio/`，播放器会显示「当前为轻量版，不含离线音频」，做题与抽背功能不受影响；
+- **直接 `git clone -b lite`（不带 `--depth 1`）仍会下载整个仓库的历史对象（约 685 MB，主要是历史音频），
+  想只拿轻量包务必加 `--depth 1`**；
+- 完整版（含音频、抓取/构建脚本、原始快照）在 `main` 分支；
+- 打包脚本 `pack_dist.py` 可重新生成 `dist/` 与 `dist_<mode>.zip`：
+
+```bash
+python pack_dist.py --mode lite                  # 轻量包
+python pack_dist.py --mode full                  # 全量（需 ffmpeg）
+python pack_dist.py --sample-audio 3322          # 单首试听转码
+```
+
 ---
 
 ## 1. 快速开始
