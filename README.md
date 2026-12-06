@@ -4,6 +4,15 @@
 
 完整版（含音频、抓取脚本、原始快照）在 `main` 分支。
 
+## 如何获取（建议浅克隆）
+
+```bash
+git clone -b lite --depth 1 https://github.com/02qw/YaSi.git
+```
+
+⚠️ 注意：直接 `git clone -b lite`（不带 `--depth 1`）会连同整个仓库历史一起下载
+（约 685 MB，主要是历史音频对象）；只要轻量包请务必加 `--depth 1`（约 50 MB）。
+
 ## 启动
 
 - Windows：双击 `一键启动.bat`
